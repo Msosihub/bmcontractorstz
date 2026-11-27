@@ -3,6 +3,7 @@ import families from "./families.json";
 import media from "./media.json";
 import type { CatalogueProduct, Localized } from "../types";
 import type { Language } from "@/lib/i18n/config";
+import { siteConfig } from "@/data/site";
 export type LadderProduct = CatalogueProduct & { material: string; groups: string[]; configuration: string; publicationState: "reference" | "published"; specificationStatus: string; imageStatus: string; codeStatus: string };
 /** One authoritative record per PDF model, shared by all discovery routes. No inventory claims. */
 export const ladderProducts = records as LadderProduct[];
@@ -22,7 +23,7 @@ export function ladderUrl(lang:Language, values:Record<string,string> = {}) { re
 export function ladderLinks(lang:Language, product = "") {
  const sw=lang==="sw";
  const brief=sw ? "Kazi inayohitaji ngazi:\nNyenzo inayopendekezwa:\nUrefu wa kufikia unaohitajika:\nIdadi:\nEneo la kupeleka:\nNahitaji ushauri kuhusu:" : "Task requiring a ladder:\nPreferred material:\nRequired working reach:\nQuantity:\nDelivery location:\nAdvice needed:";
- return {quote:"/contact?"+new URLSearchParams({lang,purpose:"equipment",subject:sw?"Ngazi na vifaa vya kufikia juu":"Ladders & access equipment",product,brief}),brief};
+ return {quote:"/contact?"+new URLSearchParams({lang,purpose:"equipment",subject:sw?"Ngazi na vifaa vya kufikia juu":"Ladders & access equipment",product,brief}),brief,survey:"/request-site-survey?"+new URLSearchParams({lang,service:sw?"Tathmini ya ufikivu na uchaguzi wa ngazi":"Access assessment and ladder selection",product,brief}),whatsapp:"/whatsapp?"+new URLSearchParams({text:(sw?"Habari BM, naomba ushauri na bei ya ngazi. Modeli: ":"Hello BM, please advise and quote for a ladder. Model: ")+product+(sw?". Eneo: ":". Location: ")}),call:"tel:"+siteConfig.sales.raw};
 }
 export function filterLadders(q: {family?:string;group?:string;material?:string;q?:string;status?:string}) {
  const needle=(q.q||"").trim().toLowerCase().slice(0,100);

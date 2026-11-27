@@ -1,29 +1,29 @@
-# Validation evidence
+# Editorial redesign validation — 27 November 2026
 
-Story: Equipment mega-menu / ladder landing → broad group → specific family/material/model filters → authoritative model reference → existing contact journey with editable product context.
+Local story: ladder landing → six broad discovery groups / 16 specific families → filtered catalogue → one authoritative model → existing contextual quotation path.
 
-## Passed locally
+## Completed evidence
 
-- Production-mode `npm run build`, using the unchanged preflight, `CI=true` and the existing allowed local Preview identity. Database was empty synthetic PGlite over loopback, named `bm_preview_ci`, under `bm_preview_runtime_ci`; notifications disabled. No hosted database connection or credentials.
-- `npx tsc --noEmit` after Prisma generation: passed.
-- Full `npm run lint`: passed.
-- `git diff --check`: passed.
-- Coverage tests compare all 118 models against an independent PDF range transcription, including full TDL4 configuration. Unique records, all 16 families, broad-group memberships, combined filters, status handling, code discrepancies, price privacy and existing quotation URL contracts checked.
-- Final automated suite: **336 passed, 0 failed**, across 287 top-level tests (16.97 seconds).
-- Chrome visual review: EN and SW at 1440px desktop and 390px mobile; screenshots saved under `screenshots/`. Desktop category cards and SW mobile cards display full products. Observed image decoding and no horizontal overflow. The five photographed groups use native original sources; telescopic is explicitly pending.
-- Browser navigation: telescopic group returns 15 references; household steel filter returns 5; SW stick aluminium returns 4; FFL43 detail resolves correctly.
-- Existing contact journey: product `Fundi FFL43`, subject and multiline initial brief reach stage 3. Edited brief survives Back / Continue. Only synthetic `example.invalid` identity used; form reset after verification. No POST, office notification or external message.
-- Browser metadata: correct SW document language, catalogue canonical excluding family facets, reciprocal en/sw/x-default, Preview noindex/nofollow. Source and unit inspection confirms reduced-motion override and server-rendered GET filters; JavaScript-disabled browser mode was not separately exercised.
-- Price audit: no PDF formatted distributor prices in ladder application/data/component files; all catalogue prices null; no supplier PDF in public assets. Only supplier image files were copied into public assets, unchanged.
-- React review: server components for reference content and filtering; no new hydration state/effects/listeners/dependencies; shared language types; native labelled forms, named links, heading hierarchy, focus styles, bounded CSS motion and image dimensions.
+- Isolated branch `codex/ladders-editorial-02`, based on freshly verified released main `3a7a7d000e04229b701336e8a5a7cb4f47d55657` (tree `bd50f714bbb83131727665ad578ef6f4d136a748`). Public alias still points to `dpl_ATDGdUCnnTKVvYx5TStmAjjZyw7c`. No hosted write.
+- All 15 continuity ZIP entries read or visually inspected; local equality and 14 payload hashes verified. Actual AC full-page and mobile references inspected before editing.
+- Production-mode build passed using an empty loopback PGlite fixture, CI identity guards, and notification suppression. Latest build includes the final visual fixes.
+- Full automated suite: **347 passed, 0 failed**, 291 top-level tests, 34.062 seconds. Reused after the final CSS-only hero fixes. Focused coverage/editorial tests: 8 passed.
+- TypeScript noEmit and scoped ESLint passed. No dependency/lockfile/schema change. Three catalogue JSONs remain byte-identical to the carried coverage milestone.
+- Chrome EN/SW responsive checks at widths 320, 375, 390, 820, 1440 and 1920: no horizontal overflow. Both languages visually reviewed on desktop/mobile; full-page screenshots inspected. Final EN mobile and SW desktop hero reviewed after fixes.
+- Native family disclosure exposes all 16 links. Its telescopic-single-steel link opens the correct catalogue collection with explicit photograph/specification status. Native reach/load/setup controls work by pointer and arrow keys. No enquiry was submitted.
+- Twelve rendered desktop photographs decoded successfully. Final browser console review returned no warnings/errors.
+- Two observed visual defects were resolved and rebuilt: hero stacking hid the image; mobile caption positioning overlapped the action area.
+- Static/server-rendered radio/disclosure interaction requires no client JavaScript. Reduced-motion CSS disables animation/transitions; normal emphasis lasts 1.1 seconds without looping. Actual JavaScript-disabled and reduced-motion browser emulation were not separately exercised. No automated accessibility scan is claimed.
+- Public price audit and source coverage tests protect private prices and one-record identity. Supplier PDF and distributor prices are not public assets.
 
-## Limits and outstanding acceptance
+Screenshots in `editorial-review/` are the current composition. Older `screenshots/` belong to the superseded initial landing. Detailed logs and 12 responsive observations are retained in the sibling `outputs/ladders-editorial-20261127/` directory, outside the runtime archive.
 
-- Empty PGlite is a local functional fixture, not the restricted hosted Preview database. It logged connection-close warnings during unrelated service prerenders while the production build still completed. It does not establish full hosted-database or service-page runtime acceptance.
-- Fresh Chrome headless automation did not start reliably on this Mac and was stopped. Visual and interactive evidence was collected through the connected Chrome browser instead. Screenshots and BROWSER-QA.json are the actual completed browser checks.
-- No final enquiry submission/persistence was exercised in the browser because backend contracts were unchanged. Existing automated enquiry integration/regression tests cover those contracts.
-- No hosted Preview/production acceptance, deployment, push, merge or external messaging was performed. Local servers were stopped after checks.
-- Supplier references remain distinct from BM-confirmed products. 50 supplier-labelled individual images; 68 exact-model photographs await verification; complete model specification confirmation remains pending.
-- High-quality photography requirement is not fully met until a suitable original telescopic steel category image and missing family/model originals are supplied/authorized and checked. Do not promote a low-resolution PDF crop or an invented exact-model rendering.
+## Limits and release recommendation
 
-**Recommendation: HOLD for full protected Preview acceptance until the image/specification gaps are resolved. Local source and screenshots are ready for owner review.**
+Automatic approval review rejected the hosted Preview credential/database identity read under the local-only boundary. It was not retried. Loopback build/browser acceptance does not establish hosted database/service-data acceptance. No live enquiry persistence, notification or external message was exercised; existing automated contracts passed.
+
+118 supplier references remain accounted for; 50 individual supplier-labelled photographs are mapped, 68 exact-model photos and full model specifications await verification. The KKSL/SL supplier discrepancy remains open. Telescopic discovery uses an original neutral type diagram, not an invented product photograph. New architectural scenes are conceptual editorial imagery, not supplier SKU or BM project evidence.
+
+Local server `http://127.0.0.1:3078/equipment/ladders?lang=en` and its isolated fixture remain running for owner review. No push, PR, deployment, promotion, migration, provider change or Production data access occurred.
+
+**Recommendation: keep this local candidate for owner visual review. A protected Preview requires separate authorization and hosted identity/runtime acceptance; public release also requires the outstanding product confirmations.**

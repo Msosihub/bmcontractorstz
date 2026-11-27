@@ -1,3 +1,9 @@
+# Current implementation
+
+The editorial redesign supersedes the original landing presentation below. See [EDITORIAL-REDESIGN.md](EDITORIAL-REDESIGN.md) and [VALIDATION.md](VALIDATION.md) for the current design, verification and authorization boundary. The source coverage and catalogue contracts described below remain in effect.
+
+## Original catalogue milestone (historical)
+
 # Professional Ladders & Access Equipment — local review
 
 ## Result and routes
