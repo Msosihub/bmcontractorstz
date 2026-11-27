@@ -1,3 +1,7 @@
+# Current exact-model image and household checkpoint
+
+Superseded image claims below are historical. Current state: 74 individual supplier model-photo references, 44 exact originals still unverified, no repeated family photos on product cards. All 118 models remain discoverable. See [HOUSEHOLD-AND-EXACT-IMAGES.md](HOUSEHOLD-AND-EXACT-IMAGES.md).
+
 # Current image completion
 
 All 118 models now have photographs. This supersedes the image-gap counts and telescopic diagram status in the historical milestone below. See [IMAGE-COMPLETION.md](IMAGE-COMPLETION.md) for current coverage, source scope and verification.

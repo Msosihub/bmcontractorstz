@@ -1,0 +1,624 @@
+{
+  "date": "2026-11-27",
+  "previous": "a22be6fd5ec895d657bbe6e0dbb330e4545952c4",
+  "records": 118,
+  "modelPhotos": 74,
+  "pendingExactPhotos": 44,
+  "uniqueModelPhotoHashes": 74,
+  "newSources": [
+    {
+      "model": "HSL3",
+      "src": "/images/ladders/models/hsl3.webp",
+      "alt": "HSL3 (3 Step) Household Steel Red Ladder",
+      "width": 680,
+      "height": 680,
+      "source": "https://reenpowerandsolarenterprises.co.ke/wp-content/uploads/2026/10/1-19-1-1.jpg",
+      "sourcePage": "https://reenpowerandsolarenterprises.co.ke/product/hsl3-3-step-household-steel-red-ladder/",
+      "sha256": "0d76d3e5b46feaef9191466d73523895928b045fa603668e3d1dfcadc9f2fd67",
+      "originalSHA256": "f2186a65fb1b7aeb86fbcf3de002f6f2a923b7707d09bf46c684df8d318943df",
+      "productionApproved": true,
+      "permissionEvidence": "Owner confirmed supplier image reuse in chat on 27 November 2026. Supplier model identification remains distinct from stock and exact regional revision confirmation.",
+      "review": "Distinct red steel household 3-tread source; no repeated family asset."
+    },
+    {
+      "model": "HSL4",
+      "src": "/images/ladders/models/hsl4.webp",
+      "alt": "HSL4 (4 Step) Household Steel Red Ladder",
+      "width": 500,
+      "height": 500,
+      "source": "https://reenpowerandsolarenterprises.co.ke/wp-content/uploads/2026/10/4-step-jpg.webp",
+      "sourcePage": "https://reenpowerandsolarenterprises.co.ke/product/hsl4-4-step-household-steel-red-ladder/",
+      "sha256": "2af54007256c5435ee89ba53d6b6c16b049f1e8baead48d5c4bd32a04781b217",
+      "originalSHA256": "3b10bec05f2c101e138f31dac2817527da511c5c95b581b6abde2841848ea3fa",
+      "productionApproved": true,
+      "permissionEvidence": "Owner confirmed supplier image reuse in chat on 27 November 2026. Supplier model identification remains distinct from stock and exact regional revision confirmation.",
+      "review": "Distinct red steel household 4-tread source; no repeated family asset."
+    },
+    {
+      "model": "HSL5",
+      "src": "/images/ladders/models/hsl5.webp",
+      "alt": "HSL5 (5 Step) Household Foldable Steel Red Ladder",
+      "width": 600,
+      "height": 600,
+      "source": "https://reenpowerandsolarenterprises.co.ke/wp-content/uploads/2026/10/5-step-red-600x600-1.webp",
+      "sourcePage": "https://reenpowerandsolarenterprises.co.ke/product/hsl5-5-step-household-foldable-steel-red-ladder/",
+      "sha256": "fce5a0990f7f66eac85cbae64bf88e5c779185a7f9b4d5eb74e73bbf11a336b7",
+      "originalSHA256": "400220f1aedbcc84526724e68a456d3e73b67a6f837e60de71cdc141c9ec1021",
+      "productionApproved": true,
+      "permissionEvidence": "Owner confirmed supplier image reuse in chat on 27 November 2026. Supplier model identification remains distinct from stock and exact regional revision confirmation.",
+      "review": "Distinct red steel household 5-tread source; no repeated family asset."
+    },
+    {
+      "model": "HSL6",
+      "src": "/images/ladders/models/hsl6.webp",
+      "alt": "HSL6 (6 Step) Household Foldable Steel Red Ladder",
+      "width": 447,
+      "height": 559,
+      "source": "https://reenpowerandsolarenterprises.co.ke/wp-content/uploads/2026/10/450941199_468085689306805_6855831144693535472_n-removebg-preview-2_nTsOkzP.jpg",
+      "sourcePage": "https://reenpowerandsolarenterprises.co.ke/product/hsl6-6-step-household-foldable-steel-red-ladder/",
+      "sha256": "a4224a36ac0c5ab4c79f7d08ce7eab307890fa775906f99771a8347f853250a5",
+      "originalSHA256": "ecc8bc96d1f1df4d96adc97058d8eff55988424f7a1d9299e938589827b77758",
+      "productionApproved": true,
+      "permissionEvidence": "Owner confirmed supplier image reuse in chat on 27 November 2026. Supplier model identification remains distinct from stock and exact regional revision confirmation.",
+      "review": "Distinct folded household 6-tread source. Original source is 447\u00d7559; not upscaled."
+    },
+    {
+      "model": "KKSL8",
+      "src": "/images/ladders/models/kksl8.webp",
+      "alt": "KKSL8 (8 Step) Kazi Kazi Single Aluminium Ladder",
+      "width": 497,
+      "height": 1200,
+      "source": "https://reenpowerandsolarenterprises.co.ke/wp-content/uploads/2026/10/SL8_1200x1200_5e0Anha.jpg",
+      "sourcePage": "https://reenpowerandsolarenterprises.co.ke/product/kksl8-8-step-kazi-kazi-single-aluminium-ladder/",
+      "sha256": "4bf89d0dd4b5e2b02d7a13abc936f2734b9d450fa075302158c3c74ef196a229",
+      "originalSHA256": "23790e0e68fbf53340fc4424cd1e688456a58903612af1ac75ef09378af86a93",
+      "productionApproved": true,
+      "permissionEvidence": "Owner confirmed supplier image reuse in chat on 27 November 2026. Supplier model identification remains distinct from stock and exact regional revision confirmation.",
+      "review": "Source explicitly identifies this model. Material and configuration were visually compared; no shared family-photo substitution."
+    },
+    {
+      "model": "KKSL14",
+      "src": "/images/ladders/models/kksl14.webp",
+      "alt": "KKSL14 (14 Step) Kazi Kazi Single Aluminium Ladder",
+      "width": 762,
+      "height": 1122,
+      "source": "https://reenpowerandsolarenterprises.co.ke/wp-content/uploads/2026/10/Screenshot_1_53dfae4f-9cad-4991-bc67-ae3e26d5482c_1200x1200_szYLLvX.jpg",
+      "sourcePage": "https://reenpowerandsolarenterprises.co.ke/product/kksl14-14-step-kazi-kazi-single-aluminium-ladder/",
+      "sha256": "1476d429191f85d9ebd37515c21e81b6dded0635fbd879f00d92bd27ca0c2717",
+      "originalSHA256": "43c930d53d3270ebd4323b733d2eef0429208e70db1ecff5f1815c613386a06f",
+      "productionApproved": true,
+      "permissionEvidence": "Owner confirmed supplier image reuse in chat on 27 November 2026. Supplier model identification remains distinct from stock and exact regional revision confirmation.",
+      "review": "Source explicitly identifies this model. Material and configuration were visually compared; no shared family-photo substitution."
+    },
+    {
+      "model": "KKSL18",
+      "src": "/images/ladders/models/kksl18.webp",
+      "alt": "KKSL18 (18 Step) Kazi Kazi Single Aluminium Ladder",
+      "width": 1038,
+      "height": 1128,
+      "source": "https://reenpowerandsolarenterprises.co.ke/wp-content/uploads/2026/10/Screenshot_2_4db735f2-a84f-41b1-bd27-dc83a36daede_1200x1200_waync6E.jpg",
+      "sourcePage": "https://reenpowerandsolarenterprises.co.ke/product/kksl18-18-step-kazi-kazi-single-aluminium-ladder/",
+      "sha256": "4f03765d7b754d2a32348432e22638f4841e98d040bf71afaab468f52d198143",
+      "originalSHA256": "65720867adf477df2245d313f27483ae5e6230fd26b1ddf663be6f622e296a0c",
+      "productionApproved": true,
+      "permissionEvidence": "Owner confirmed supplier image reuse in chat on 27 November 2026. Supplier model identification remains distinct from stock and exact regional revision confirmation.",
+      "review": "Source explicitly identifies this model. Material and configuration were visually compared; no shared family-photo substitution."
+    },
+    {
+      "model": "IDSL2",
+      "src": "/images/ladders/models/idsl2.webp",
+      "alt": "Imara IDSL2 ( 2 + 2 Step) Dual Step Aluminium Ladder",
+      "width": 1000,
+      "height": 1000,
+      "source": "https://reenpowerandsolarenterprises.co.ke/wp-content/uploads/2026/10/Aluminium-Double-Sided-A-Shape-Step-Stool-Ladder-3-Steps-IDSL3_nEJSOpM.jpg",
+      "sourcePage": "https://reenpowerandsolarenterprises.co.ke/product/imara-idsl2-2-2-step-dual-step-aluminium-ladder/",
+      "sha256": "42825a3db269c3a3122b2b7b947ddc30496808a67c183f81246dcb70ae78a0e4",
+      "originalSHA256": "3df6124a4bd36b838bed7de9ee72fda8d3025bfb1f3e4a592557fb4e0e722594",
+      "productionApproved": true,
+      "permissionEvidence": "Owner confirmed supplier image reuse in chat on 27 November 2026. Supplier model identification remains distinct from stock and exact regional revision confirmation.",
+      "review": "Source explicitly identifies this model. Material and configuration were visually compared; no shared family-photo substitution."
+    },
+    {
+      "model": "IDSL3",
+      "src": "/images/ladders/models/idsl3.webp",
+      "alt": "Imara IDSL3 (3 + 3 Step) Dual Step Aluminium Ladder",
+      "width": 480,
+      "height": 480,
+      "source": "https://reenpowerandsolarenterprises.co.ke/wp-content/uploads/2026/10/INDALEX-Pro-Series-Aluminium-Double-Sided-Step-Ladder-4f_9FqHKuW.2m-PROS4D-800x800_large.jpg",
+      "sourcePage": "https://reenpowerandsolarenterprises.co.ke/product/imara-idsl3-3-3-step-dual-step-aluminium-ladder/",
+      "sha256": "88bf9edc0e6114669ee202cec25d0b277b13aa9b538b7289b5bac50a541fb1a2",
+      "originalSHA256": "6c2a3041f938052571b20c9c17029cfe325239cb1cb79baf47024eb339ca110b",
+      "productionApproved": true,
+      "permissionEvidence": "Owner confirmed supplier image reuse in chat on 27 November 2026. Supplier model identification remains distinct from stock and exact regional revision confirmation.",
+      "review": "Source explicitly identifies this model. Material and configuration were visually compared; no shared family-photo substitution."
+    },
+    {
+      "model": "IDSL4",
+      "src": "/images/ladders/models/idsl4.webp",
+      "alt": "Imara IDSL4 (4 + 4 Step) Dual Step Aluminium Ladder",
+      "width": 816,
+      "height": 1200,
+      "source": "https://reenpowerandsolarenterprises.co.ke/wp-content/uploads/2026/10/Full-HDDSAT_nKJA6tm.jpg",
+      "sourcePage": "https://reenpowerandsolarenterprises.co.ke/product/imara-idsl4-4-4-step-dual-step-aluminium-ladder/",
+      "sha256": "c3f6620e1b572941f3f0a5233573253d9d7a196f134b2b0d406799353cf1f82d",
+      "originalSHA256": "1e7f31eb23977887f214663a368fc5cb61d901825d4d960d8bf9e2c23e02794f",
+      "productionApproved": true,
+      "permissionEvidence": "Owner confirmed supplier image reuse in chat on 27 November 2026. Supplier model identification remains distinct from stock and exact regional revision confirmation.",
+      "review": "Source explicitly identifies this model. Material and configuration were visually compared; no shared family-photo substitution."
+    },
+    {
+      "model": "IDSL5",
+      "src": "/images/ladders/models/idsl5.webp",
+      "alt": "Imara IDSL5 (5 + 5 Step) Dual Step Aluminium Ladder",
+      "width": 1000,
+      "height": 1000,
+      "source": "https://reenpowerandsolarenterprises.co.ke/wp-content/uploads/2026/10/Aluminium-Double-Sided-A-Shape-Ladder-6-Steps_ZQJlyjT.jpg",
+      "sourcePage": "https://reenpowerandsolarenterprises.co.ke/product/imara-idsl5-5-5-step-dual-step-aluminium-ladder/",
+      "sha256": "6a454d881fe5e2394ecb3034e79de48969b0a026ead4585e8bc209e2aff224db",
+      "originalSHA256": "50837620571e47abf28e7e9da32c317644a30339e74d46c5d5a6e16489961b1c",
+      "productionApproved": true,
+      "permissionEvidence": "Owner confirmed supplier image reuse in chat on 27 November 2026. Supplier model identification remains distinct from stock and exact regional revision confirmation.",
+      "review": "Source explicitly identifies this model. Material and configuration were visually compared; no shared family-photo substitution."
+    },
+    {
+      "model": "IDSL8",
+      "src": "/images/ladders/models/idsl8.webp",
+      "alt": "Imara IDSL8 (8 + 8 Step) Dual Step Aluminium Ladder",
+      "width": 1200,
+      "height": 1200,
+      "source": "https://reenpowerandsolarenterprises.co.ke/wp-content/uploads/2026/10/Aluminium-Double-Side-Step-ladder-Img_fB2w5AJ.jpg",
+      "sourcePage": "https://reenpowerandsolarenterprises.co.ke/product/imara-idsl8-8-8-step-dual-step-aluminium-ladder/",
+      "sha256": "88876d5d7e182f740daf444ef482079f0a1daf3ce45792397cfdf5950d685fbe",
+      "originalSHA256": "3b4a964627dd3da5f28efd860a546312a608ad886b5b888dfaad797235be49a8",
+      "productionApproved": true,
+      "permissionEvidence": "Owner confirmed supplier image reuse in chat on 27 November 2026. Supplier model identification remains distinct from stock and exact regional revision confirmation.",
+      "review": "Source explicitly identifies this model. Material and configuration were visually compared; no shared family-photo substitution."
+    },
+    {
+      "model": "IDSL9",
+      "src": "/images/ladders/models/idsl9.webp",
+      "alt": "Imara IDSL9 (9 + 9 Step) Dual Step Aluminium Ladder",
+      "width": 333,
+      "height": 500,
+      "source": "https://reenpowerandsolarenterprises.co.ke/wp-content/uploads/2026/10/liberti-2-way-step-ladder-t1403-t1410-500x500_SFDfHhD.jpg",
+      "sourcePage": "https://reenpowerandsolarenterprises.co.ke/product/imara-idsl9-9-9-step-dual-step-aluminium-ladder/",
+      "sha256": "60d40d3e7c795ba123bd199bb30e156a70371f096587c030c19636171d6ed601",
+      "originalSHA256": "89d8e4dba192fa8d3011c3b82dbbe8efbc222e386f3208c45917c28cc7c0a3b0",
+      "productionApproved": true,
+      "permissionEvidence": "Owner confirmed supplier image reuse in chat on 27 November 2026. Supplier model identification remains distinct from stock and exact regional revision confirmation.",
+      "review": "Source explicitly identifies this model. Material and configuration were visually compared; no shared family-photo substitution."
+    },
+    {
+      "model": "IDSL10",
+      "src": "/images/ladders/models/idsl10.webp",
+      "alt": "Imara IDSL10 (10 + 10 Step) Dual Step Aluminium Ladder",
+      "width": 500,
+      "height": 500,
+      "source": "https://reenpowerandsolarenterprises.co.ke/wp-content/uploads/2026/10/Aluminium-Double-Sided-A-Shape-Ladder-10-Steps-IDSL10-500x500-1.webp",
+      "sourcePage": "https://reenpowerandsolarenterprises.co.ke/product/imara-idsl10-10-10-step-dual-step-aluminium-ladder/",
+      "sha256": "c37ae9e4293ca6932d7637a004702acbb56a33e95fdc861e7ff3ac7a58b5aed1",
+      "originalSHA256": "6b5e0b8e07ca6156c18f970f37a97aeae926c9d63201816521d40fc55aa0c395",
+      "productionApproved": true,
+      "permissionEvidence": "Owner confirmed supplier image reuse in chat on 27 November 2026. Supplier model identification remains distinct from stock and exact regional revision confirmation.",
+      "review": "Source explicitly identifies this model. Material and configuration were visually compared; no shared family-photo substitution."
+    },
+    {
+      "model": "IDSL12",
+      "src": "/images/ladders/models/idsl12.webp",
+      "alt": "IDSL12 (12 + 12 Step) Imara Dual Step Aluminium Ladder",
+      "width": 344,
+      "height": 493,
+      "source": "https://reenpowerandsolarenterprises.co.ke/wp-content/uploads/2026/10/strongman-double-sided-heavy-duty-ladder-12-step-kh-d0212-4mc8_600_Yoo8H5E.jpg",
+      "sourcePage": "https://reenpowerandsolarenterprises.co.ke/product/idsl12-12-12-step-imara-dual-step-aluminium-ladder/",
+      "sha256": "815bbb8a6852fee0060fa0832af0357a7de1ac52bc083d34efa8b1af95e20b2e",
+      "originalSHA256": "58ee516bfa506e2cd48a235576935ddaae723c89658da36670ae6ee37741c6ce",
+      "productionApproved": true,
+      "permissionEvidence": "Owner confirmed supplier image reuse in chat on 27 November 2026. Supplier model identification remains distinct from stock and exact regional revision confirmation.",
+      "review": "Source explicitly identifies this model. Material and configuration were visually compared; no shared family-photo substitution."
+    },
+    {
+      "model": "IDSL14",
+      "src": "/images/ladders/models/idsl14.webp",
+      "alt": "IDSL14 (14 + 14 Step) Imara Dual Step Aluminium Ladder",
+      "width": 1200,
+      "height": 1200,
+      "source": "https://reenpowerandsolarenterprises.co.ke/wp-content/uploads/2026/10/BADS1014_Mundo-14-Step-Ladder_M5dFU4y.jpg",
+      "sourcePage": "https://reenpowerandsolarenterprises.co.ke/product/idsl14-14-14-step-imara-dual-step-aluminium-ladder/",
+      "sha256": "e060cff608cce2c73b6135b9c56a1d3ba336767da1e1068eb04eb5b107889ce5",
+      "originalSHA256": "fa3566c71fa89d74d8a20bf315fd8ae7ae60539d0aa15035aba6a61598a5ab59",
+      "productionApproved": true,
+      "permissionEvidence": "Owner confirmed supplier image reuse in chat on 27 November 2026. Supplier model identification remains distinct from stock and exact regional revision confirmation.",
+      "review": "Source explicitly identifies this model. Material and configuration were visually compared; no shared family-photo substitution."
+    },
+    {
+      "model": "IDSL4-FRP",
+      "src": "/images/ladders/models/idsl4-frp.webp",
+      "alt": "IDSL4-FRP (4 + 4 Step) Imara Dual Step Fibreglass Ladder",
+      "width": 819,
+      "height": 1400,
+      "source": "https://reenpowerandsolarenterprises.co.ke/wp-content/uploads/2026/10/71NRi0CW8ZL._AC_SL1500_.jpg",
+      "sourcePage": "https://reenpowerandsolarenterprises.co.ke/product/idsl4-frp-4-4-step-imara-dual-step-fibreglass-ladder/",
+      "sha256": "95d535d8159b3a66e2a83d435cf5a313fba11a08c4b88683d5c92bd4c5cc18dd",
+      "originalSHA256": "41a4303923a843c6fe387e2c0c29c01c2db725b97bd8dc550610d208ddc21341",
+      "productionApproved": true,
+      "permissionEvidence": "Owner confirmed supplier image reuse in chat on 27 November 2026. Supplier model identification remains distinct from stock and exact regional revision confirmation.",
+      "review": "Source explicitly identifies this model. Material and configuration were visually compared; no shared family-photo substitution."
+    },
+    {
+      "model": "IDSL5-FRP",
+      "src": "/images/ladders/models/idsl5-frp.webp",
+      "alt": "IDSL5-FRP (5 + 5 Step) Imara Dual Step Fibreglass Ladder",
+      "width": 820,
+      "height": 1000,
+      "source": "https://reenpowerandsolarenterprises.co.ke/wp-content/uploads/2026/10/fibreglass-step-ladder1-1.jpg",
+      "sourcePage": "https://reenpowerandsolarenterprises.co.ke/product/idsl5-frp-5-5-step-imara-dual-step-fibreglass-ladder/",
+      "sha256": "baef3804e2057dec4d6eaf9c63e444bb2ca7820401d40cbf45266ce5a4a9d826",
+      "originalSHA256": "bca5c9b6a2d44022c0a7bf0093742b7792b474912e4b1d5d8f30289aa9b9f9bc",
+      "productionApproved": true,
+      "permissionEvidence": "Owner confirmed supplier image reuse in chat on 27 November 2026. Supplier model identification remains distinct from stock and exact regional revision confirmation.",
+      "review": "Source explicitly identifies this model. Material and configuration were visually compared; no shared family-photo substitution."
+    }
+  ],
+  "pending": [
+    {
+      "model": "FFL46-FRP",
+      "slug": "ffl46-frp",
+      "family": "folding-fibreglass",
+      "configuration": "4 x 6 STEP",
+      "previousPhoto": "/images/ladders/ffl46-frp.webp",
+      "reason": "No acceptable unique exact-model original verified. Public supplier imagery is reused, conflicting or unavailable."
+    },
+    {
+      "model": "FFL47-FRP",
+      "slug": "ffl47-frp",
+      "family": "folding-fibreglass",
+      "configuration": "4 x 7 STEP",
+      "previousPhoto": "/images/ladders/ffl48-frp.webp",
+      "reason": "No acceptable unique exact-model original verified. Public supplier imagery is reused, conflicting or unavailable."
+    },
+    {
+      "model": "FFL48-FRP",
+      "slug": "ffl48-frp",
+      "family": "folding-fibreglass",
+      "configuration": "4 x 8 STEP",
+      "previousPhoto": "/images/ladders/ffl48-frp.webp",
+      "reason": "No acceptable unique exact-model original verified. Public supplier imagery is reused, conflicting or unavailable."
+    },
+    {
+      "model": "FFL210",
+      "slug": "ffl210",
+      "family": "folding-aluminium",
+      "configuration": "2 x 10 STEP",
+      "previousPhoto": "/images/ladders/ffl210.webp",
+      "reason": "No acceptable unique exact-model original verified. Public supplier imagery is reused, conflicting or unavailable."
+    },
+    {
+      "model": "FFL214",
+      "slug": "ffl214",
+      "family": "folding-aluminium",
+      "configuration": "2 x 14 STEP",
+      "previousPhoto": "/images/ladders/ffl210.webp",
+      "reason": "No acceptable unique exact-model original verified. Public supplier imagery is reused, conflicting or unavailable."
+    },
+    {
+      "model": "TSL6",
+      "slug": "tsl6",
+      "family": "telescopic-single-steel",
+      "configuration": "2.3m - 6 STEP",
+      "previousPhoto": "/images/ladders/catalogue/tsl6.webp",
+      "reason": "No acceptable unique exact-model original verified. Public supplier imagery is reused, conflicting or unavailable."
+    },
+    {
+      "model": "TSL7",
+      "slug": "tsl7",
+      "family": "telescopic-single-steel",
+      "configuration": "2.7m - 7 STEP",
+      "previousPhoto": "/images/ladders/catalogue/tsl11.webp",
+      "reason": "No acceptable unique exact-model original verified. Public supplier imagery is reused, conflicting or unavailable."
+    },
+    {
+      "model": "TSL9",
+      "slug": "tsl9",
+      "family": "telescopic-single-steel",
+      "configuration": "3.5m - 9 STEP",
+      "previousPhoto": "/images/ladders/catalogue/tsl9.webp",
+      "reason": "No acceptable unique exact-model original verified. Public supplier imagery is reused, conflicting or unavailable."
+    },
+    {
+      "model": "TSL10",
+      "slug": "tsl10",
+      "family": "telescopic-single-steel",
+      "configuration": "3.9m - 10 STEP",
+      "previousPhoto": "/images/ladders/catalogue/tsl10.webp",
+      "reason": "No acceptable unique exact-model original verified. Public supplier imagery is reused, conflicting or unavailable."
+    },
+    {
+      "model": "TSL11",
+      "slug": "tsl11",
+      "family": "telescopic-single-steel",
+      "configuration": "4.3m - 11 STEP",
+      "previousPhoto": "/images/ladders/catalogue/tsl11.webp",
+      "reason": "No acceptable unique exact-model original verified. Public supplier imagery is reused, conflicting or unavailable."
+    },
+    {
+      "model": "IDSL6",
+      "slug": "idsl6",
+      "family": "dual-step-aluminium",
+      "configuration": "6 + 6 STEP",
+      "previousPhoto": "/images/ladders/idsl6.webp",
+      "reason": "No acceptable unique exact-model original verified. Public supplier imagery is reused, conflicting or unavailable."
+    },
+    {
+      "model": "TSL12",
+      "slug": "tsl12",
+      "family": "telescopic-single-steel",
+      "configuration": "4.7m - 12 STEP",
+      "previousPhoto": "/images/ladders/catalogue/tsl12.webp",
+      "reason": "No acceptable unique exact-model original verified. Public supplier imagery is reused, conflicting or unavailable."
+    },
+    {
+      "model": "IDSL7",
+      "slug": "idsl7",
+      "family": "dual-step-aluminium",
+      "configuration": "7 + 7 STEP",
+      "previousPhoto": "/images/ladders/idsl7.webp",
+      "reason": "No acceptable unique exact-model original verified. Public supplier imagery is reused, conflicting or unavailable."
+    },
+    {
+      "model": "TSL13",
+      "slug": "tsl13",
+      "family": "telescopic-single-steel",
+      "configuration": "5.1m - 13 STEP",
+      "previousPhoto": "/images/ladders/catalogue/tsl13.webp",
+      "reason": "No acceptable unique exact-model original verified. Public supplier imagery is reused, conflicting or unavailable."
+    },
+    {
+      "model": "TSL14",
+      "slug": "tsl14",
+      "family": "telescopic-single-steel",
+      "configuration": "5.5m - 14 STEP",
+      "previousPhoto": "/images/ladders/catalogue/tsl14.webp",
+      "reason": "No acceptable unique exact-model original verified. Public supplier imagery is reused, conflicting or unavailable."
+    },
+    {
+      "model": "TSL15",
+      "slug": "tsl15",
+      "family": "telescopic-single-steel",
+      "configuration": "5.9m - 15 STEP",
+      "previousPhoto": "/images/ladders/catalogue/tsl15.webp",
+      "reason": "No acceptable unique exact-model original verified. Public supplier imagery is reused, conflicting or unavailable."
+    },
+    {
+      "model": "TDL5",
+      "slug": "tdl5",
+      "family": "telescopic-double-steel",
+      "configuration": "2.1m x 2 (4.2m - 5+5 STEP)",
+      "previousPhoto": "/images/ladders/catalogue/tdl5.webp",
+      "reason": "No acceptable unique exact-model original verified. Public supplier imagery is reused, conflicting or unavailable."
+    },
+    {
+      "model": "TDL6",
+      "slug": "tdl6",
+      "family": "telescopic-double-steel",
+      "configuration": "2.5m x 2 (5.0m - 6+6 STEP)",
+      "previousPhoto": "/images/ladders/catalogue/tdl5.webp",
+      "reason": "No acceptable unique exact-model original verified. Public supplier imagery is reused, conflicting or unavailable."
+    },
+    {
+      "model": "TDL7",
+      "slug": "tdl7",
+      "family": "telescopic-double-steel",
+      "configuration": "2.9m x 2 (5.8m - 7+7 STEP)",
+      "previousPhoto": "/images/ladders/catalogue/tdl5.webp",
+      "reason": "No acceptable unique exact-model original verified. Public supplier imagery is reused, conflicting or unavailable."
+    },
+    {
+      "model": "TDL8",
+      "slug": "tdl8",
+      "family": "telescopic-double-steel",
+      "configuration": "3.3m x 2 (6.6m - 8+8 STEP)",
+      "previousPhoto": "/images/ladders/catalogue/tdl5.webp",
+      "reason": "No acceptable unique exact-model original verified. Public supplier imagery is reused, conflicting or unavailable."
+    },
+    {
+      "model": "TDL9",
+      "slug": "tdl9",
+      "family": "telescopic-double-steel",
+      "configuration": "3.7m x 2 (7.4m - 9+9 STEP)",
+      "previousPhoto": "/images/ladders/catalogue/tdl5.webp",
+      "reason": "No acceptable unique exact-model original verified. Public supplier imagery is reused, conflicting or unavailable."
+    },
+    {
+      "model": "ISWL14",
+      "slug": "iswl14",
+      "family": "single-wide-aluminium",
+      "configuration": "14 STEP",
+      "previousPhoto": "/images/ladders/iswl14.webp",
+      "reason": "No acceptable unique exact-model original verified. Public supplier imagery is reused, conflicting or unavailable."
+    },
+    {
+      "model": "LNL43",
+      "slug": "lnl43",
+      "family": "little-ndovu-aluminium",
+      "configuration": "4 x 3 STEP",
+      "previousPhoto": "/images/ladders/catalogue/lnl44.webp",
+      "reason": "No acceptable unique exact-model original verified. Public supplier imagery is reused, conflicting or unavailable."
+    },
+    {
+      "model": "LNL44",
+      "slug": "lnl44",
+      "family": "little-ndovu-aluminium",
+      "configuration": "4 x 4 STEP",
+      "previousPhoto": "/images/ladders/catalogue/lnl44.webp",
+      "reason": "No acceptable unique exact-model original verified. Public supplier imagery is reused, conflicting or unavailable."
+    },
+    {
+      "model": "LNL45",
+      "slug": "lnl45",
+      "family": "little-ndovu-aluminium",
+      "configuration": "4 x 5 STEP",
+      "previousPhoto": "/images/ladders/catalogue/lnl45.webp",
+      "reason": "No acceptable unique exact-model original verified. Public supplier imagery is reused, conflicting or unavailable."
+    },
+    {
+      "model": "LNL46",
+      "slug": "lnl46",
+      "family": "little-ndovu-aluminium",
+      "configuration": "4 x 6 STEP",
+      "previousPhoto": "/images/ladders/catalogue/lnl45.webp",
+      "reason": "No acceptable unique exact-model original verified. Public supplier imagery is reused, conflicting or unavailable."
+    },
+    {
+      "model": "MEL214-FRP",
+      "slug": "mel214-frp",
+      "family": "extension-fibreglass",
+      "configuration": "2 x 14 STEP",
+      "previousPhoto": "/images/ladders/mel216-frp.webp",
+      "reason": "No acceptable unique exact-model original verified. Public supplier imagery is reused, conflicting or unavailable."
+    },
+    {
+      "model": "MEL216-FRP",
+      "slug": "mel216-frp",
+      "family": "extension-fibreglass",
+      "configuration": "2 x 16 STEP",
+      "previousPhoto": "/images/ladders/mel216-frp.webp",
+      "reason": "No acceptable unique exact-model original verified. Public supplier imagery is reused, conflicting or unavailable."
+    },
+    {
+      "model": "ISL5-FRP",
+      "slug": "isl5-frp",
+      "family": "single-step-fibreglass",
+      "configuration": "5 STEP",
+      "previousPhoto": "/images/ladders/catalogue/isl5-frp.webp",
+      "reason": "No acceptable unique exact-model original verified. Public supplier imagery is reused, conflicting or unavailable."
+    },
+    {
+      "model": "ISL6-FRP",
+      "slug": "isl6-frp",
+      "family": "single-step-fibreglass",
+      "configuration": "6 STEP",
+      "previousPhoto": "/images/ladders/catalogue/isl5-frp.webp",
+      "reason": "No acceptable unique exact-model original verified. Public supplier imagery is reused, conflicting or unavailable."
+    },
+    {
+      "model": "ISL7-FRP",
+      "slug": "isl7-frp",
+      "family": "single-step-fibreglass",
+      "configuration": "7 STEP",
+      "previousPhoto": "/images/ladders/catalogue/isl5-frp.webp",
+      "reason": "No acceptable unique exact-model original verified. Public supplier imagery is reused, conflicting or unavailable."
+    },
+    {
+      "model": "ISL8-FRP",
+      "slug": "isl8-frp",
+      "family": "single-step-fibreglass",
+      "configuration": "8 STEP",
+      "previousPhoto": "/images/ladders/catalogue/isl5-frp.webp",
+      "reason": "No acceptable unique exact-model original verified. Public supplier imagery is reused, conflicting or unavailable."
+    },
+    {
+      "model": "ISL10-FRP",
+      "slug": "isl10-frp",
+      "family": "single-step-fibreglass",
+      "configuration": "10 STEP",
+      "previousPhoto": "/images/ladders/catalogue/isl5-frp.webp",
+      "reason": "No acceptable unique exact-model original verified. Public supplier imagery is reused, conflicting or unavailable."
+    },
+    {
+      "model": "ISL12-FRP",
+      "slug": "isl12-frp",
+      "family": "single-step-fibreglass",
+      "configuration": "12 STEP",
+      "previousPhoto": "/images/ladders/catalogue/isl5-frp.webp",
+      "reason": "No acceptable unique exact-model original verified. Public supplier imagery is reused, conflicting or unavailable."
+    },
+    {
+      "model": "IDSL6-FRP",
+      "slug": "idsl6-frp",
+      "family": "dual-step-fibreglass",
+      "configuration": "6 + 6 STEP",
+      "previousPhoto": "/images/ladders/catalogue/idsl12-frp.webp",
+      "reason": "No acceptable unique exact-model original verified. Public supplier imagery is reused, conflicting or unavailable."
+    },
+    {
+      "model": "IDSL7-FRP",
+      "slug": "idsl7-frp",
+      "family": "dual-step-fibreglass",
+      "configuration": "7 + 7  STEP",
+      "previousPhoto": "/images/ladders/catalogue/idsl12-frp.webp",
+      "reason": "No acceptable unique exact-model original verified. Public supplier imagery is reused, conflicting or unavailable."
+    },
+    {
+      "model": "IDSL8-FRP",
+      "slug": "idsl8-frp",
+      "family": "dual-step-fibreglass",
+      "configuration": "8 + 8 STEP",
+      "previousPhoto": "/images/ladders/catalogue/idsl12-frp.webp",
+      "reason": "No acceptable unique exact-model original verified. Public supplier imagery is reused, conflicting or unavailable."
+    },
+    {
+      "model": "IDSL10-FRP",
+      "slug": "idsl10-frp",
+      "family": "dual-step-fibreglass",
+      "configuration": "10 + 10  STEP",
+      "previousPhoto": "/images/ladders/catalogue/idsl12-frp.webp",
+      "reason": "No acceptable unique exact-model original verified. Public supplier imagery is reused, conflicting or unavailable."
+    },
+    {
+      "model": "STL6",
+      "slug": "stl6",
+      "family": "stick-aluminium",
+      "configuration": "6 STEP",
+      "previousPhoto": "/images/ladders/catalogue/stl8.webp",
+      "reason": "No acceptable unique exact-model original verified. Public supplier imagery is reused, conflicting or unavailable."
+    },
+    {
+      "model": "IDSL12-FRP",
+      "slug": "idsl12-frp",
+      "family": "dual-step-fibreglass",
+      "configuration": "12 + 12  STEP",
+      "previousPhoto": "/images/ladders/catalogue/idsl12-frp.webp",
+      "reason": "No acceptable unique exact-model original verified. Public supplier imagery is reused, conflicting or unavailable."
+    },
+    {
+      "model": "STL8",
+      "slug": "stl8",
+      "family": "stick-aluminium",
+      "configuration": "8 STEP",
+      "previousPhoto": "/images/ladders/catalogue/stl8.webp",
+      "reason": "No acceptable unique exact-model original verified. Public supplier imagery is reused, conflicting or unavailable."
+    },
+    {
+      "model": "IDSL14-FRP",
+      "slug": "idsl14-frp",
+      "family": "dual-step-fibreglass",
+      "configuration": "14 + 14  STEP",
+      "previousPhoto": "/images/ladders/catalogue/idsl12-frp.webp",
+      "reason": "No acceptable unique exact-model original verified. Public supplier imagery is reused, conflicting or unavailable."
+    },
+    {
+      "model": "STL10",
+      "slug": "stl10",
+      "family": "stick-aluminium",
+      "configuration": "10 STEP",
+      "previousPhoto": "/images/ladders/catalogue/stl8.webp",
+      "reason": "No acceptable unique exact-model original verified. Public supplier imagery is reused, conflicting or unavailable."
+    },
+    {
+      "model": "FFL212",
+      "slug": "ffl212",
+      "family": "folding-aluminium",
+      "configuration": "2 x 12 STEP",
+      "previousPhoto": "/images/ladders/catalogue/ffl212.webp",
+      "reason": "Normalized pixel comparison and visual review prove the 12-step listing repeats the 9-step FFL29 photograph at another resolution. Rejected."
+    }
+  ],
+  "primarySupplier": "Owner confirmed mepsfencing.com as the PDF source. Company name and links must stay out of customer-facing content.",
+  "sourceChecks": [
+    "Primary public catalogue.php, collection listings, prior image files and supplementary model galleries inspected.",
+    "50 additional original photos reviewed; repeated images, different configurations/materials and visibly conflicting brands rejected.",
+    "Connected Google Drive search for ladders returned no matching files.",
+    "Normalized 33\u00d732 pixel/edge review caught FFL212 reusing FFL29; FFL212 excluded."
+  ],
+  "claim": "Supplier-labelled/model-matched source imagery, not independent manufacturer or regional revision certification. Unresolved records have no family-photo fallback."
+}

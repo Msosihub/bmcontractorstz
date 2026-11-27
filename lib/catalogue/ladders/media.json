@@ -156,16 +156,16 @@
     "height": 1600
   },
   "IDSL14": {
-    "src": "/images/ladders/idsl14.webp",
-    "alt": "Imara dual step aluminium — supplier family reference",
-    "width": 1400,
-    "height": 1400
+    "src": "/images/ladders/models/idsl14.webp",
+    "alt": "IDSL14 (14 + 14 Step) Imara Dual Step Aluminium Ladder",
+    "width": 1200,
+    "height": 1200
   },
   "IDSL10": {
-    "src": "/images/ladders/idsl10.webp",
-    "alt": "Imara dual step aluminium — supplier family reference",
-    "width": 1400,
-    "height": 1400
+    "src": "/images/ladders/models/idsl10.webp",
+    "alt": "Imara IDSL10 (10 + 10 Step) Dual Step Aluminium Ladder",
+    "width": 500,
+    "height": 500
   },
   "IDSL7": {
     "src": "/images/ladders/idsl7.webp",
@@ -180,34 +180,34 @@
     "height": 1400
   },
   "IDSL5": {
-    "src": "/images/ladders/idsl5.webp",
-    "alt": "Imara dual step aluminium — supplier family reference",
-    "width": 1400,
-    "height": 1400
+    "src": "/images/ladders/models/idsl5.webp",
+    "alt": "Imara IDSL5 (5 + 5 Step) Dual Step Aluminium Ladder",
+    "width": 1000,
+    "height": 1000
   },
   "IDSL4": {
-    "src": "/images/ladders/idsl4.webp",
-    "alt": "Imara dual step aluminium — supplier family reference",
-    "width": 1400,
-    "height": 1400
+    "src": "/images/ladders/models/idsl4.webp",
+    "alt": "Imara IDSL4 (4 + 4 Step) Dual Step Aluminium Ladder",
+    "width": 816,
+    "height": 1200
   },
   "IDSL3": {
-    "src": "/images/ladders/idsl3.webp",
-    "alt": "Imara dual step aluminium — supplier family reference",
-    "width": 1400,
-    "height": 1400
+    "src": "/images/ladders/models/idsl3.webp",
+    "alt": "Imara IDSL3 (3 + 3 Step) Dual Step Aluminium Ladder",
+    "width": 480,
+    "height": 480
   },
   "IDSL2": {
-    "src": "/images/ladders/idsl2.webp",
-    "alt": "Imara dual step aluminium — supplier family reference",
-    "width": 1400,
-    "height": 1400
+    "src": "/images/ladders/models/idsl2.webp",
+    "alt": "Imara IDSL2 ( 2 + 2 Step) Dual Step Aluminium Ladder",
+    "width": 1000,
+    "height": 1000
   },
   "IDSL12": {
-    "src": "/images/ladders/idsl12.webp",
-    "alt": "Imara dual step aluminium — supplier family reference",
-    "width": 1400,
-    "height": 1400
+    "src": "/images/ladders/models/idsl12.webp",
+    "alt": "IDSL12 (12 + 12 Step) Imara Dual Step Aluminium Ladder",
+    "width": 344,
+    "height": 493
   },
   "ISWL14": {
     "src": "/images/ladders/iswl14.webp",
@@ -468,10 +468,10 @@
     "height": 600
   },
   "IDSL8": {
-    "src": "/images/ladders/idsl5.webp",
-    "alt": "Imara dual step aluminium — supplier family reference",
-    "width": 1400,
-    "height": 1400
+    "src": "/images/ladders/models/idsl8.webp",
+    "alt": "Imara IDSL8 (8 + 8 Step) Dual Step Aluminium Ladder",
+    "width": 1200,
+    "height": 1200
   },
   "TSL14": {
     "src": "/images/ladders/catalogue/tsl14.webp",
@@ -480,10 +480,10 @@
     "height": 466
   },
   "IDSL9": {
-    "src": "/images/ladders/idsl5.webp",
-    "alt": "Imara dual step aluminium — supplier family reference",
-    "width": 1400,
-    "height": 1400
+    "src": "/images/ladders/models/idsl9.webp",
+    "alt": "Imara IDSL9 (9 + 9 Step) Dual Step Aluminium Ladder",
+    "width": 333,
+    "height": 500
   },
   "TSL15": {
     "src": "/images/ladders/catalogue/tsl15.webp",
@@ -564,10 +564,10 @@
     "height": 678
   },
   "KKSL8": {
-    "src": "/images/ladders/sl6.webp",
-    "alt": "Kazi Kazi kazi kazi aluminium — supplier family reference",
-    "width": 1065,
-    "height": 1600
+    "src": "/images/ladders/models/kksl8.webp",
+    "alt": "KKSL8 (8 Step) Kazi Kazi Single Aluminium Ladder",
+    "width": 497,
+    "height": 1200
   },
   "KKSL10": {
     "src": "/images/ladders/catalogue/kksl10.webp",
@@ -588,8 +588,8 @@
     "height": 607
   },
   "KKSL14": {
-    "src": "/images/ladders/sl14.webp",
-    "alt": "Kazi Kazi kazi kazi aluminium — supplier family reference",
+    "src": "/images/ladders/models/kksl14.webp",
+    "alt": "KKSL14 (14 Step) Kazi Kazi Single Aluminium Ladder",
     "width": 762,
     "height": 1122
   },
@@ -612,8 +612,8 @@
     "height": 800
   },
   "KKSL18": {
-    "src": "/images/ladders/sl18.webp",
-    "alt": "Kazi Kazi kazi kazi aluminium — supplier family reference",
+    "src": "/images/ladders/models/kksl18.webp",
+    "alt": "KKSL18 (18 Step) Kazi Kazi Single Aluminium Ladder",
     "width": 1038,
     "height": 1128
   },
@@ -654,40 +654,40 @@
     "height": 500
   },
   "HSL3": {
-    "src": "/images/ladders/catalogue/hsl3.webp",
-    "alt": "Minara household steel — supplier family reference",
-    "width": 678,
-    "height": 452
+    "src": "/images/ladders/models/hsl3.webp",
+    "alt": "HSL3 (3 Step) Household Steel Red Ladder",
+    "width": 680,
+    "height": 680
   },
   "HSL4": {
-    "src": "/images/ladders/catalogue/hsl3.webp",
-    "alt": "Minara household steel — supplier family reference",
-    "width": 678,
-    "height": 452
+    "src": "/images/ladders/models/hsl4.webp",
+    "alt": "HSL4 (4 Step) Household Steel Red Ladder",
+    "width": 500,
+    "height": 500
   },
   "IDSL4-FRP": {
-    "src": "/images/ladders/catalogue/idsl12-frp.webp",
-    "alt": "Imara dual step fibreglass — supplier family reference",
-    "width": 515,
-    "height": 596
+    "src": "/images/ladders/models/idsl4-frp.webp",
+    "alt": "IDSL4-FRP (4 + 4 Step) Imara Dual Step Fibreglass Ladder",
+    "width": 819,
+    "height": 1400
   },
   "HSL5": {
-    "src": "/images/ladders/catalogue/hsl3.webp",
-    "alt": "Minara household steel — supplier family reference",
-    "width": 678,
-    "height": 452
+    "src": "/images/ladders/models/hsl5.webp",
+    "alt": "HSL5 (5 Step) Household Foldable Steel Red Ladder",
+    "width": 600,
+    "height": 600
   },
   "IDSL5-FRP": {
-    "src": "/images/ladders/catalogue/idsl12-frp.webp",
-    "alt": "Imara dual step fibreglass — supplier family reference",
-    "width": 515,
-    "height": 596
+    "src": "/images/ladders/models/idsl5-frp.webp",
+    "alt": "IDSL5-FRP (5 + 5 Step) Imara Dual Step Fibreglass Ladder",
+    "width": 820,
+    "height": 1000
   },
   "HSL6": {
-    "src": "/images/ladders/catalogue/hsl3.webp",
-    "alt": "Minara household steel — supplier family reference",
-    "width": 678,
-    "height": 452
+    "src": "/images/ladders/models/hsl6.webp",
+    "alt": "HSL6 (6 Step) Household Foldable Steel Red Ladder",
+    "width": 447,
+    "height": 559
   },
   "IDSL6-FRP": {
     "src": "/images/ladders/catalogue/idsl12-frp.webp",

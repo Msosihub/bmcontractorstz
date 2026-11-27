@@ -1408,12 +1408,7 @@
     "brand": "Fundi",
     "category": "folding-fibreglass",
     "generation": "2026 supplier reference",
-    "images": [
-      {
-        "src": "/images/ladders/ffl46-frp.webp",
-        "alt": "Fundi FFL46-FRP (4 x 6 STEP) (RED)"
-      }
-    ],
+    "images": [],
     "summary": {
       "en": "Folding fibreglass \u00b7 4 x 6 STEP",
       "sw": "Ngazi za fibreglass za kukunja \u00b7 4 x 6 STEP"
@@ -1456,10 +1451,10 @@
     "configuration": "4 x 6 STEP",
     "publicationState": "reference",
     "specificationStatus": "configuration-verified",
-    "imageStatus": "family-reference",
+    "imageStatus": "exact-model-image-pending",
     "codeStatus": "pdf-confirmed",
-    "imageScope": "family",
-    "imageReference": "FFL46-FRP"
+    "imageScope": "pending",
+    "imageReference": ""
   },
   {
     "slug": "mel214",
@@ -1525,12 +1520,7 @@
     "brand": "Fundi",
     "category": "folding-fibreglass",
     "generation": "2026 supplier reference",
-    "images": [
-      {
-        "src": "/images/ladders/ffl48-frp.webp",
-        "alt": "Fundi folding fibreglass \u2014 supplier family reference"
-      }
-    ],
+    "images": [],
     "summary": {
       "en": "Folding fibreglass \u00b7 4 x 7 STEP",
       "sw": "Ngazi za fibreglass za kukunja \u00b7 4 x 7 STEP"
@@ -1573,10 +1563,10 @@
     "configuration": "4 x 7 STEP",
     "publicationState": "reference",
     "specificationStatus": "configuration-verified",
-    "imageStatus": "family-reference",
+    "imageStatus": "exact-model-image-pending",
     "codeStatus": "pdf-confirmed",
-    "imageScope": "family",
-    "imageReference": "FFL48-FRP"
+    "imageScope": "pending",
+    "imageReference": ""
   },
   {
     "slug": "mel216",
@@ -1642,12 +1632,7 @@
     "brand": "Fundi",
     "category": "folding-fibreglass",
     "generation": "2026 supplier reference",
-    "images": [
-      {
-        "src": "/images/ladders/ffl48-frp.webp",
-        "alt": "Fundi FFL48-FRP (4 x 8 STEP) (RED)"
-      }
-    ],
+    "images": [],
     "summary": {
       "en": "Folding fibreglass \u00b7 4 x 8 STEP",
       "sw": "Ngazi za fibreglass za kukunja \u00b7 4 x 8 STEP"
@@ -1690,10 +1675,10 @@
     "configuration": "4 x 8 STEP",
     "publicationState": "reference",
     "specificationStatus": "configuration-verified",
-    "imageStatus": "family-reference",
+    "imageStatus": "exact-model-image-pending",
     "codeStatus": "pdf-confirmed",
-    "imageScope": "family",
-    "imageReference": "FFL48-FRP"
+    "imageScope": "pending",
+    "imageReference": ""
   },
   {
     "slug": "mel218",
@@ -2223,12 +2208,7 @@
     "brand": "Fundi",
     "category": "folding-aluminium",
     "generation": "2026 supplier reference",
-    "images": [
-      {
-        "src": "/images/ladders/ffl210.webp",
-        "alt": "Fundi FFL210 (2 x 10 STEP)"
-      }
-    ],
+    "images": [],
     "summary": {
       "en": "Folding aluminium \u00b7 2 x 10 STEP",
       "sw": "Ngazi za alumini za kukunja \u00b7 2 x 10 STEP"
@@ -2270,10 +2250,10 @@
     "configuration": "2 x 10 STEP",
     "publicationState": "reference",
     "specificationStatus": "configuration-verified",
-    "imageStatus": "family-reference",
+    "imageStatus": "exact-model-image-pending",
     "codeStatus": "pdf-confirmed",
-    "imageScope": "family",
-    "imageReference": "FFL210"
+    "imageScope": "pending",
+    "imageReference": ""
   },
   {
     "slug": "mel312",
@@ -2339,12 +2319,7 @@
     "brand": "Fundi",
     "category": "folding-aluminium",
     "generation": "2026 supplier reference",
-    "images": [
-      {
-        "src": "/images/ladders/catalogue/ffl212.webp",
-        "alt": "Fundi Folding FFL212 (2 x 12 Step) Aluminum Ladder"
-      }
-    ],
+    "images": [],
     "summary": {
       "en": "Folding aluminium \u00b7 2 x 12 STEP",
       "sw": "Ngazi za alumini za kukunja \u00b7 2 x 12 STEP"
@@ -2386,10 +2361,10 @@
     "configuration": "2 x 12 STEP",
     "publicationState": "reference",
     "specificationStatus": "configuration-verified",
-    "imageStatus": "supplier-labelled",
+    "imageStatus": "exact-model-image-pending",
     "codeStatus": "pdf-confirmed",
-    "imageScope": "model",
-    "imageReference": "FFL212"
+    "imageScope": "pending",
+    "imageReference": ""
   },
   {
     "slug": "mel314",
@@ -2455,12 +2430,7 @@
     "brand": "Fundi",
     "category": "folding-aluminium",
     "generation": "2026 supplier reference",
-    "images": [
-      {
-        "src": "/images/ladders/ffl210.webp",
-        "alt": "Fundi folding aluminium \u2014 supplier family reference"
-      }
-    ],
+    "images": [],
     "summary": {
       "en": "Folding aluminium \u00b7 2 x 14 STEP",
       "sw": "Ngazi za alumini za kukunja \u00b7 2 x 14 STEP"
@@ -2502,10 +2472,10 @@
     "configuration": "2 x 14 STEP",
     "publicationState": "reference",
     "specificationStatus": "configuration-verified",
-    "imageStatus": "family-reference",
+    "imageStatus": "exact-model-image-pending",
     "codeStatus": "pdf-confirmed",
-    "imageScope": "family",
-    "imageReference": "FFL210"
+    "imageScope": "pending",
+    "imageReference": ""
   },
   {
     "slug": "mel316",
@@ -2629,12 +2599,7 @@
     "brand": "Minara",
     "category": "telescopic-single-steel",
     "generation": "2026 supplier reference",
-    "images": [
-      {
-        "src": "/images/ladders/catalogue/tsl6.webp",
-        "alt": "Minara telescopic single steel \u2014 supplier family reference"
-      }
-    ],
+    "images": [],
     "summary": {
       "en": "Telescopic single steel \u00b7 2.3m - 6 STEP",
       "sw": "Ngazi za chuma za kurefusha, upande mmoja \u00b7 2.3m - 6 STEP"
@@ -2676,10 +2641,10 @@
     "configuration": "2.3m - 6 STEP",
     "publicationState": "reference",
     "specificationStatus": "configuration-verified",
-    "imageStatus": "family-reference",
+    "imageStatus": "exact-model-image-pending",
     "codeStatus": "pdf-confirmed",
-    "imageScope": "family",
-    "imageReference": "TSL6"
+    "imageScope": "pending",
+    "imageReference": ""
   },
   {
     "slug": "idsl2",
@@ -2689,8 +2654,8 @@
     "generation": "2026 supplier reference",
     "images": [
       {
-        "src": "/images/ladders/idsl2.webp",
-        "alt": "Imara dual step aluminium \u2014 supplier family reference"
+        "src": "/images/ladders/models/idsl2.webp",
+        "alt": "Imara IDSL2 ( 2 + 2 Step) Dual Step Aluminium Ladder"
       }
     ],
     "summary": {
@@ -2734,9 +2699,9 @@
     "configuration": "2 + 2 STEP",
     "publicationState": "reference",
     "specificationStatus": "configuration-verified",
-    "imageStatus": "family-reference",
+    "imageStatus": "supplier-model-matched",
     "codeStatus": "pdf-confirmed",
-    "imageScope": "family",
+    "imageScope": "model",
     "imageReference": "IDSL2"
   },
   {
@@ -2745,12 +2710,7 @@
     "brand": "Minara",
     "category": "telescopic-single-steel",
     "generation": "2026 supplier reference",
-    "images": [
-      {
-        "src": "/images/ladders/catalogue/tsl11.webp",
-        "alt": "Minara telescopic single steel \u2014 supplier family reference"
-      }
-    ],
+    "images": [],
     "summary": {
       "en": "Telescopic single steel \u00b7 2.7m - 7 STEP",
       "sw": "Ngazi za chuma za kurefusha, upande mmoja \u00b7 2.7m - 7 STEP"
@@ -2792,10 +2752,10 @@
     "configuration": "2.7m - 7 STEP",
     "publicationState": "reference",
     "specificationStatus": "configuration-verified",
-    "imageStatus": "family-reference",
+    "imageStatus": "exact-model-image-pending",
     "codeStatus": "pdf-confirmed",
-    "imageScope": "family",
-    "imageReference": "TSL11"
+    "imageScope": "pending",
+    "imageReference": ""
   },
   {
     "slug": "idsl3",
@@ -2805,8 +2765,8 @@
     "generation": "2026 supplier reference",
     "images": [
       {
-        "src": "/images/ladders/idsl3.webp",
-        "alt": "Imara dual step aluminium \u2014 supplier family reference"
+        "src": "/images/ladders/models/idsl3.webp",
+        "alt": "Imara IDSL3 (3 + 3 Step) Dual Step Aluminium Ladder"
       }
     ],
     "summary": {
@@ -2850,9 +2810,9 @@
     "configuration": "3 + 3 STEP",
     "publicationState": "reference",
     "specificationStatus": "configuration-verified",
-    "imageStatus": "family-reference",
+    "imageStatus": "supplier-model-matched",
     "codeStatus": "pdf-confirmed",
-    "imageScope": "family",
+    "imageScope": "model",
     "imageReference": "IDSL3"
   },
   {
@@ -2861,12 +2821,7 @@
     "brand": "Minara",
     "category": "telescopic-single-steel",
     "generation": "2026 supplier reference",
-    "images": [
-      {
-        "src": "/images/ladders/catalogue/tsl9.webp",
-        "alt": "Minara telescopic single steel \u2014 supplier family reference"
-      }
-    ],
+    "images": [],
     "summary": {
       "en": "Telescopic single steel \u00b7 3.5m - 9 STEP",
       "sw": "Ngazi za chuma za kurefusha, upande mmoja \u00b7 3.5m - 9 STEP"
@@ -2908,10 +2863,10 @@
     "configuration": "3.5m - 9 STEP",
     "publicationState": "reference",
     "specificationStatus": "configuration-verified",
-    "imageStatus": "family-reference",
+    "imageStatus": "exact-model-image-pending",
     "codeStatus": "pdf-confirmed",
-    "imageScope": "family",
-    "imageReference": "TSL9"
+    "imageScope": "pending",
+    "imageReference": ""
   },
   {
     "slug": "idsl4",
@@ -2921,8 +2876,8 @@
     "generation": "2026 supplier reference",
     "images": [
       {
-        "src": "/images/ladders/idsl4.webp",
-        "alt": "Imara dual step aluminium \u2014 supplier family reference"
+        "src": "/images/ladders/models/idsl4.webp",
+        "alt": "Imara IDSL4 (4 + 4 Step) Dual Step Aluminium Ladder"
       }
     ],
     "summary": {
@@ -2966,9 +2921,9 @@
     "configuration": "4 + 4 STEP",
     "publicationState": "reference",
     "specificationStatus": "configuration-verified",
-    "imageStatus": "family-reference",
+    "imageStatus": "supplier-model-matched",
     "codeStatus": "pdf-confirmed",
-    "imageScope": "family",
+    "imageScope": "model",
     "imageReference": "IDSL4"
   },
   {
@@ -2977,12 +2932,7 @@
     "brand": "Minara",
     "category": "telescopic-single-steel",
     "generation": "2026 supplier reference",
-    "images": [
-      {
-        "src": "/images/ladders/catalogue/tsl10.webp",
-        "alt": "Minara telescopic single steel \u2014 supplier family reference"
-      }
-    ],
+    "images": [],
     "summary": {
       "en": "Telescopic single steel \u00b7 3.9m - 10 STEP",
       "sw": "Ngazi za chuma za kurefusha, upande mmoja \u00b7 3.9m - 10 STEP"
@@ -3024,10 +2974,10 @@
     "configuration": "3.9m - 10 STEP",
     "publicationState": "reference",
     "specificationStatus": "configuration-verified",
-    "imageStatus": "family-reference",
+    "imageStatus": "exact-model-image-pending",
     "codeStatus": "pdf-confirmed",
-    "imageScope": "family",
-    "imageReference": "TSL10"
+    "imageScope": "pending",
+    "imageReference": ""
   },
   {
     "slug": "idsl5",
@@ -3037,8 +2987,8 @@
     "generation": "2026 supplier reference",
     "images": [
       {
-        "src": "/images/ladders/idsl5.webp",
-        "alt": "Imara dual step aluminium \u2014 supplier family reference"
+        "src": "/images/ladders/models/idsl5.webp",
+        "alt": "Imara IDSL5 (5 + 5 Step) Dual Step Aluminium Ladder"
       }
     ],
     "summary": {
@@ -3082,9 +3032,9 @@
     "configuration": "5 + 5 STEP",
     "publicationState": "reference",
     "specificationStatus": "configuration-verified",
-    "imageStatus": "family-reference",
+    "imageStatus": "supplier-model-matched",
     "codeStatus": "pdf-confirmed",
-    "imageScope": "family",
+    "imageScope": "model",
     "imageReference": "IDSL5"
   },
   {
@@ -3093,12 +3043,7 @@
     "brand": "Minara",
     "category": "telescopic-single-steel",
     "generation": "2026 supplier reference",
-    "images": [
-      {
-        "src": "/images/ladders/catalogue/tsl11.webp",
-        "alt": "Minara telescopic single steel \u2014 supplier family reference"
-      }
-    ],
+    "images": [],
     "summary": {
       "en": "Telescopic single steel \u00b7 4.3m - 11 STEP",
       "sw": "Ngazi za chuma za kurefusha, upande mmoja \u00b7 4.3m - 11 STEP"
@@ -3140,10 +3085,10 @@
     "configuration": "4.3m - 11 STEP",
     "publicationState": "reference",
     "specificationStatus": "configuration-verified",
-    "imageStatus": "family-reference",
+    "imageStatus": "exact-model-image-pending",
     "codeStatus": "pdf-confirmed",
-    "imageScope": "family",
-    "imageReference": "TSL11"
+    "imageScope": "pending",
+    "imageReference": ""
   },
   {
     "slug": "idsl6",
@@ -3151,12 +3096,7 @@
     "brand": "Imara",
     "category": "dual-step-aluminium",
     "generation": "2026 supplier reference",
-    "images": [
-      {
-        "src": "/images/ladders/idsl6.webp",
-        "alt": "Imara dual step aluminium \u2014 supplier family reference"
-      }
-    ],
+    "images": [],
     "summary": {
       "en": "Dual-step aluminium \u00b7 6 + 6 STEP",
       "sw": "Ngazi za alumini za kupandia pande mbili \u00b7 6 + 6 STEP"
@@ -3198,10 +3138,10 @@
     "configuration": "6 + 6 STEP",
     "publicationState": "reference",
     "specificationStatus": "configuration-verified",
-    "imageStatus": "family-reference",
+    "imageStatus": "exact-model-image-pending",
     "codeStatus": "pdf-confirmed",
-    "imageScope": "family",
-    "imageReference": "IDSL6"
+    "imageScope": "pending",
+    "imageReference": ""
   },
   {
     "slug": "tsl12",
@@ -3209,12 +3149,7 @@
     "brand": "Minara",
     "category": "telescopic-single-steel",
     "generation": "2026 supplier reference",
-    "images": [
-      {
-        "src": "/images/ladders/catalogue/tsl12.webp",
-        "alt": "Minara telescopic single steel \u2014 supplier family reference"
-      }
-    ],
+    "images": [],
     "summary": {
       "en": "Telescopic single steel \u00b7 4.7m - 12 STEP",
       "sw": "Ngazi za chuma za kurefusha, upande mmoja \u00b7 4.7m - 12 STEP"
@@ -3256,10 +3191,10 @@
     "configuration": "4.7m - 12 STEP",
     "publicationState": "reference",
     "specificationStatus": "configuration-verified",
-    "imageStatus": "family-reference",
+    "imageStatus": "exact-model-image-pending",
     "codeStatus": "pdf-confirmed",
-    "imageScope": "family",
-    "imageReference": "TSL12"
+    "imageScope": "pending",
+    "imageReference": ""
   },
   {
     "slug": "idsl7",
@@ -3267,12 +3202,7 @@
     "brand": "Imara",
     "category": "dual-step-aluminium",
     "generation": "2026 supplier reference",
-    "images": [
-      {
-        "src": "/images/ladders/idsl7.webp",
-        "alt": "Imara dual step aluminium \u2014 supplier family reference"
-      }
-    ],
+    "images": [],
     "summary": {
       "en": "Dual-step aluminium \u00b7 7 + 7 STEP",
       "sw": "Ngazi za alumini za kupandia pande mbili \u00b7 7 + 7 STEP"
@@ -3314,10 +3244,10 @@
     "configuration": "7 + 7 STEP",
     "publicationState": "reference",
     "specificationStatus": "configuration-verified",
-    "imageStatus": "family-reference",
+    "imageStatus": "exact-model-image-pending",
     "codeStatus": "pdf-confirmed",
-    "imageScope": "family",
-    "imageReference": "IDSL7"
+    "imageScope": "pending",
+    "imageReference": ""
   },
   {
     "slug": "tsl13",
@@ -3325,12 +3255,7 @@
     "brand": "Minara",
     "category": "telescopic-single-steel",
     "generation": "2026 supplier reference",
-    "images": [
-      {
-        "src": "/images/ladders/catalogue/tsl13.webp",
-        "alt": "Minara telescopic single steel \u2014 supplier family reference"
-      }
-    ],
+    "images": [],
     "summary": {
       "en": "Telescopic single steel \u00b7 5.1m - 13 STEP",
       "sw": "Ngazi za chuma za kurefusha, upande mmoja \u00b7 5.1m - 13 STEP"
@@ -3372,10 +3297,10 @@
     "configuration": "5.1m - 13 STEP",
     "publicationState": "reference",
     "specificationStatus": "configuration-verified",
-    "imageStatus": "family-reference",
+    "imageStatus": "exact-model-image-pending",
     "codeStatus": "pdf-confirmed",
-    "imageScope": "family",
-    "imageReference": "TSL13"
+    "imageScope": "pending",
+    "imageReference": ""
   },
   {
     "slug": "idsl8",
@@ -3385,8 +3310,8 @@
     "generation": "2026 supplier reference",
     "images": [
       {
-        "src": "/images/ladders/idsl5.webp",
-        "alt": "Imara dual step aluminium \u2014 supplier family reference"
+        "src": "/images/ladders/models/idsl8.webp",
+        "alt": "Imara IDSL8 (8 + 8 Step) Dual Step Aluminium Ladder"
       }
     ],
     "summary": {
@@ -3430,10 +3355,10 @@
     "configuration": "8 + 8 STEP",
     "publicationState": "reference",
     "specificationStatus": "configuration-verified",
-    "imageStatus": "family-reference",
+    "imageStatus": "supplier-model-matched",
     "codeStatus": "pdf-confirmed",
-    "imageScope": "family",
-    "imageReference": "IDSL5"
+    "imageScope": "model",
+    "imageReference": "IDSL8"
   },
   {
     "slug": "tsl14",
@@ -3441,12 +3366,7 @@
     "brand": "Minara",
     "category": "telescopic-single-steel",
     "generation": "2026 supplier reference",
-    "images": [
-      {
-        "src": "/images/ladders/catalogue/tsl14.webp",
-        "alt": "Minara telescopic single steel \u2014 supplier family reference"
-      }
-    ],
+    "images": [],
     "summary": {
       "en": "Telescopic single steel \u00b7 5.5m - 14 STEP",
       "sw": "Ngazi za chuma za kurefusha, upande mmoja \u00b7 5.5m - 14 STEP"
@@ -3488,10 +3408,10 @@
     "configuration": "5.5m - 14 STEP",
     "publicationState": "reference",
     "specificationStatus": "configuration-verified",
-    "imageStatus": "family-reference",
+    "imageStatus": "exact-model-image-pending",
     "codeStatus": "pdf-confirmed",
-    "imageScope": "family",
-    "imageReference": "TSL14"
+    "imageScope": "pending",
+    "imageReference": ""
   },
   {
     "slug": "idsl9",
@@ -3501,8 +3421,8 @@
     "generation": "2026 supplier reference",
     "images": [
       {
-        "src": "/images/ladders/idsl5.webp",
-        "alt": "Imara dual step aluminium \u2014 supplier family reference"
+        "src": "/images/ladders/models/idsl9.webp",
+        "alt": "Imara IDSL9 (9 + 9 Step) Dual Step Aluminium Ladder"
       }
     ],
     "summary": {
@@ -3546,10 +3466,10 @@
     "configuration": "9 + 9 STEP",
     "publicationState": "reference",
     "specificationStatus": "configuration-verified",
-    "imageStatus": "family-reference",
+    "imageStatus": "supplier-model-matched",
     "codeStatus": "pdf-confirmed",
-    "imageScope": "family",
-    "imageReference": "IDSL5"
+    "imageScope": "model",
+    "imageReference": "IDSL9"
   },
   {
     "slug": "tsl15",
@@ -3557,12 +3477,7 @@
     "brand": "Minara",
     "category": "telescopic-single-steel",
     "generation": "2026 supplier reference",
-    "images": [
-      {
-        "src": "/images/ladders/catalogue/tsl15.webp",
-        "alt": "Minara telescopic single steel \u2014 supplier family reference"
-      }
-    ],
+    "images": [],
     "summary": {
       "en": "Telescopic single steel \u00b7 5.9m - 15 STEP",
       "sw": "Ngazi za chuma za kurefusha, upande mmoja \u00b7 5.9m - 15 STEP"
@@ -3604,10 +3519,10 @@
     "configuration": "5.9m - 15 STEP",
     "publicationState": "reference",
     "specificationStatus": "configuration-verified",
-    "imageStatus": "family-reference",
+    "imageStatus": "exact-model-image-pending",
     "codeStatus": "pdf-confirmed",
-    "imageScope": "family",
-    "imageReference": "TSL15"
+    "imageScope": "pending",
+    "imageReference": ""
   },
   {
     "slug": "idsl10",
@@ -3617,8 +3532,8 @@
     "generation": "2026 supplier reference",
     "images": [
       {
-        "src": "/images/ladders/idsl10.webp",
-        "alt": "Imara dual step aluminium \u2014 supplier family reference"
+        "src": "/images/ladders/models/idsl10.webp",
+        "alt": "Imara IDSL10 (10 + 10 Step) Dual Step Aluminium Ladder"
       }
     ],
     "summary": {
@@ -3662,9 +3577,9 @@
     "configuration": "10 + 10 STEP",
     "publicationState": "reference",
     "specificationStatus": "configuration-verified",
-    "imageStatus": "family-reference",
+    "imageStatus": "supplier-model-matched",
     "codeStatus": "pdf-confirmed",
-    "imageScope": "family",
+    "imageScope": "model",
     "imageReference": "IDSL10"
   },
   {
@@ -3675,8 +3590,8 @@
     "generation": "2026 supplier reference",
     "images": [
       {
-        "src": "/images/ladders/idsl12.webp",
-        "alt": "Imara dual step aluminium \u2014 supplier family reference"
+        "src": "/images/ladders/models/idsl12.webp",
+        "alt": "IDSL12 (12 + 12 Step) Imara Dual Step Aluminium Ladder"
       }
     ],
     "summary": {
@@ -3720,9 +3635,9 @@
     "configuration": "12 + 12 STEP",
     "publicationState": "reference",
     "specificationStatus": "configuration-verified",
-    "imageStatus": "family-reference",
+    "imageStatus": "supplier-model-matched",
     "codeStatus": "pdf-confirmed",
-    "imageScope": "family",
+    "imageScope": "model",
     "imageReference": "IDSL12"
   },
   {
@@ -3733,8 +3648,8 @@
     "generation": "2026 supplier reference",
     "images": [
       {
-        "src": "/images/ladders/idsl14.webp",
-        "alt": "Imara dual step aluminium \u2014 supplier family reference"
+        "src": "/images/ladders/models/idsl14.webp",
+        "alt": "IDSL14 (14 + 14 Step) Imara Dual Step Aluminium Ladder"
       }
     ],
     "summary": {
@@ -3778,9 +3693,9 @@
     "configuration": "14 + 14 STEP",
     "publicationState": "reference",
     "specificationStatus": "configuration-verified",
-    "imageStatus": "family-reference",
+    "imageStatus": "supplier-model-matched",
     "codeStatus": "pdf-confirmed",
-    "imageScope": "family",
+    "imageScope": "model",
     "imageReference": "IDSL14"
   },
   {
@@ -3847,12 +3762,7 @@
     "brand": "Minara",
     "category": "telescopic-double-steel",
     "generation": "2026 supplier reference",
-    "images": [
-      {
-        "src": "/images/ladders/catalogue/tdl5.webp",
-        "alt": "Minara telescopic double steel \u2014 supplier family reference"
-      }
-    ],
+    "images": [],
     "summary": {
       "en": "Telescopic double steel \u00b7 2.1m x 2 (4.2m - 5+5 STEP)",
       "sw": "Ngazi za chuma za kurefusha, pande mbili \u00b7 2.1m x 2 (4.2m - 5+5 STEP)"
@@ -3894,10 +3804,10 @@
     "configuration": "2.1m x 2 (4.2m - 5+5 STEP)",
     "publicationState": "reference",
     "specificationStatus": "configuration-verified",
-    "imageStatus": "family-reference",
+    "imageStatus": "exact-model-image-pending",
     "codeStatus": "pdf-confirmed",
-    "imageScope": "family",
-    "imageReference": "TDL5"
+    "imageScope": "pending",
+    "imageReference": ""
   },
   {
     "slug": "tdl6",
@@ -3905,12 +3815,7 @@
     "brand": "Minara",
     "category": "telescopic-double-steel",
     "generation": "2026 supplier reference",
-    "images": [
-      {
-        "src": "/images/ladders/catalogue/tdl5.webp",
-        "alt": "Minara telescopic double steel \u2014 supplier family reference"
-      }
-    ],
+    "images": [],
     "summary": {
       "en": "Telescopic double steel \u00b7 2.5m x 2 (5.0m - 6+6 STEP)",
       "sw": "Ngazi za chuma za kurefusha, pande mbili \u00b7 2.5m x 2 (5.0m - 6+6 STEP)"
@@ -3952,10 +3857,10 @@
     "configuration": "2.5m x 2 (5.0m - 6+6 STEP)",
     "publicationState": "reference",
     "specificationStatus": "configuration-verified",
-    "imageStatus": "family-reference",
+    "imageStatus": "exact-model-image-pending",
     "codeStatus": "pdf-confirmed",
-    "imageScope": "family",
-    "imageReference": "TDL5"
+    "imageScope": "pending",
+    "imageReference": ""
   },
   {
     "slug": "iswl6",
@@ -4021,12 +3926,7 @@
     "brand": "Minara",
     "category": "telescopic-double-steel",
     "generation": "2026 supplier reference",
-    "images": [
-      {
-        "src": "/images/ladders/catalogue/tdl5.webp",
-        "alt": "Minara telescopic double steel \u2014 supplier family reference"
-      }
-    ],
+    "images": [],
     "summary": {
       "en": "Telescopic double steel \u00b7 2.9m x 2 (5.8m - 7+7 STEP)",
       "sw": "Ngazi za chuma za kurefusha, pande mbili \u00b7 2.9m x 2 (5.8m - 7+7 STEP)"
@@ -4068,10 +3968,10 @@
     "configuration": "2.9m x 2 (5.8m - 7+7 STEP)",
     "publicationState": "reference",
     "specificationStatus": "configuration-verified",
-    "imageStatus": "family-reference",
+    "imageStatus": "exact-model-image-pending",
     "codeStatus": "pdf-confirmed",
-    "imageScope": "family",
-    "imageReference": "TDL5"
+    "imageScope": "pending",
+    "imageReference": ""
   },
   {
     "slug": "iswl8",
@@ -4137,12 +4037,7 @@
     "brand": "Minara",
     "category": "telescopic-double-steel",
     "generation": "2026 supplier reference",
-    "images": [
-      {
-        "src": "/images/ladders/catalogue/tdl5.webp",
-        "alt": "Minara telescopic double steel \u2014 supplier family reference"
-      }
-    ],
+    "images": [],
     "summary": {
       "en": "Telescopic double steel \u00b7 3.3m x 2 (6.6m - 8+8 STEP)",
       "sw": "Ngazi za chuma za kurefusha, pande mbili \u00b7 3.3m x 2 (6.6m - 8+8 STEP)"
@@ -4184,10 +4079,10 @@
     "configuration": "3.3m x 2 (6.6m - 8+8 STEP)",
     "publicationState": "reference",
     "specificationStatus": "configuration-verified",
-    "imageStatus": "family-reference",
+    "imageStatus": "exact-model-image-pending",
     "codeStatus": "pdf-confirmed",
-    "imageScope": "family",
-    "imageReference": "TDL5"
+    "imageScope": "pending",
+    "imageReference": ""
   },
   {
     "slug": "iswl10",
@@ -4253,12 +4148,7 @@
     "brand": "Minara",
     "category": "telescopic-double-steel",
     "generation": "2026 supplier reference",
-    "images": [
-      {
-        "src": "/images/ladders/catalogue/tdl5.webp",
-        "alt": "Minara telescopic double steel \u2014 supplier family reference"
-      }
-    ],
+    "images": [],
     "summary": {
       "en": "Telescopic double steel \u00b7 3.7m x 2 (7.4m - 9+9 STEP)",
       "sw": "Ngazi za chuma za kurefusha, pande mbili \u00b7 3.7m x 2 (7.4m - 9+9 STEP)"
@@ -4300,10 +4190,10 @@
     "configuration": "3.7m x 2 (7.4m - 9+9 STEP)",
     "publicationState": "reference",
     "specificationStatus": "configuration-verified",
-    "imageStatus": "family-reference",
+    "imageStatus": "exact-model-image-pending",
     "codeStatus": "pdf-confirmed",
-    "imageScope": "family",
-    "imageReference": "TDL5"
+    "imageScope": "pending",
+    "imageReference": ""
   },
   {
     "slug": "iswl12",
@@ -4369,12 +4259,7 @@
     "brand": "Imara",
     "category": "single-wide-aluminium",
     "generation": "2026 supplier reference",
-    "images": [
-      {
-        "src": "/images/ladders/iswl14.webp",
-        "alt": "Imara ISWL14 ( 14 STEP )"
-      }
-    ],
+    "images": [],
     "summary": {
       "en": "Single-wide aluminium \u00b7 14 STEP",
       "sw": "Ngazi pana za alumini \u00b7 14 STEP"
@@ -4416,10 +4301,10 @@
     "configuration": "14 STEP",
     "publicationState": "reference",
     "specificationStatus": "configuration-verified",
-    "imageStatus": "family-reference",
+    "imageStatus": "exact-model-image-pending",
     "codeStatus": "pdf-confirmed",
-    "imageScope": "family",
-    "imageReference": "ISWL14"
+    "imageScope": "pending",
+    "imageReference": ""
   },
   {
     "slug": "lnl43",
@@ -4427,12 +4312,7 @@
     "brand": "Little Ndovu",
     "category": "little-ndovu-aluminium",
     "generation": "2026 supplier reference",
-    "images": [
-      {
-        "src": "/images/ladders/catalogue/lnl44.webp",
-        "alt": "Little Ndovu little ndovu aluminium \u2014 supplier family reference"
-      }
-    ],
+    "images": [],
     "summary": {
       "en": "Little Ndovu aluminium \u00b7 4 x 3 STEP",
       "sw": "Ngazi za alumini Little Ndovu \u00b7 4 x 3 STEP"
@@ -4474,10 +4354,10 @@
     "configuration": "4 x 3 STEP",
     "publicationState": "reference",
     "specificationStatus": "configuration-verified",
-    "imageStatus": "family-reference",
+    "imageStatus": "exact-model-image-pending",
     "codeStatus": "pdf-confirmed",
-    "imageScope": "family",
-    "imageReference": "LNL44"
+    "imageScope": "pending",
+    "imageReference": ""
   },
   {
     "slug": "lnl44",
@@ -4485,12 +4365,7 @@
     "brand": "Little Ndovu",
     "category": "little-ndovu-aluminium",
     "generation": "2026 supplier reference",
-    "images": [
-      {
-        "src": "/images/ladders/catalogue/lnl44.webp",
-        "alt": "Little Ndovu little ndovu aluminium \u2014 supplier family reference"
-      }
-    ],
+    "images": [],
     "summary": {
       "en": "Little Ndovu aluminium \u00b7 4 x 4 STEP",
       "sw": "Ngazi za alumini Little Ndovu \u00b7 4 x 4 STEP"
@@ -4532,10 +4407,10 @@
     "configuration": "4 x 4 STEP",
     "publicationState": "reference",
     "specificationStatus": "configuration-verified",
-    "imageStatus": "family-reference",
+    "imageStatus": "exact-model-image-pending",
     "codeStatus": "pdf-confirmed",
-    "imageScope": "family",
-    "imageReference": "LNL44"
+    "imageScope": "pending",
+    "imageReference": ""
   },
   {
     "slug": "mel28-frp",
@@ -4602,12 +4477,7 @@
     "brand": "Little Ndovu",
     "category": "little-ndovu-aluminium",
     "generation": "2026 supplier reference",
-    "images": [
-      {
-        "src": "/images/ladders/catalogue/lnl45.webp",
-        "alt": "Little Ndovu little ndovu aluminium \u2014 supplier family reference"
-      }
-    ],
+    "images": [],
     "summary": {
       "en": "Little Ndovu aluminium \u00b7 4 x 5 STEP",
       "sw": "Ngazi za alumini Little Ndovu \u00b7 4 x 5 STEP"
@@ -4649,10 +4519,10 @@
     "configuration": "4 x 5 STEP",
     "publicationState": "reference",
     "specificationStatus": "configuration-verified",
-    "imageStatus": "family-reference",
+    "imageStatus": "exact-model-image-pending",
     "codeStatus": "pdf-confirmed",
-    "imageScope": "family",
-    "imageReference": "LNL45"
+    "imageScope": "pending",
+    "imageReference": ""
   },
   {
     "slug": "mel210-frp",
@@ -4719,12 +4589,7 @@
     "brand": "Little Ndovu",
     "category": "little-ndovu-aluminium",
     "generation": "2026 supplier reference",
-    "images": [
-      {
-        "src": "/images/ladders/catalogue/lnl45.webp",
-        "alt": "Little Ndovu little ndovu aluminium \u2014 supplier family reference"
-      }
-    ],
+    "images": [],
     "summary": {
       "en": "Little Ndovu aluminium \u00b7 4 x 6 STEP",
       "sw": "Ngazi za alumini Little Ndovu \u00b7 4 x 6 STEP"
@@ -4766,10 +4631,10 @@
     "configuration": "4 x 6 STEP",
     "publicationState": "reference",
     "specificationStatus": "configuration-verified",
-    "imageStatus": "family-reference",
+    "imageStatus": "exact-model-image-pending",
     "codeStatus": "pdf-confirmed",
-    "imageScope": "family",
-    "imageReference": "LNL45"
+    "imageScope": "pending",
+    "imageReference": ""
   },
   {
     "slug": "mel212-frp",
@@ -4836,12 +4701,7 @@
     "brand": "Marangi",
     "category": "extension-fibreglass",
     "generation": "2026 supplier reference",
-    "images": [
-      {
-        "src": "/images/ladders/mel216-frp.webp",
-        "alt": "Marangi extension fibreglass \u2014 supplier family reference"
-      }
-    ],
+    "images": [],
     "summary": {
       "en": "Extension fibreglass \u00b7 2 x 14 STEP",
       "sw": "Ngazi za fibreglass za kurefusha \u00b7 2 x 14 STEP"
@@ -4884,10 +4744,10 @@
     "configuration": "2 x 14 STEP",
     "publicationState": "reference",
     "specificationStatus": "configuration-verified",
-    "imageStatus": "family-reference",
+    "imageStatus": "exact-model-image-pending",
     "codeStatus": "pdf-confirmed",
-    "imageScope": "family",
-    "imageReference": "MEL216-FRP"
+    "imageScope": "pending",
+    "imageReference": ""
   },
   {
     "slug": "mel216-frp",
@@ -4895,12 +4755,7 @@
     "brand": "Marangi",
     "category": "extension-fibreglass",
     "generation": "2026 supplier reference",
-    "images": [
-      {
-        "src": "/images/ladders/mel216-frp.webp",
-        "alt": "Marangi MEL216-FRP ( 2 x 16 STEP )"
-      }
-    ],
+    "images": [],
     "summary": {
       "en": "Extension fibreglass \u00b7 2 x 16 STEP",
       "sw": "Ngazi za fibreglass za kurefusha \u00b7 2 x 16 STEP"
@@ -4943,10 +4798,10 @@
     "configuration": "2 x 16 STEP",
     "publicationState": "reference",
     "specificationStatus": "configuration-verified",
-    "imageStatus": "family-reference",
+    "imageStatus": "exact-model-image-pending",
     "codeStatus": "pdf-confirmed",
-    "imageScope": "family",
-    "imageReference": "MEL216-FRP"
+    "imageScope": "pending",
+    "imageReference": ""
   },
   {
     "slug": "mel220-frp",
@@ -5073,8 +4928,8 @@
     "generation": "2026 supplier reference",
     "images": [
       {
-        "src": "/images/ladders/sl6.webp",
-        "alt": "Kazi Kazi kazi kazi aluminium \u2014 supplier family reference"
+        "src": "/images/ladders/models/kksl8.webp",
+        "alt": "KKSL8 (8 Step) Kazi Kazi Single Aluminium Ladder"
       }
     ],
     "summary": {
@@ -5118,10 +4973,10 @@
     "configuration": "8 STEP",
     "publicationState": "reference",
     "specificationStatus": "configuration-verified",
-    "imageStatus": "family-reference",
+    "imageStatus": "supplier-model-matched",
     "codeStatus": "supplier-code-discrepancy",
-    "imageScope": "family",
-    "imageReference": "SL6"
+    "imageScope": "model",
+    "imageReference": "KKSL8"
   },
   {
     "slug": "kksl10",
@@ -5306,8 +5161,8 @@
     "generation": "2026 supplier reference",
     "images": [
       {
-        "src": "/images/ladders/sl14.webp",
-        "alt": "Kazi Kazi kazi kazi aluminium \u2014 supplier family reference"
+        "src": "/images/ladders/models/kksl14.webp",
+        "alt": "KKSL14 (14 Step) Kazi Kazi Single Aluminium Ladder"
       }
     ],
     "summary": {
@@ -5351,10 +5206,10 @@
     "configuration": "14 STEP",
     "publicationState": "reference",
     "specificationStatus": "configuration-verified",
-    "imageStatus": "family-reference",
+    "imageStatus": "supplier-model-matched",
     "codeStatus": "supplier-code-discrepancy",
-    "imageScope": "family",
-    "imageReference": "SL14"
+    "imageScope": "model",
+    "imageReference": "KKSL14"
   },
   {
     "slug": "isl5-frp",
@@ -5362,12 +5217,7 @@
     "brand": "Imara",
     "category": "single-step-fibreglass",
     "generation": "2026 supplier reference",
-    "images": [
-      {
-        "src": "/images/ladders/catalogue/isl5-frp.webp",
-        "alt": "Imara Single Step ISL5-FRP 5 STEP Fibreglass Ladder"
-      }
-    ],
+    "images": [],
     "summary": {
       "en": "Single-step fibreglass \u00b7 5 STEP",
       "sw": "Ngazi za fibreglass za kupandia upande mmoja \u00b7 5 STEP"
@@ -5410,10 +5260,10 @@
     "configuration": "5 STEP",
     "publicationState": "reference",
     "specificationStatus": "configuration-verified",
-    "imageStatus": "family-reference",
+    "imageStatus": "exact-model-image-pending",
     "codeStatus": "pdf-confirmed",
-    "imageScope": "family",
-    "imageReference": "ISL5-FRP"
+    "imageScope": "pending",
+    "imageReference": ""
   },
   {
     "slug": "kksl16",
@@ -5479,12 +5329,7 @@
     "brand": "Imara",
     "category": "single-step-fibreglass",
     "generation": "2026 supplier reference",
-    "images": [
-      {
-        "src": "/images/ladders/catalogue/isl5-frp.webp",
-        "alt": "Imara single step fibreglass \u2014 supplier family reference"
-      }
-    ],
+    "images": [],
     "summary": {
       "en": "Single-step fibreglass \u00b7 6 STEP",
       "sw": "Ngazi za fibreglass za kupandia upande mmoja \u00b7 6 STEP"
@@ -5527,10 +5372,10 @@
     "configuration": "6 STEP",
     "publicationState": "reference",
     "specificationStatus": "configuration-verified",
-    "imageStatus": "family-reference",
+    "imageStatus": "exact-model-image-pending",
     "codeStatus": "pdf-confirmed",
-    "imageScope": "family",
-    "imageReference": "ISL5-FRP"
+    "imageScope": "pending",
+    "imageReference": ""
   },
   {
     "slug": "kksl18",
@@ -5540,8 +5385,8 @@
     "generation": "2026 supplier reference",
     "images": [
       {
-        "src": "/images/ladders/sl18.webp",
-        "alt": "Kazi Kazi kazi kazi aluminium \u2014 supplier family reference"
+        "src": "/images/ladders/models/kksl18.webp",
+        "alt": "KKSL18 (18 Step) Kazi Kazi Single Aluminium Ladder"
       }
     ],
     "summary": {
@@ -5585,10 +5430,10 @@
     "configuration": "18 STEP",
     "publicationState": "reference",
     "specificationStatus": "configuration-verified",
-    "imageStatus": "family-reference",
+    "imageStatus": "supplier-model-matched",
     "codeStatus": "supplier-code-discrepancy",
-    "imageScope": "family",
-    "imageReference": "SL18"
+    "imageScope": "model",
+    "imageReference": "KKSL18"
   },
   {
     "slug": "isl7-frp",
@@ -5596,12 +5441,7 @@
     "brand": "Imara",
     "category": "single-step-fibreglass",
     "generation": "2026 supplier reference",
-    "images": [
-      {
-        "src": "/images/ladders/catalogue/isl5-frp.webp",
-        "alt": "Imara single step fibreglass \u2014 supplier family reference"
-      }
-    ],
+    "images": [],
     "summary": {
       "en": "Single-step fibreglass \u00b7 7 STEP",
       "sw": "Ngazi za fibreglass za kupandia upande mmoja \u00b7 7 STEP"
@@ -5644,10 +5484,10 @@
     "configuration": "7 STEP",
     "publicationState": "reference",
     "specificationStatus": "configuration-verified",
-    "imageStatus": "family-reference",
+    "imageStatus": "exact-model-image-pending",
     "codeStatus": "pdf-confirmed",
-    "imageScope": "family",
-    "imageReference": "ISL5-FRP"
+    "imageScope": "pending",
+    "imageReference": ""
   },
   {
     "slug": "kksl20",
@@ -5713,12 +5553,7 @@
     "brand": "Imara",
     "category": "single-step-fibreglass",
     "generation": "2026 supplier reference",
-    "images": [
-      {
-        "src": "/images/ladders/catalogue/isl5-frp.webp",
-        "alt": "Imara single step fibreglass \u2014 supplier family reference"
-      }
-    ],
+    "images": [],
     "summary": {
       "en": "Single-step fibreglass \u00b7 8 STEP",
       "sw": "Ngazi za fibreglass za kupandia upande mmoja \u00b7 8 STEP"
@@ -5761,10 +5596,10 @@
     "configuration": "8 STEP",
     "publicationState": "reference",
     "specificationStatus": "configuration-verified",
-    "imageStatus": "family-reference",
+    "imageStatus": "exact-model-image-pending",
     "codeStatus": "pdf-confirmed",
-    "imageScope": "family",
-    "imageReference": "ISL5-FRP"
+    "imageScope": "pending",
+    "imageReference": ""
   },
   {
     "slug": "isl10-frp",
@@ -5772,12 +5607,7 @@
     "brand": "Imara",
     "category": "single-step-fibreglass",
     "generation": "2026 supplier reference",
-    "images": [
-      {
-        "src": "/images/ladders/catalogue/isl5-frp.webp",
-        "alt": "Imara single step fibreglass \u2014 supplier family reference"
-      }
-    ],
+    "images": [],
     "summary": {
       "en": "Single-step fibreglass \u00b7 10 STEP",
       "sw": "Ngazi za fibreglass za kupandia upande mmoja \u00b7 10 STEP"
@@ -5820,10 +5650,10 @@
     "configuration": "10 STEP",
     "publicationState": "reference",
     "specificationStatus": "configuration-verified",
-    "imageStatus": "family-reference",
+    "imageStatus": "exact-model-image-pending",
     "codeStatus": "pdf-confirmed",
-    "imageScope": "family",
-    "imageReference": "ISL5-FRP"
+    "imageScope": "pending",
+    "imageReference": ""
   },
   {
     "slug": "isl12-frp",
@@ -5831,12 +5661,7 @@
     "brand": "Imara",
     "category": "single-step-fibreglass",
     "generation": "2026 supplier reference",
-    "images": [
-      {
-        "src": "/images/ladders/catalogue/isl5-frp.webp",
-        "alt": "Imara single step fibreglass \u2014 supplier family reference"
-      }
-    ],
+    "images": [],
     "summary": {
       "en": "Single-step fibreglass \u00b7 12 STEP",
       "sw": "Ngazi za fibreglass za kupandia upande mmoja \u00b7 12 STEP"
@@ -5879,10 +5704,10 @@
     "configuration": "12 STEP",
     "publicationState": "reference",
     "specificationStatus": "configuration-verified",
-    "imageStatus": "family-reference",
+    "imageStatus": "exact-model-image-pending",
     "codeStatus": "pdf-confirmed",
-    "imageScope": "family",
-    "imageReference": "ISL5-FRP"
+    "imageScope": "pending",
+    "imageReference": ""
   },
   {
     "slug": "hsl2",
@@ -5951,8 +5776,8 @@
     "generation": "2026 supplier reference",
     "images": [
       {
-        "src": "/images/ladders/catalogue/hsl3.webp",
-        "alt": "Minara household steel \u2014 supplier family reference"
+        "src": "/images/ladders/models/hsl3.webp",
+        "alt": "HSL3 (3 Step) Household Steel Red Ladder"
       }
     ],
     "summary": {
@@ -5997,9 +5822,9 @@
     "configuration": "3 STEP",
     "publicationState": "reference",
     "specificationStatus": "configuration-verified",
-    "imageStatus": "family-reference",
+    "imageStatus": "supplier-model-matched",
     "codeStatus": "pdf-confirmed",
-    "imageScope": "family",
+    "imageScope": "model",
     "imageReference": "HSL3"
   },
   {
@@ -6010,8 +5835,8 @@
     "generation": "2026 supplier reference",
     "images": [
       {
-        "src": "/images/ladders/catalogue/hsl3.webp",
-        "alt": "Minara household steel \u2014 supplier family reference"
+        "src": "/images/ladders/models/hsl4.webp",
+        "alt": "HSL4 (4 Step) Household Steel Red Ladder"
       }
     ],
     "summary": {
@@ -6056,10 +5881,10 @@
     "configuration": "4 STEP",
     "publicationState": "reference",
     "specificationStatus": "configuration-verified",
-    "imageStatus": "family-reference",
+    "imageStatus": "supplier-model-matched",
     "codeStatus": "pdf-confirmed",
-    "imageScope": "family",
-    "imageReference": "HSL3"
+    "imageScope": "model",
+    "imageReference": "HSL4"
   },
   {
     "slug": "idsl4-frp",
@@ -6069,8 +5894,8 @@
     "generation": "2026 supplier reference",
     "images": [
       {
-        "src": "/images/ladders/catalogue/idsl12-frp.webp",
-        "alt": "Imara dual step fibreglass \u2014 supplier family reference"
+        "src": "/images/ladders/models/idsl4-frp.webp",
+        "alt": "IDSL4-FRP (4 + 4 Step) Imara Dual Step Fibreglass Ladder"
       }
     ],
     "summary": {
@@ -6115,10 +5940,10 @@
     "configuration": "4 + 4 STEP",
     "publicationState": "reference",
     "specificationStatus": "configuration-verified",
-    "imageStatus": "family-reference",
+    "imageStatus": "supplier-model-matched",
     "codeStatus": "pdf-confirmed",
-    "imageScope": "family",
-    "imageReference": "IDSL12-FRP"
+    "imageScope": "model",
+    "imageReference": "IDSL4-FRP"
   },
   {
     "slug": "hsl5",
@@ -6128,8 +5953,8 @@
     "generation": "2026 supplier reference",
     "images": [
       {
-        "src": "/images/ladders/catalogue/hsl3.webp",
-        "alt": "Minara household steel \u2014 supplier family reference"
+        "src": "/images/ladders/models/hsl5.webp",
+        "alt": "HSL5 (5 Step) Household Foldable Steel Red Ladder"
       }
     ],
     "summary": {
@@ -6174,10 +5999,10 @@
     "configuration": "5 STEP",
     "publicationState": "reference",
     "specificationStatus": "configuration-verified",
-    "imageStatus": "family-reference",
+    "imageStatus": "supplier-model-matched",
     "codeStatus": "pdf-confirmed",
-    "imageScope": "family",
-    "imageReference": "HSL3"
+    "imageScope": "model",
+    "imageReference": "HSL5"
   },
   {
     "slug": "idsl5-frp",
@@ -6187,8 +6012,8 @@
     "generation": "2026 supplier reference",
     "images": [
       {
-        "src": "/images/ladders/catalogue/idsl12-frp.webp",
-        "alt": "Imara dual step fibreglass \u2014 supplier family reference"
+        "src": "/images/ladders/models/idsl5-frp.webp",
+        "alt": "IDSL5-FRP (5 + 5 Step) Imara Dual Step Fibreglass Ladder"
       }
     ],
     "summary": {
@@ -6233,10 +6058,10 @@
     "configuration": "5 + 5 STEP",
     "publicationState": "reference",
     "specificationStatus": "configuration-verified",
-    "imageStatus": "family-reference",
+    "imageStatus": "supplier-model-matched",
     "codeStatus": "pdf-confirmed",
-    "imageScope": "family",
-    "imageReference": "IDSL12-FRP"
+    "imageScope": "model",
+    "imageReference": "IDSL5-FRP"
   },
   {
     "slug": "hsl6",
@@ -6246,8 +6071,8 @@
     "generation": "2026 supplier reference",
     "images": [
       {
-        "src": "/images/ladders/catalogue/hsl3.webp",
-        "alt": "Minara household steel \u2014 supplier family reference"
+        "src": "/images/ladders/models/hsl6.webp",
+        "alt": "HSL6 (6 Step) Household Foldable Steel Red Ladder"
       }
     ],
     "summary": {
@@ -6292,10 +6117,10 @@
     "configuration": "6 STEP",
     "publicationState": "reference",
     "specificationStatus": "configuration-verified",
-    "imageStatus": "family-reference",
+    "imageStatus": "supplier-model-matched",
     "codeStatus": "pdf-confirmed",
-    "imageScope": "family",
-    "imageReference": "HSL3"
+    "imageScope": "model",
+    "imageReference": "HSL6"
   },
   {
     "slug": "idsl6-frp",
@@ -6303,12 +6128,7 @@
     "brand": "Imara",
     "category": "dual-step-fibreglass",
     "generation": "2026 supplier reference",
-    "images": [
-      {
-        "src": "/images/ladders/catalogue/idsl12-frp.webp",
-        "alt": "Imara dual step fibreglass \u2014 supplier family reference"
-      }
-    ],
+    "images": [],
     "summary": {
       "en": "Dual-step fibreglass \u00b7 6 + 6 STEP",
       "sw": "Ngazi za fibreglass za kupandia pande mbili \u00b7 6 + 6 STEP"
@@ -6351,10 +6171,10 @@
     "configuration": "6 + 6 STEP",
     "publicationState": "reference",
     "specificationStatus": "configuration-verified",
-    "imageStatus": "family-reference",
+    "imageStatus": "exact-model-image-pending",
     "codeStatus": "pdf-confirmed",
-    "imageScope": "family",
-    "imageReference": "IDSL12-FRP"
+    "imageScope": "pending",
+    "imageReference": ""
   },
   {
     "slug": "idsl7-frp",
@@ -6362,12 +6182,7 @@
     "brand": "Imara",
     "category": "dual-step-fibreglass",
     "generation": "2026 supplier reference",
-    "images": [
-      {
-        "src": "/images/ladders/catalogue/idsl12-frp.webp",
-        "alt": "Imara dual step fibreglass \u2014 supplier family reference"
-      }
-    ],
+    "images": [],
     "summary": {
       "en": "Dual-step fibreglass \u00b7 7 + 7  STEP",
       "sw": "Ngazi za fibreglass za kupandia pande mbili \u00b7 7 + 7  STEP"
@@ -6410,10 +6225,10 @@
     "configuration": "7 + 7  STEP",
     "publicationState": "reference",
     "specificationStatus": "configuration-verified",
-    "imageStatus": "family-reference",
+    "imageStatus": "exact-model-image-pending",
     "codeStatus": "pdf-confirmed",
-    "imageScope": "family",
-    "imageReference": "IDSL12-FRP"
+    "imageScope": "pending",
+    "imageReference": ""
   },
   {
     "slug": "idsl8-frp",
@@ -6421,12 +6236,7 @@
     "brand": "Imara",
     "category": "dual-step-fibreglass",
     "generation": "2026 supplier reference",
-    "images": [
-      {
-        "src": "/images/ladders/catalogue/idsl12-frp.webp",
-        "alt": "Imara dual step fibreglass \u2014 supplier family reference"
-      }
-    ],
+    "images": [],
     "summary": {
       "en": "Dual-step fibreglass \u00b7 8 + 8 STEP",
       "sw": "Ngazi za fibreglass za kupandia pande mbili \u00b7 8 + 8 STEP"
@@ -6469,10 +6279,10 @@
     "configuration": "8 + 8 STEP",
     "publicationState": "reference",
     "specificationStatus": "configuration-verified",
-    "imageStatus": "family-reference",
+    "imageStatus": "exact-model-image-pending",
     "codeStatus": "pdf-confirmed",
-    "imageScope": "family",
-    "imageReference": "IDSL12-FRP"
+    "imageScope": "pending",
+    "imageReference": ""
   },
   {
     "slug": "idsl10-frp",
@@ -6480,12 +6290,7 @@
     "brand": "Imara",
     "category": "dual-step-fibreglass",
     "generation": "2026 supplier reference",
-    "images": [
-      {
-        "src": "/images/ladders/catalogue/idsl12-frp.webp",
-        "alt": "Imara dual step fibreglass \u2014 supplier family reference"
-      }
-    ],
+    "images": [],
     "summary": {
       "en": "Dual-step fibreglass \u00b7 10 + 10  STEP",
       "sw": "Ngazi za fibreglass za kupandia pande mbili \u00b7 10 + 10  STEP"
@@ -6528,10 +6333,10 @@
     "configuration": "10 + 10  STEP",
     "publicationState": "reference",
     "specificationStatus": "configuration-verified",
-    "imageStatus": "family-reference",
+    "imageStatus": "exact-model-image-pending",
     "codeStatus": "pdf-confirmed",
-    "imageScope": "family",
-    "imageReference": "IDSL12-FRP"
+    "imageScope": "pending",
+    "imageReference": ""
   },
   {
     "slug": "stl6",
@@ -6539,12 +6344,7 @@
     "brand": "Minara",
     "category": "stick-aluminium",
     "generation": "2026 supplier reference",
-    "images": [
-      {
-        "src": "/images/ladders/catalogue/stl8.webp",
-        "alt": "Minara stick aluminium \u2014 supplier family reference"
-      }
-    ],
+    "images": [],
     "summary": {
       "en": "Stick aluminium \u00b7 6 STEP",
       "sw": "Ngazi za alumini za kukunjwa kama fimbo \u00b7 6 STEP"
@@ -6586,10 +6386,10 @@
     "configuration": "6 STEP",
     "publicationState": "reference",
     "specificationStatus": "configuration-verified",
-    "imageStatus": "family-reference",
+    "imageStatus": "exact-model-image-pending",
     "codeStatus": "pdf-confirmed",
-    "imageScope": "family",
-    "imageReference": "STL8"
+    "imageScope": "pending",
+    "imageReference": ""
   },
   {
     "slug": "idsl12-frp",
@@ -6597,12 +6397,7 @@
     "brand": "Imara",
     "category": "dual-step-fibreglass",
     "generation": "2026 supplier reference",
-    "images": [
-      {
-        "src": "/images/ladders/catalogue/idsl12-frp.webp",
-        "alt": "Imara dual step fibreglass \u2014 supplier family reference"
-      }
-    ],
+    "images": [],
     "summary": {
       "en": "Dual-step fibreglass \u00b7 12 + 12  STEP",
       "sw": "Ngazi za fibreglass za kupandia pande mbili \u00b7 12 + 12  STEP"
@@ -6645,10 +6440,10 @@
     "configuration": "12 + 12  STEP",
     "publicationState": "reference",
     "specificationStatus": "configuration-verified",
-    "imageStatus": "family-reference",
+    "imageStatus": "exact-model-image-pending",
     "codeStatus": "pdf-confirmed",
-    "imageScope": "family",
-    "imageReference": "IDSL12-FRP"
+    "imageScope": "pending",
+    "imageReference": ""
   },
   {
     "slug": "stl8",
@@ -6656,12 +6451,7 @@
     "brand": "Minara",
     "category": "stick-aluminium",
     "generation": "2026 supplier reference",
-    "images": [
-      {
-        "src": "/images/ladders/catalogue/stl8.webp",
-        "alt": "Minara stick aluminium \u2014 supplier family reference"
-      }
-    ],
+    "images": [],
     "summary": {
       "en": "Stick aluminium \u00b7 8 STEP",
       "sw": "Ngazi za alumini za kukunjwa kama fimbo \u00b7 8 STEP"
@@ -6703,10 +6493,10 @@
     "configuration": "8 STEP",
     "publicationState": "reference",
     "specificationStatus": "configuration-verified",
-    "imageStatus": "family-reference",
+    "imageStatus": "exact-model-image-pending",
     "codeStatus": "pdf-confirmed",
-    "imageScope": "family",
-    "imageReference": "STL8"
+    "imageScope": "pending",
+    "imageReference": ""
   },
   {
     "slug": "idsl14-frp",
@@ -6714,12 +6504,7 @@
     "brand": "Imara",
     "category": "dual-step-fibreglass",
     "generation": "2026 supplier reference",
-    "images": [
-      {
-        "src": "/images/ladders/catalogue/idsl12-frp.webp",
-        "alt": "Imara dual step fibreglass \u2014 supplier family reference"
-      }
-    ],
+    "images": [],
     "summary": {
       "en": "Dual-step fibreglass \u00b7 14 + 14  STEP",
       "sw": "Ngazi za fibreglass za kupandia pande mbili \u00b7 14 + 14  STEP"
@@ -6762,10 +6547,10 @@
     "configuration": "14 + 14  STEP",
     "publicationState": "reference",
     "specificationStatus": "configuration-verified",
-    "imageStatus": "family-reference",
+    "imageStatus": "exact-model-image-pending",
     "codeStatus": "pdf-confirmed",
-    "imageScope": "family",
-    "imageReference": "IDSL12-FRP"
+    "imageScope": "pending",
+    "imageReference": ""
   },
   {
     "slug": "stl10",
@@ -6773,12 +6558,7 @@
     "brand": "Minara",
     "category": "stick-aluminium",
     "generation": "2026 supplier reference",
-    "images": [
-      {
-        "src": "/images/ladders/catalogue/stl8.webp",
-        "alt": "Minara stick aluminium \u2014 supplier family reference"
-      }
-    ],
+    "images": [],
     "summary": {
       "en": "Stick aluminium \u00b7 10 STEP",
       "sw": "Ngazi za alumini za kukunjwa kama fimbo \u00b7 10 STEP"
@@ -6820,10 +6600,10 @@
     "configuration": "10 STEP",
     "publicationState": "reference",
     "specificationStatus": "configuration-verified",
-    "imageStatus": "family-reference",
+    "imageStatus": "exact-model-image-pending",
     "codeStatus": "pdf-confirmed",
-    "imageScope": "family",
-    "imageReference": "STL8"
+    "imageScope": "pending",
+    "imageReference": ""
   },
   {
     "slug": "stl26",

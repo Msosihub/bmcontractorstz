@@ -1,3 +1,7 @@
+# Current exact-model image and household checkpoint
+
+Superseded image claims below are historical. Current state: 74 individual supplier model-photo references, 44 exact originals still unverified, no repeated family photos on product cards. All 118 models remain discoverable. See [HOUSEHOLD-AND-EXACT-IMAGES.md](HOUSEHOLD-AND-EXACT-IMAGES.md).
+
 # Complete ladder catalogue photography — 27 November 2026
 
 All 118 supplier models now have a real photograph on catalogue cards and model pages. All 16 families remain separately discoverable. No product route, identifier, model, price, stock claim or enquiry contract was added or duplicated.

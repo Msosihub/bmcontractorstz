@@ -4,10 +4,11 @@ import media from "./media.json";
 import type { CatalogueProduct, Localized } from "../types";
 import type { Language } from "@/lib/i18n/config";
 import { siteConfig } from "@/data/site";
-export type LadderProduct = CatalogueProduct & { material: string; groups: string[]; configuration: string; publicationState: "reference" | "published"; specificationStatus: string; imageStatus: string; imageScope: "model" | "family"; imageReference: string; codeStatus: string };
+export type LadderProduct = CatalogueProduct & { material: string; groups: string[]; configuration: string; publicationState: "reference" | "published"; specificationStatus: string; imageStatus: string; imageScope: "model" | "family" | "pending"; imageReference: string; codeStatus: string };
 /** One authoritative record per PDF model, shared by all discovery routes. No inventory claims. */
 export const ladderProducts = records as LadderProduct[];
 export const ladderFamilies = families;
+export const ladderImageCoverage = { matched: ladderProducts.filter(p => p.imageScope === "model" && p.images.length > 0).length, pending: ladderProducts.filter(p => p.imageScope === "pending").length };
 export const ladderMedia = media as Record<string, {src:string;alt:string;width:number;height:number}>;
 export const ladderPath = "/equipment/ladders";
 export const ladderCataloguePath = "/catalogue/ladders";
