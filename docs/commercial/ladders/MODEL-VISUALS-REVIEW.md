@@ -1,3 +1,5 @@
+> Superseded locally by [realistic model renders](REALISTIC-MODEL-RENDERS-REVIEW.md). The drawing checkpoint below is historical; its SVG assets/generator have been removed from the current candidate.
+
 # Individual ladder visuals — local review, 27 November 2026
 
 Latest owner instruction authorizes designing missing visuals from existing references. This checkpoint implements a visual for every authoritative record while keeping photograph verification truthful: 118 records, 74 matched supplier-labelled photographs, 44 individually generated native SVG configuration illustrations. It does **not** establish 44 new exact-model photographs or verified physical dimensions/fittings.

@@ -1,0 +1,773 @@
+{
+  "tool": "built-in image_gen",
+  "scope": "Owner-authorized reference-based conceptual product renders; not verified exact manufacturer photos",
+  "assets": [
+    {
+      "model": "FFL46-FRP",
+      "slug": "ffl46-frp",
+      "family": "folding-fibreglass",
+      "material": "fibreglass",
+      "configuration": "4 x 6 STEP",
+      "prompt": "Use case: sketch-to-render. Make a completely PHOTOREALISTIC high-resolution catalogue product image for FFL46-FRP, 4 x 6 STEP. Image 1 is the AUTHORITATIVE rung-count geometry jig: retain every numbered tread ONE FOR ONE at the same relative spacing, without adding or removing treads. Numbers are construction annotations and MUST NOT appear in the output. Image 2 is the real construction/material/style reference only; DO NOT copy its step count. FOUR-section folding FIBREGLASS A-frame. Exactly TWELVE rungs on each side, with middle hinge separating SIX upper and SIX lower rungs per side. Red fiberglass rails, ribbed silver metal rungs, correct silver circular locks and bottom stabilizers. Replace schematic lines with real manufactured material, engineered joints, metal reflections, realistic depth and smooth grounded shadows. Premium long-lens studio photography on seamless warm off-white, complete product, all feet visible. NO drawing, vector look, outlines, cartoon, numbers, words, logos, watermarks or fake certification. Do not add horizontal bars that look like extra steps. Count the treads from the numbered structural guide before finishing.",
+      "reference": [
+        "docs/commercial/ladders/render-reference-inputs/da8e190643b5b1c7.png",
+        "public/images/ladders/ffl43-frp.webp"
+      ],
+      "original": "docs/commercial/ladders/render-originals/ffl46-frp.png",
+      "review": {
+        "accepted": true,
+        "sectionCounts": [
+          6,
+          6,
+          6,
+          6
+        ]
+      }
+    },
+    {
+      "model": "FFL47-FRP",
+      "slug": "ffl47-frp",
+      "family": "folding-fibreglass",
+      "material": "fibreglass",
+      "configuration": "4 x 7 STEP",
+      "prompt": "Use case: sketch-to-render. Create a realistic high-resolution product catalogue studio photo of a FOUR-SECTION red fiberglass folding ladder FOLDED INTO ITS COMPACT TRANSPORT BUNDLE. Image 1 fixes exactly SEVEN visible silver rung rows on the front-most section. Image 2 supplies real circular locking hinges, rectangular red fiberglass stiles, silver metal rungs and stabilizer feet. It is four equal SEVEN-rung sections stacked closely behind one another in a single folded bundle; reveal the depth of the four panels in a slight three-quarter view, with the nearest panel showing exactly SEVEN rung rows. No opened A-frame, no extension pose, no extra climbing rung at the top or foot. Crisp photographic fiberglass and aluminium textures, authentic folding joint construction, silver stabilizer bar with black ends, full product visible from top hinges to base. Premium warm ivory seamless studio and gentle shadow. Count seven front rungs. No text, model labels, numbers, logos, watermark, drawing or diagram.",
+      "reference": [
+        "docs/commercial/ladders/render-reference-inputs/650aace337490eff.png",
+        "public/images/ladders/ffl43-frp.webp"
+      ],
+      "original": "docs/commercial/ladders/render-originals/ffl47-frp.png",
+      "review": {
+        "accepted": true,
+        "visibleRows": 7,
+        "pose": "Four-section compact folded transport bundle; front rows counted, other panels partly occluded"
+      }
+    },
+    {
+      "model": "FFL48-FRP",
+      "slug": "ffl48-frp",
+      "family": "folding-fibreglass",
+      "material": "fibreglass",
+      "configuration": "4 x 8 STEP",
+      "prompt": "Use case: sketch-to-render. Image 1 is the exact structural jig for the FFL47-FRP: FOUR hinged panels each containing exactly 7 individual rungs. Image 2 is a finished six-rung-per-panel photo-style construction reference. Build the 7-per-panel version, not six. Match image 1's numbered horizontal bars one for one: 7 above and 7 below each middle hinge on BOTH sides; 14 climbing rungs per side in total. Keep this exact structure. Transform the flat jig into REALISTIC studio product photography in the finish of Image 2: red fiberglass rails, actual ribbed aluminium rungs, real circular metal hinges and stabilizer feet. No labels/numbers/text or drawn appearance. Check all FOUR 7-rung sections separately. Full product on warm ivory studio floor with soft shadow, crisp manufactured material and grounded feet.",
+      "reference": [
+        "docs/commercial/ladders/render-reference-inputs/a39d493ca12fd9e0.png",
+        "docs/commercial/ladders/render-reference-inputs/c5093978a9263da3.png"
+      ],
+      "original": "docs/commercial/ladders/render-originals/ffl48-frp.png",
+      "review": {
+        "accepted": true,
+        "sectionCounts": [
+          8,
+          8,
+          8,
+          8
+        ]
+      },
+      "adaptationNote": "Generated during 4x7 attempt but visually observed eight rungs per panel; accepted only for 4x8, never 4x7."
+    },
+    {
+      "model": "FFL210",
+      "slug": "ffl210",
+      "family": "folding-aluminium",
+      "material": "aluminium",
+      "configuration": "2 x 10 STEP",
+      "prompt": "Use case: sketch-to-render. Create one PHOTOREALISTIC high-resolution catalogue product render for FFL210, 2 x 10 STEP. IMPORTANT POSE CHANGE: display the two-section ladder CLOSED FLAT FOR STORAGE, viewed almost directly from the FRONT, not opened into an A-frame and not extended. Image 1 fixes the EXACT 10 visible horizontal climbing RUNG ROWS. Turn these 10 bars one-for-one into realistic ribbed metal treads. Do NOT add a horizontal top frame bar or another rung. Two sections lie neatly directly behind each other, each with the same 10-rung structure; use a tiny depth offset only, not a side-by-side pair. Image 2 supplies construction/material details, never its step count. Silver aluminium rectangular extruded stiles, circular locking hinges at the folded top, two broad stabilizer bars with black end caps at the base. The wide stabilizer is below the last tread and not part of the count. Exactly 10 visible climbing rung rows from top to bottom, no collapsed telescopic bundles. Seamless warm ivory backdrop, full product centered with every endpoint visible, long-lens studio lighting, realistic clean metal/material textures and gentle shadow. No drawing/vector/outline, people, text, numbers, logo, watermark or certification labels.",
+      "reference": [
+        "docs/commercial/ladders/render-reference-inputs/0552497eb033210b.png",
+        "public/images/ladders/ffl26.webp"
+      ],
+      "original": "docs/commercial/ladders/render-originals/ffl210.png",
+      "review": {
+        "accepted": true,
+        "visibleRows": 10,
+        "pose": "Two sections folded flat; front tread rows counted, rear aligned/occluded"
+      }
+    },
+    {
+      "model": "FFL212",
+      "slug": "ffl212",
+      "family": "folding-aluminium",
+      "material": "aluminium",
+      "configuration": "2 x 12 STEP",
+      "prompt": "Use case: sketch-to-render. Create one PHOTOREALISTIC high-resolution catalogue product render for FFL212, 2 x 12 STEP. IMPORTANT POSE CHANGE: display the two-section ladder CLOSED FLAT FOR STORAGE, viewed almost directly from the FRONT, not opened into an A-frame and not extended. Image 1 fixes the EXACT 12 visible horizontal climbing RUNG ROWS. Turn these 12 bars one-for-one into realistic ribbed metal treads. Do NOT add a horizontal top frame bar or another rung. Two sections lie neatly directly behind each other, each with the same 12-rung structure; use a tiny depth offset only, not a side-by-side pair. Image 2 supplies construction/material details, never its step count. Silver aluminium rectangular extruded stiles, circular locking hinges at the folded top, two broad stabilizer bars with black end caps at the base. The wide stabilizer is below the last tread and not part of the count. Exactly 12 visible climbing rung rows from top to bottom, no collapsed telescopic bundles. Seamless warm ivory backdrop, full product centered with every endpoint visible, long-lens studio lighting, realistic clean metal/material textures and gentle shadow. No drawing/vector/outline, people, text, numbers, logo, watermark or certification labels.",
+      "reference": [
+        "docs/commercial/ladders/render-reference-inputs/63d2e98b9b054631.png",
+        "public/images/ladders/ffl26.webp"
+      ],
+      "original": "docs/commercial/ladders/render-originals/ffl212.png",
+      "review": {
+        "accepted": true,
+        "visibleRows": 12,
+        "pose": "Two sections folded flat; rear aligned/occluded"
+      }
+    },
+    {
+      "model": "FFL214",
+      "slug": "ffl214",
+      "family": "folding-aluminium",
+      "material": "aluminium",
+      "configuration": "2 x 14 STEP",
+      "prompt": "Use case: sketch-to-render. Create one PHOTOREALISTIC high-resolution catalogue product render for FFL214, 2 x 14 STEP. IMPORTANT POSE CHANGE: display the two-section ladder CLOSED FLAT FOR STORAGE, viewed almost directly from the FRONT, not opened into an A-frame and not extended. Image 1 fixes the EXACT 14 visible horizontal climbing RUNG ROWS. Turn these 14 bars one-for-one into realistic ribbed metal treads. Do NOT add a horizontal top frame bar or another rung. Two sections lie neatly directly behind each other, each with the same 14-rung structure; use a tiny depth offset only, not a side-by-side pair. Image 2 supplies construction/material details, never its step count. Silver aluminium rectangular extruded stiles, circular locking hinges at the folded top, two broad stabilizer bars with black end caps at the base. The wide stabilizer is below the last tread and not part of the count. Exactly 14 visible climbing rung rows from top to bottom, no collapsed telescopic bundles. Seamless warm ivory backdrop, full product centered with every endpoint visible, long-lens studio lighting, realistic clean metal/material textures and gentle shadow. No drawing/vector/outline, people, text, numbers, logo, watermark or certification labels.",
+      "reference": [
+        "docs/commercial/ladders/render-reference-inputs/c12d8a621acac757.png",
+        "public/images/ladders/ffl26.webp"
+      ],
+      "original": "docs/commercial/ladders/render-originals/ffl214.png",
+      "review": {
+        "accepted": true,
+        "visibleRows": 14,
+        "pose": "Two sections folded flat; rear aligned/occluded"
+      }
+    },
+    {
+      "model": "TSL6",
+      "slug": "tsl6",
+      "family": "telescopic-single-steel",
+      "material": "steel",
+      "configuration": "2.3m - 6 STEP",
+      "prompt": "Use case: product-mockup, precise product-reference adaptation. Create ONE photorealistic high-resolution studio catalogue product render of the requested ladder, using the supplied real family photograph as the visual reference for construction, hardware, rail shape, materials and finish. Change the specified rung/step count and scale the physical ladder appropriately; do not merely stretch or duplicate the reference. Premium commercial equipment photography, crisp real metal and fibreglass textures, realistic joints and feet, physically plausible perspective. One complete ladder, all feet and top visible, centered with generous clearance, portrait composition, seamless very light warm ivory studio background, soft grounded contact shadow, long-lens three-quarter product view, every specified step clearly separated and countable. No people, typography, model labels, logos, watermarks, fake certification markings, props, collage, diagram, illustration or line drawing. This is a conceptual product render, not a verified exact supplier photo. Critical: check the specified step count before finalizing.\nRequested TSL6, 2.3m - 6 STEP: SINGLE straight TELESCOPIC STEEL ladder, fully extended for the product photo, not collapsed. EXACTLY 6 separate ORANGE ribbed climbing rungs, clearly countable from bottom to top; black powder-coated nested STEEL tubular side rails with credible locking collars below each rung, orange locking buttons and black rubber feet. Reference image shows the same family collapsed only: preserve its steel-tube profile, orange rungs, black finish and nesting mechanics, but expand all 6 steps completely. No bundled unused rungs at the base or top. No A-frame, no silver aluminium rails. All 6 orange treads must be visible and individually separated. Neutral frontal slightly three-quarter full-length studio photo.",
+      "reference": [
+        "public/images/ladders/catalogue/tsl6.webp"
+      ],
+      "original": "docs/commercial/ladders/render-originals/tsl6.png",
+      "review": {
+        "accepted": true,
+        "front": 6
+      }
+    },
+    {
+      "model": "TSL7",
+      "slug": "tsl7",
+      "family": "telescopic-single-steel",
+      "material": "steel",
+      "configuration": "2.7m - 7 STEP",
+      "prompt": "Use case: sketch-to-render. Make a completely PHOTOREALISTIC high-resolution catalogue product image for TSL7, 2.7m - 7 STEP. Image 1 is the AUTHORITATIVE rung-count geometry jig: retain every numbered tread ONE FOR ONE at the same relative spacing, without adding or removing treads. Numbers are construction annotations and MUST NOT appear in the output. Image 2 is the real construction/material/style reference only; DO NOT copy its step count. Exactly SEVEN orange steps, one for each numbered bar in Image 1. Black nested steel tubes, orange ribs/collars/buttons, black feet. Full straight extended ladder. Replace schematic lines with real manufactured material, engineered joints, metal reflections, realistic depth and smooth grounded shadows. Premium long-lens studio photography on seamless warm off-white, complete product, all feet visible. NO drawing, vector look, outlines, cartoon, numbers, words, logos, watermarks or fake certification. Do not add horizontal bars that look like extra steps. Count the treads from the numbered structural guide before finishing.",
+      "reference": [
+        "docs/commercial/ladders/render-reference-inputs/e77f55d40a84ca3d.png",
+        "public/images/ladders/catalogue/tsl6.webp"
+      ],
+      "original": "docs/commercial/ladders/render-originals/tsl7.png",
+      "review": {
+        "accepted": true,
+        "front": 7
+      }
+    },
+    {
+      "model": "TSL9",
+      "slug": "tsl9",
+      "family": "telescopic-single-steel",
+      "material": "steel",
+      "configuration": "3.5m - 9 STEP",
+      "prompt": "Use case: product-mockup, precise product-reference adaptation. Create ONE photorealistic high-resolution studio catalogue product render of the requested ladder, using the supplied real family photograph as the visual reference for construction, hardware, rail shape, materials and finish. Change the specified rung/step count and scale the physical ladder appropriately; do not merely stretch or duplicate the reference. Premium commercial equipment photography, crisp real metal and fibreglass textures, realistic joints and feet, physically plausible perspective. One complete ladder, all feet and top visible, centered with generous clearance, portrait composition, seamless very light warm ivory studio background, soft grounded contact shadow, long-lens three-quarter product view, every specified step clearly separated and countable. No people, typography, model labels, logos, watermarks, fake certification markings, props, collage, diagram, illustration or line drawing. This is a conceptual product render, not a verified exact supplier photo. Critical: check the specified step count before finalizing.\nRequested TSL9, 3.5m - 9 STEP: SINGLE straight TELESCOPIC STEEL ladder, fully extended for the product photo, not collapsed. EXACTLY 9 separate ORANGE ribbed climbing rungs, clearly countable from bottom to top; black powder-coated nested STEEL tubular side rails with credible locking collars below each rung, orange locking buttons and black rubber feet. Reference image shows the same family collapsed only: preserve its steel-tube profile, orange rungs, black finish and nesting mechanics, but expand all 9 steps completely. No bundled unused rungs at the base or top. No A-frame, no silver aluminium rails. All 9 orange treads must be visible and individually separated. Neutral frontal slightly three-quarter full-length studio photo.",
+      "reference": [
+        "public/images/ladders/catalogue/tsl6.webp"
+      ],
+      "original": "docs/commercial/ladders/render-originals/tsl9.png",
+      "review": {
+        "accepted": true,
+        "front": 9
+      }
+    },
+    {
+      "model": "TSL10",
+      "slug": "tsl10",
+      "family": "telescopic-single-steel",
+      "material": "steel",
+      "configuration": "3.9m - 10 STEP",
+      "prompt": "Use case: product-mockup, precise product-reference adaptation. Create ONE photorealistic high-resolution studio catalogue product render of the requested ladder, using the supplied real family photograph as the visual reference for construction, hardware, rail shape, materials and finish. Change the specified rung/step count and scale the physical ladder appropriately; do not merely stretch or duplicate the reference. Premium commercial equipment photography, crisp real metal and fibreglass textures, realistic joints and feet, physically plausible perspective. One complete ladder, all feet and top visible, centered with generous clearance, portrait composition, seamless very light warm ivory studio background, soft grounded contact shadow, long-lens three-quarter product view, every specified step clearly separated and countable. No people, typography, model labels, logos, watermarks, fake certification markings, props, collage, diagram, illustration or line drawing. This is a conceptual product render, not a verified exact supplier photo. Critical: check the specified step count before finalizing.\nRequested TSL10, 3.9m - 10 STEP: SINGLE straight TELESCOPIC STEEL ladder, fully extended for the product photo, not collapsed. EXACTLY 10 separate ORANGE ribbed climbing rungs, clearly countable from bottom to top; black powder-coated nested STEEL tubular side rails with credible locking collars below each rung, orange locking buttons and black rubber feet. Reference image shows the same family collapsed only: preserve its steel-tube profile, orange rungs, black finish and nesting mechanics, but expand all 10 steps completely. No bundled unused rungs at the base or top. No A-frame, no silver aluminium rails. All 10 orange treads must be visible and individually separated. Neutral frontal slightly three-quarter full-length studio photo.",
+      "reference": [
+        "public/images/ladders/catalogue/tsl6.webp"
+      ],
+      "original": "docs/commercial/ladders/render-originals/tsl10.png",
+      "review": {
+        "accepted": true,
+        "front": 10
+      }
+    },
+    {
+      "model": "TSL11",
+      "slug": "tsl11",
+      "family": "telescopic-single-steel",
+      "material": "steel",
+      "configuration": "4.3m - 11 STEP",
+      "prompt": "Use case: product-mockup, precise product-reference adaptation. Create ONE photorealistic high-resolution studio catalogue product render of the requested ladder, using the supplied real family photograph as the visual reference for construction, hardware, rail shape, materials and finish. Change the specified rung/step count and scale the physical ladder appropriately; do not merely stretch or duplicate the reference. Premium commercial equipment photography, crisp real metal and fibreglass textures, realistic joints and feet, physically plausible perspective. One complete ladder, all feet and top visible, centered with generous clearance, portrait composition, seamless very light warm ivory studio background, soft grounded contact shadow, long-lens three-quarter product view, every specified step clearly separated and countable. No people, typography, model labels, logos, watermarks, fake certification markings, props, collage, diagram, illustration or line drawing. This is a conceptual product render, not a verified exact supplier photo. Critical: check the specified step count before finalizing.\nRequested TSL11, 4.3m - 11 STEP: SINGLE straight TELESCOPIC STEEL ladder, fully extended for the product photo, not collapsed. EXACTLY 11 separate ORANGE ribbed climbing rungs, clearly countable from bottom to top; black powder-coated nested STEEL tubular side rails with credible locking collars below each rung, orange locking buttons and black rubber feet. Reference image shows the same family collapsed only: preserve its steel-tube profile, orange rungs, black finish and nesting mechanics, but expand all 11 steps completely. No bundled unused rungs at the base or top. No A-frame, no silver aluminium rails. All 11 orange treads must be visible and individually separated. Neutral frontal slightly three-quarter full-length studio photo.",
+      "reference": [
+        "public/images/ladders/catalogue/tsl6.webp"
+      ],
+      "original": "docs/commercial/ladders/render-originals/tsl11.png",
+      "review": {
+        "accepted": true,
+        "front": 11
+      }
+    },
+    {
+      "model": "IDSL6",
+      "slug": "idsl6",
+      "family": "dual-step-aluminium",
+      "material": "aluminium",
+      "configuration": "6 + 6 STEP",
+      "prompt": "Use case: product-mockup, precise product-reference adaptation. Create ONE photorealistic high-resolution studio catalogue product render of the requested ladder, using the supplied real family photograph as the visual reference for construction, hardware, rail shape, materials and finish. Change the specified rung/step count and scale the physical ladder appropriately; do not merely stretch or duplicate the reference. Premium commercial equipment photography, crisp real metal and fibreglass textures, realistic joints and feet, physically plausible perspective. One complete ladder, all feet and top visible, centered with generous clearance, portrait composition, seamless very light warm ivory studio background, soft grounded contact shadow, long-lens three-quarter product view, every specified step clearly separated and countable. No people, typography, model labels, logos, watermarks, fake certification markings, props, collage, diagram, illustration or line drawing. This is a conceptual product render, not a verified exact supplier photo. Critical: check the specified step count before finalizing.\nRequested IDSL6, 6 + 6 STEP. CORRECTION EDIT: the input render currently has SEVEN treads on EACH climbing side. REMOVE EXACTLY ONE tread from EACH side and re-space the remaining treads evenly to create SIX front treads and SIX rear treads. Count six from floor upwards. Keep the separate top hinge bar; do not count it. Preserve the photographic finish, hardware, lighting, silver aluminium and all four feet. Do not add another tread.",
+      "reference": [
+        "docs/commercial/ladders/render-reference-inputs/bfa5a453f7b5612b.png"
+      ],
+      "original": "docs/commercial/ladders/render-originals/idsl6.png",
+      "review": {
+        "accepted": true,
+        "front": 6,
+        "rear": 6
+      }
+    },
+    {
+      "model": "TSL12",
+      "slug": "tsl12",
+      "family": "telescopic-single-steel",
+      "material": "steel",
+      "configuration": "4.7m - 12 STEP",
+      "prompt": "Use case: product-mockup, precise product-reference adaptation. Create ONE photorealistic high-resolution studio catalogue product render of the requested ladder, using the supplied real family photograph as the visual reference for construction, hardware, rail shape, materials and finish. Change the specified rung/step count and scale the physical ladder appropriately; do not merely stretch or duplicate the reference. Premium commercial equipment photography, crisp real metal and fibreglass textures, realistic joints and feet, physically plausible perspective. One complete ladder, all feet and top visible, centered with generous clearance, portrait composition, seamless very light warm ivory studio background, soft grounded contact shadow, long-lens three-quarter product view, every specified step clearly separated and countable. No people, typography, model labels, logos, watermarks, fake certification markings, props, collage, diagram, illustration or line drawing. This is a conceptual product render, not a verified exact supplier photo. Critical: check the specified step count before finalizing.\nRequested TSL12, 4.7m - 12 STEP: SINGLE straight TELESCOPIC STEEL ladder, fully extended for the product photo, not collapsed. EXACTLY 12 separate ORANGE ribbed climbing rungs, clearly countable from bottom to top; black powder-coated nested STEEL tubular side rails with credible locking collars below each rung, orange locking buttons and black rubber feet. Reference image shows the same family collapsed only: preserve its steel-tube profile, orange rungs, black finish and nesting mechanics, but expand all 12 steps completely. No bundled unused rungs at the base or top. No A-frame, no silver aluminium rails. All 12 orange treads must be visible and individually separated. Neutral frontal slightly three-quarter full-length studio photo.",
+      "reference": [
+        "public/images/ladders/catalogue/tsl6.webp"
+      ],
+      "original": "docs/commercial/ladders/render-originals/tsl12.png",
+      "review": {
+        "accepted": true,
+        "front": 12
+      }
+    },
+    {
+      "model": "IDSL7",
+      "slug": "idsl7",
+      "family": "dual-step-aluminium",
+      "material": "aluminium",
+      "configuration": "7 + 7 STEP",
+      "prompt": "Use case: product-mockup, precise product-reference adaptation. Create ONE photorealistic high-resolution studio catalogue product render of the requested ladder, using the supplied real family photograph as the visual reference for construction, hardware, rail shape, materials and finish. Change the specified rung/step count and scale the physical ladder appropriately; do not merely stretch or duplicate the reference. Premium commercial equipment photography, crisp real metal and fibreglass textures, realistic joints and feet, physically plausible perspective. One complete ladder, all feet and top visible, centered with generous clearance, portrait composition, seamless very light warm ivory studio background, soft grounded contact shadow, long-lens three-quarter product view, every specified step clearly separated and countable. No people, typography, model labels, logos, watermarks, fake certification markings, props, collage, diagram, illustration or line drawing. This is a conceptual product render, not a verified exact supplier photo. Critical: check the specified step count before finalizing.\nRequested model IDSL6, 6 + 6 STEP. DUAL-STEP A-frame ladder with exactly 6 separate silver aluminium treads on the FRONT climbing side and exactly 6 on the REAR climbing side (6+6 configuration), plus the separate top hinge/bridge, not counted as a tread. All silver extruded aluminium rails and treads, realistic brushed metallic finish and black rubber feet. Show a three-quarter view with both climbing sides legible; increase the height for the specified step count. No black household tool cap on the dual-step ladder. The reference gives construction and finish only; its existing step count must be changed to the requested count.",
+      "reference": [
+        "public/images/ladders/models/idsl5.webp"
+      ],
+      "original": "docs/commercial/ladders/render-originals/idsl7.png",
+      "review": {
+        "accepted": true,
+        "front": 7,
+        "rear": 7
+      },
+      "adaptationNote": "Seven treads on each side observed; accepted for IDSL7, not IDSL6."
+    },
+    {
+      "model": "TSL13",
+      "slug": "tsl13",
+      "family": "telescopic-single-steel",
+      "material": "steel",
+      "configuration": "5.1m - 13 STEP",
+      "prompt": "Use case: product-mockup, precise product-reference adaptation. Create ONE photorealistic high-resolution studio catalogue product render of the requested ladder, using the supplied real family photograph as the visual reference for construction, hardware, rail shape, materials and finish. Change the specified rung/step count and scale the physical ladder appropriately; do not merely stretch or duplicate the reference. Premium commercial equipment photography, crisp real metal and fibreglass textures, realistic joints and feet, physically plausible perspective. One complete ladder, all feet and top visible, centered with generous clearance, portrait composition, seamless very light warm ivory studio background, soft grounded contact shadow, long-lens three-quarter product view, every specified step clearly separated and countable. No people, typography, model labels, logos, watermarks, fake certification markings, props, collage, diagram, illustration or line drawing. This is a conceptual product render, not a verified exact supplier photo. Critical: check the specified step count before finalizing.\nRequested TSL13, 5.1m - 13 STEP: SINGLE straight TELESCOPIC STEEL ladder, fully extended for the product photo, not collapsed. EXACTLY 13 separate ORANGE ribbed climbing rungs, clearly countable from bottom to top; black powder-coated nested STEEL tubular side rails with credible locking collars below each rung, orange locking buttons and black rubber feet. Reference image shows the same family collapsed only: preserve its steel-tube profile, orange rungs, black finish and nesting mechanics, but expand all 13 steps completely. No bundled unused rungs at the base or top. No A-frame, no silver aluminium rails. All 13 orange treads must be visible and individually separated. Neutral frontal slightly three-quarter full-length studio photo.",
+      "reference": [
+        "public/images/ladders/catalogue/tsl6.webp"
+      ],
+      "original": "docs/commercial/ladders/render-originals/tsl13.png",
+      "review": {
+        "accepted": true,
+        "front": 13
+      }
+    },
+    {
+      "model": "TSL14",
+      "slug": "tsl14",
+      "family": "telescopic-single-steel",
+      "material": "steel",
+      "configuration": "5.5m - 14 STEP",
+      "prompt": "Use case: product-mockup, precise product-reference adaptation. Create ONE photorealistic high-resolution studio catalogue product render of the requested ladder, using the supplied real family photograph as the visual reference for construction, hardware, rail shape, materials and finish. Change the specified rung/step count and scale the physical ladder appropriately; do not merely stretch or duplicate the reference. Premium commercial equipment photography, crisp real metal and fibreglass textures, realistic joints and feet, physically plausible perspective. One complete ladder, all feet and top visible, centered with generous clearance, portrait composition, seamless very light warm ivory studio background, soft grounded contact shadow, long-lens three-quarter product view, every specified step clearly separated and countable. No people, typography, model labels, logos, watermarks, fake certification markings, props, collage, diagram, illustration or line drawing. This is a conceptual product render, not a verified exact supplier photo. Critical: check the specified step count before finalizing.\nRequested TSL14, 5.5m - 14 STEP: SINGLE straight TELESCOPIC STEEL ladder, fully extended for the product photo, not collapsed. EXACTLY 14 separate ORANGE ribbed climbing rungs, clearly countable from bottom to top; black powder-coated nested STEEL tubular side rails with credible locking collars below each rung, orange locking buttons and black rubber feet. Reference image shows the same family collapsed only: preserve its steel-tube profile, orange rungs, black finish and nesting mechanics, but expand all 14 steps completely. No bundled unused rungs at the base or top. No A-frame, no silver aluminium rails. All 14 orange treads must be visible and individually separated. Neutral frontal slightly three-quarter full-length studio photo.",
+      "reference": [
+        "public/images/ladders/catalogue/tsl6.webp"
+      ],
+      "original": "docs/commercial/ladders/render-originals/tsl14.png",
+      "review": {
+        "accepted": true,
+        "front": 14
+      }
+    },
+    {
+      "model": "TSL15",
+      "slug": "tsl15",
+      "family": "telescopic-single-steel",
+      "material": "steel",
+      "configuration": "5.9m - 15 STEP",
+      "prompt": "Use case: product-mockup, precise product-reference adaptation. Create ONE photorealistic high-resolution studio catalogue product render of the requested ladder, using the supplied real family photograph as the visual reference for construction, hardware, rail shape, materials and finish. Change the specified rung/step count and scale the physical ladder appropriately; do not merely stretch or duplicate the reference. Premium commercial equipment photography, crisp real metal and fibreglass textures, realistic joints and feet, physically plausible perspective. One complete ladder, all feet and top visible, centered with generous clearance, portrait composition, seamless very light warm ivory studio background, soft grounded contact shadow, long-lens three-quarter product view, every specified step clearly separated and countable. No people, typography, model labels, logos, watermarks, fake certification markings, props, collage, diagram, illustration or line drawing. This is a conceptual product render, not a verified exact supplier photo. Critical: check the specified step count before finalizing.\nRequested TSL15, 5.9m - 15 STEP. SINGLE TELESCOPIC STEEL straight ladder FULLY extended with EXACTLY FIFTEEN (15) separate ORANGE ribbed rungs. Black powder-coated nested steel side tubes and black collars, orange locking buttons, black rubber feet. No hidden/collapsed extra rungs. Fifteen individually visible orange steps from bottom to top. Nearly frontal full-length commercial product photo.",
+      "reference": [
+        "public/images/ladders/catalogue/tsl6.webp"
+      ],
+      "original": "docs/commercial/ladders/render-originals/tsl15.png",
+      "review": {
+        "accepted": true,
+        "front": 15
+      }
+    },
+    {
+      "model": "TDL5",
+      "slug": "tdl5",
+      "family": "telescopic-double-steel",
+      "material": "steel",
+      "configuration": "2.1m x 2 (4.2m - 5+5 STEP)",
+      "prompt": "Use case: precise-object-edit. Photorealistic product catalogue correction for TDL5, 2.1m x 2 (4.2m - 5+5 STEP). Input double telescopic steel ladder has SIX black treads per climbing side. REMOVE EXACTLY ONE tread from EACH side, leaving FIVE front + FIVE rear. Preserve separate apex hinge bar; do not count it as a tread. No folded stack of treads at apex. Re-space five climbing treads evenly on each side. Change ONLY the specified tread count and corresponding rail length/spacing as needed. Preserve the reference's real material, lighting, warm ivory studio background, camera, metallic textures, plausible feet and hinges. This is a realistic product render, NEVER a drawing or diagram. No text/logo/labels. Check the final count carefully, independently on both sides where applicable.",
+      "reference": [
+        "docs/commercial/ladders/render-reference-inputs/06fed377b4fc446d.png"
+      ],
+      "original": "docs/commercial/ladders/render-originals/tdl5.png",
+      "review": {
+        "accepted": true,
+        "front": 5,
+        "rear": 5
+      }
+    },
+    {
+      "model": "TDL6",
+      "slug": "tdl6",
+      "family": "telescopic-double-steel",
+      "material": "steel",
+      "configuration": "2.5m x 2 (5.0m - 6+6 STEP)",
+      "prompt": "Use case: product-mockup, precise product-reference adaptation. Create ONE photorealistic high-resolution studio catalogue product render of the requested ladder, using the supplied real family photograph as the visual reference for construction, hardware, rail shape, materials and finish. Change the specified rung/step count and scale the physical ladder appropriately; do not merely stretch or duplicate the reference. Premium commercial equipment photography, crisp real metal and fibreglass textures, realistic joints and feet, physically plausible perspective. One complete ladder, all feet and top visible, centered with generous clearance, portrait composition, seamless very light warm ivory studio background, soft grounded contact shadow, long-lens three-quarter product view, every specified step clearly separated and countable. No people, typography, model labels, logos, watermarks, fake certification markings, props, collage, diagram, illustration or line drawing. This is a conceptual product render, not a verified exact supplier photo. Critical: check the specified step count before finalizing.\nRequested TDL6, 2.5m x 2 (5.0m - 6+6 STEP). DOUBLE TELESCOPIC STEEL A-frame ladder, fully opened and fully extended for the product render. Exactly 6 separate BLACK ribbed climbing treads on EACH side, 6+6, plus a separate compact apex hinge housing which is not a tread. Preserve reference BLACK powder-coated nested steel tubular rails, ORANGE joint collars/locking accents and orange rubber feet, BLACK metal tread surfaces. Every one of the 6 treads on front and 6 on rear must be extended and clearly separated; no collapsed bundle. All four feet grounded, realistic spreader braces. Both sides have the identical 6-step count.",
+      "reference": [
+        "public/images/ladders/catalogue/tdl4.webp"
+      ],
+      "original": "docs/commercial/ladders/render-originals/tdl6.png",
+      "review": {
+        "accepted": true,
+        "front": 6,
+        "rear": 6
+      }
+    },
+    {
+      "model": "TDL7",
+      "slug": "tdl7",
+      "family": "telescopic-double-steel",
+      "material": "steel",
+      "configuration": "2.9m x 2 (5.8m - 7+7 STEP)",
+      "prompt": "Use case: product-mockup, precise product-reference adaptation. Create ONE photorealistic high-resolution studio catalogue product render of the requested ladder, using the supplied real family photograph as the visual reference for construction, hardware, rail shape, materials and finish. Change the specified rung/step count and scale the physical ladder appropriately; do not merely stretch or duplicate the reference. Premium commercial equipment photography, crisp real metal and fibreglass textures, realistic joints and feet, physically plausible perspective. One complete ladder, all feet and top visible, centered with generous clearance, portrait composition, seamless very light warm ivory studio background, soft grounded contact shadow, long-lens three-quarter product view, every specified step clearly separated and countable. No people, typography, model labels, logos, watermarks, fake certification markings, props, collage, diagram, illustration or line drawing. This is a conceptual product render, not a verified exact supplier photo. Critical: check the specified step count before finalizing.\nRequested TDL7, 2.9m x 2 (5.8m - 7+7 STEP). DOUBLE TELESCOPIC STEEL A-frame ladder, fully opened and fully extended for the product render. Exactly 7 separate BLACK ribbed climbing treads on EACH side, 7+7, plus a separate compact apex hinge housing which is not a tread. Preserve reference BLACK powder-coated nested steel tubular rails, ORANGE joint collars/locking accents and orange rubber feet, BLACK metal tread surfaces. Every one of the 7 treads on front and 7 on rear must be extended and clearly separated; no collapsed bundle. All four feet grounded, realistic spreader braces. Both sides have the identical 7-step count.",
+      "reference": [
+        "public/images/ladders/catalogue/tdl4.webp"
+      ],
+      "original": "docs/commercial/ladders/render-originals/tdl7.png",
+      "review": {
+        "accepted": true,
+        "front": 7,
+        "rear": 7
+      }
+    },
+    {
+      "model": "TDL8",
+      "slug": "tdl8",
+      "family": "telescopic-double-steel",
+      "material": "steel",
+      "configuration": "3.3m x 2 (6.6m - 8+8 STEP)",
+      "prompt": "Use case: sketch-to-render; photorealistic catalogue product adaptation for TDL8, 3.3m x 2 (6.6m - 8+8 STEP). Image 1 is the authoritative COUNT/GEOMETRY template. Every numbered bar maps ONE FOR ONE to one real rung; numbering is a construction annotation and must disappear in the finished image. Image 2 supplies real construction and material appearance ONLY, never its rung count. Double telescopic STEEL A-frame ladder: exactly EIGHT BLACK climbing treads on EACH side, excluding separate compact apex hinge housing. Black nested tubular steel rails, orange collars and locking accents and orange feet. No collapsed tread stack. Preserve eight separate front treads and eight rear treads from the guide. Turn the simple geometry into an actual manufactured ladder photographed in a premium studio: crisp realistic metal, fiberglass texture where applicable, actual joined hardware, long-lens near-frontal slight three-quarter view, all product endpoints and feet visible, soft contact shadows, seamless warm ivory background. No drawn lines, vector style, numbers, text, logo, watermark or extra treads. Highest priority is EXACT rung counts, next physically plausible construction, then exceptional photographic quality.",
+      "reference": [
+        "docs/commercial/ladders/render-reference-inputs/6d9b67c67a9deafd.png",
+        "public/images/ladders/catalogue/tdl4.webp"
+      ],
+      "original": "docs/commercial/ladders/render-originals/tdl8.png",
+      "review": {
+        "accepted": true,
+        "front": 8,
+        "rear": 8
+      }
+    },
+    {
+      "model": "TDL9",
+      "slug": "tdl9",
+      "family": "telescopic-double-steel",
+      "material": "steel",
+      "configuration": "3.7m x 2 (7.4m - 9+9 STEP)",
+      "prompt": "Use case: product-mockup, precise product-reference adaptation. Create ONE photorealistic high-resolution studio catalogue product render of the requested ladder, using the supplied real family photograph as the visual reference for construction, hardware, rail shape, materials and finish. Change the specified rung/step count and scale the physical ladder appropriately; do not merely stretch or duplicate the reference. Premium commercial equipment photography, crisp real metal and fibreglass textures, realistic joints and feet, physically plausible perspective. One complete ladder, all feet and top visible, centered with generous clearance, portrait composition, seamless very light warm ivory studio background, soft grounded contact shadow, long-lens three-quarter product view, every specified step clearly separated and countable. No people, typography, model labels, logos, watermarks, fake certification markings, props, collage, diagram, illustration or line drawing. This is a conceptual product render, not a verified exact supplier photo. Critical: check the specified step count before finalizing.\nRequested TDL9, 3.7m x 2 (7.4m - 9+9 STEP). DOUBLE TELESCOPIC STEEL A-frame ladder, fully opened and fully extended for the product render. Exactly 9 separate BLACK ribbed climbing treads on EACH side, 9+9, plus a separate compact apex hinge housing which is not a tread. Preserve reference BLACK powder-coated nested steel tubular rails, ORANGE joint collars/locking accents and orange rubber feet, BLACK metal tread surfaces. Every one of the 9 treads on front and 9 on rear must be extended and clearly separated; no collapsed bundle. All four feet grounded, realistic spreader braces. Both sides have the identical 9-step count.",
+      "reference": [
+        "public/images/ladders/catalogue/tdl4.webp"
+      ],
+      "original": "docs/commercial/ladders/render-originals/tdl9.png",
+      "review": {
+        "accepted": true,
+        "front": 9,
+        "rear": 9
+      }
+    },
+    {
+      "model": "ISWL14",
+      "slug": "iswl14",
+      "family": "single-wide-aluminium",
+      "material": "aluminium",
+      "configuration": "14 STEP",
+      "prompt": "Use case: sketch-to-render; photorealistic catalogue product adaptation for ISWL14, 14 STEP. Image 1 is the authoritative COUNT/GEOMETRY template. Every numbered bar maps ONE FOR ONE to one real rung; numbering is a construction annotation and must disappear in the finished image. Image 2 supplies real construction and material appearance ONLY, never its rung count. Single straight single-wide aluminium ladder with exactly FOURTEEN climbing rungs total. Three top rungs red and ELEVEN lower rungs silver. Exactly fourteen guide lines turn into fourteen actual metal rungs; no added bars or frame caps mistaken for rungs. Silver aluminium rails, black feet and top caps. Turn the simple geometry into an actual manufactured ladder photographed in a premium studio: crisp realistic metal, fiberglass texture where applicable, actual joined hardware, long-lens near-frontal slight three-quarter view, all product endpoints and feet visible, soft contact shadows, seamless warm ivory background. No drawn lines, vector style, numbers, text, logo, watermark or extra treads. Highest priority is EXACT rung counts, next physically plausible construction, then exceptional photographic quality.",
+      "reference": [
+        "docs/commercial/ladders/render-reference-inputs/1d3cf6eed446b014.png",
+        "public/images/ladders/iswl12.webp"
+      ],
+      "original": "docs/commercial/ladders/render-originals/iswl14.png",
+      "review": {
+        "accepted": true,
+        "front": 14
+      }
+    },
+    {
+      "model": "LNL43",
+      "slug": "lnl43",
+      "family": "little-ndovu-aluminium",
+      "material": "aluminium",
+      "configuration": "4 x 3 STEP",
+      "prompt": "Use case: product-mockup, precise product-reference adaptation. Create ONE photorealistic high-resolution studio catalogue product render of the requested ladder, using the supplied real family photograph as the visual reference for construction, hardware, rail shape, materials and finish. Change the specified rung/step count and scale the physical ladder appropriately; do not merely stretch or duplicate the reference. Premium commercial equipment photography, crisp real metal and fibreglass textures, realistic joints and feet, physically plausible perspective. One complete ladder, all feet and top visible, centered with generous clearance, portrait composition, seamless very light warm ivory studio background, soft grounded contact shadow, long-lens three-quarter product view, every specified step clearly separated and countable. No people, typography, model labels, logos, watermarks, fake certification markings, props, collage, diagram, illustration or line drawing. This is a conceptual product render, not a verified exact supplier photo. Critical: check the specified step count before finalizing.\nRequested LNL43, 4 x 3 STEP. Little Ndovu four-section articulated aluminium ladder, 4 sections with exactly 3 silver metal rungs in EACH section, 12 rungs total. Preserve the real photograph's low M-shaped accordion display: four distinct hinged ladder panels linked consecutively in a single continuous zigzag M, each panel has 3 clearly countable rungs. NOT two independent ladders. Correct metal circular locking hinges at three panel joins, black rubber feet at the two outer ends. Clean brushed aluminium, realistic joints. Three-quarter front view showing all four panels and each of their 3 rungs.",
+      "reference": [
+        "public/images/ladders/catalogue/lnl44.webp"
+      ],
+      "original": "docs/commercial/ladders/render-originals/lnl43.png",
+      "review": {
+        "accepted": true,
+        "sectionCounts": [
+          3,
+          3,
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "model": "LNL44",
+      "slug": "lnl44",
+      "family": "little-ndovu-aluminium",
+      "material": "aluminium",
+      "configuration": "4 x 4 STEP",
+      "prompt": "Use case: product-mockup, precise product-reference adaptation. Create ONE photorealistic high-resolution studio catalogue product render of the requested ladder, using the supplied real family photograph as the visual reference for construction, hardware, rail shape, materials and finish. Change the specified rung/step count and scale the physical ladder appropriately; do not merely stretch or duplicate the reference. Premium commercial equipment photography, crisp real metal and fibreglass textures, realistic joints and feet, physically plausible perspective. One complete ladder, all feet and top visible, centered with generous clearance, portrait composition, seamless very light warm ivory studio background, soft grounded contact shadow, long-lens three-quarter product view, every specified step clearly separated and countable. No people, typography, model labels, logos, watermarks, fake certification markings, props, collage, diagram, illustration or line drawing. This is a conceptual product render, not a verified exact supplier photo. Critical: check the specified step count before finalizing.\nRequested LNL44, 4 x 4 STEP. Little Ndovu four-section articulated aluminium ladder, 4 sections with exactly 4 silver metal rungs in EACH section, 16 rungs total. Preserve the real photograph's low M-shaped accordion display: four distinct hinged ladder panels linked consecutively in a single continuous zigzag M, each panel has 4 clearly countable rungs. NOT two independent ladders. Correct metal circular locking hinges at three panel joins, black rubber feet at the two outer ends. Clean brushed aluminium, realistic joints. Three-quarter front view showing all four panels and each of their 4 rungs.",
+      "reference": [
+        "public/images/ladders/catalogue/lnl44.webp"
+      ],
+      "original": "docs/commercial/ladders/render-originals/lnl44.png",
+      "review": {
+        "accepted": true,
+        "sectionCounts": [
+          4,
+          4,
+          4,
+          4
+        ]
+      }
+    },
+    {
+      "model": "LNL45",
+      "slug": "lnl45",
+      "family": "little-ndovu-aluminium",
+      "material": "aluminium",
+      "configuration": "4 x 5 STEP",
+      "prompt": "Use case: product-mockup, precise product-reference adaptation. Create ONE photorealistic high-resolution studio catalogue product render of the requested ladder, using the supplied real family photograph as the visual reference for construction, hardware, rail shape, materials and finish. Change the specified rung/step count and scale the physical ladder appropriately; do not merely stretch or duplicate the reference. Premium commercial equipment photography, crisp real metal and fibreglass textures, realistic joints and feet, physically plausible perspective. One complete ladder, all feet and top visible, centered with generous clearance, portrait composition, seamless very light warm ivory studio background, soft grounded contact shadow, long-lens three-quarter product view, every specified step clearly separated and countable. No people, typography, model labels, logos, watermarks, fake certification markings, props, collage, diagram, illustration or line drawing. This is a conceptual product render, not a verified exact supplier photo. Critical: check the specified step count before finalizing.\nRequested LNL45, 4 x 5 STEP. Little Ndovu FOUR-section articulated aluminium ladder: exactly 5 silver metal rungs in EACH of FOUR consecutive hinged panels, 20 total. Realistic low M-shaped continuous zigzag display as the reference, single connected ladder, NOT two separate A-frames. Clearly visible locking joints between panels; silver aluminium stiles, ribbed rungs, black feet. Re-space and lengthen each panel to hold EXACTLY 5 rungs, not the reference's four. Show all four panels unobscured in an almost frontal three-quarter view; no extra crossbars that could be mistaken for a step.",
+      "reference": [
+        "public/images/ladders/catalogue/lnl44.webp"
+      ],
+      "original": "docs/commercial/ladders/render-originals/lnl45.png",
+      "review": {
+        "accepted": true,
+        "sectionCounts": [
+          5,
+          5,
+          5,
+          5
+        ]
+      }
+    },
+    {
+      "model": "LNL46",
+      "slug": "lnl46",
+      "family": "little-ndovu-aluminium",
+      "material": "aluminium",
+      "configuration": "4 x 6 STEP",
+      "prompt": "Use case: sketch-to-render. Make a completely PHOTOREALISTIC high-resolution catalogue product image for LNL46, 4 x 6 STEP. Image 1 is the AUTHORITATIVE rung-count geometry jig: retain every numbered tread ONE FOR ONE at the same relative spacing, without adding or removing treads. Numbers are construction annotations and MUST NOT appear in the output. Image 2 is the real construction/material/style reference only; DO NOT copy its step count. FOUR connected zigzag M-shaped aluminium panels, each exactly SIX rungs. All four sets of six from Image 1 must survive one-for-one in the realistic result. Silver extrusions, real circular locking hinges at panel joins, black feet; one continuous ladder. Replace schematic lines with real manufactured material, engineered joints, metal reflections, realistic depth and smooth grounded shadows. Premium long-lens studio photography on seamless warm off-white, complete product, all feet visible. NO drawing, vector look, outlines, cartoon, numbers, words, logos, watermarks or fake certification. Do not add horizontal bars that look like extra steps. Count the treads from the numbered structural guide before finishing.",
+      "reference": [
+        "docs/commercial/ladders/render-reference-inputs/9f315e9bc326c096.png",
+        "public/images/ladders/catalogue/lnl44.webp"
+      ],
+      "original": "docs/commercial/ladders/render-originals/lnl46.png",
+      "review": {
+        "accepted": true,
+        "sectionCounts": [
+          6,
+          6,
+          6,
+          6
+        ]
+      }
+    },
+    {
+      "model": "MEL214-FRP",
+      "slug": "mel214-frp",
+      "family": "extension-fibreglass",
+      "material": "fibreglass",
+      "configuration": "2 x 14 STEP",
+      "prompt": "Use case: sketch-to-render. Create one PHOTOREALISTIC high-resolution catalogue product render for MEL214-FRP, 2 x 14 STEP. IMPORTANT POSE CHANGE: display the two-section ladder CLOSED FLAT FOR STORAGE, viewed almost directly from the FRONT, not opened into an A-frame and not extended. Image 1 fixes the EXACT 14 visible horizontal climbing RUNG ROWS. Turn these 14 bars one-for-one into realistic ribbed metal treads. Do NOT add a horizontal top frame bar or another rung. Two sections lie neatly directly behind each other, each with the same 14-rung structure; use a tiny depth offset only, not a side-by-side pair. Image 2 supplies construction/material details, never its step count. Red fiberglass stiles, silver D-profile aluminium rungs, real extension ladder slide hooks, rope, black caps and rubber feet; two nested closed sections. Exactly 14 visible climbing rung rows from top to bottom, no collapsed telescopic bundles. Seamless warm ivory backdrop, full product centered with every endpoint visible, long-lens studio lighting, realistic clean metal/material textures and gentle shadow. No drawing/vector/outline, people, text, numbers, logo, watermark or certification labels.",
+      "reference": [
+        "docs/commercial/ladders/render-reference-inputs/2a13705646290aa9.png",
+        "public/images/ladders/mel212-frp.webp"
+      ],
+      "original": "docs/commercial/ladders/render-originals/mel214-frp.png",
+      "review": {
+        "accepted": true,
+        "visibleRows": 14,
+        "pose": "Two extension sections nested closed; rear aligned/occluded"
+      }
+    },
+    {
+      "model": "MEL216-FRP",
+      "slug": "mel216-frp",
+      "family": "extension-fibreglass",
+      "material": "fibreglass",
+      "configuration": "2 x 16 STEP",
+      "prompt": "Use case: sketch-to-render. Build a fully realistic studio catalogue render of a CLOSED NESTED TWO-SECTION FIBERGLASS EXTENSION LADDER, model configuration 2 x 16 STEP. Image 1 is the authoritative numbered template: SIXTEEN visible rung rows. Image 2 is the identical construction style with FOURTEEN rungs. LENGTHEN the red fiberglass stiles and ADD EXACTLY TWO silver D-profile rungs to the fourteen in Image 2, for a final SIXTEEN visible horizontal climbing rungs. Both closed sections align directly behind each other; retain the real depth, sliding hooks and rope. All sixteen rung rows from the numbered geometry guide must be present one-for-one. Do not add or omit a row. Preserve red fiberglass rails, silver aluminium rungs, black caps, rubber/metal feet and realistic pulleys, but no printed labels. Frontal full-length product photo, all endpoints visible, warm ivory seamless studio, subtle contact shadow, high-quality real metal/fiberglass surfaces. No drawing, line art, numbers, words or logos.",
+      "reference": [
+        "docs/commercial/ladders/render-reference-inputs/60e0e7e0743c4914.png",
+        "docs/commercial/ladders/render-reference-inputs/8590dfede8081d21.png"
+      ],
+      "original": "docs/commercial/ladders/render-originals/mel216-frp.png",
+      "review": {
+        "accepted": true,
+        "visibleRows": 16,
+        "pose": "Two extension sections nested closed; rear aligned/occluded"
+      }
+    },
+    {
+      "model": "ISL5-FRP",
+      "slug": "isl5-frp",
+      "family": "single-step-fibreglass",
+      "material": "fibreglass",
+      "configuration": "5 STEP",
+      "prompt": "Use case: product-mockup, precise product-reference adaptation. Create ONE photorealistic high-resolution studio catalogue product render of the requested ladder, using the supplied real family photograph as the visual reference for construction, hardware, rail shape, materials and finish. Change the specified rung/step count and scale the physical ladder appropriately; do not merely stretch or duplicate the reference. Premium commercial equipment photography, crisp real metal and fibreglass textures, realistic joints and feet, physically plausible perspective. One complete ladder, all feet and top visible, centered with generous clearance, portrait composition, seamless very light warm ivory studio background, soft grounded contact shadow, long-lens three-quarter product view, every specified step clearly separated and countable. No people, typography, model labels, logos, watermarks, fake certification markings, props, collage, diagram, illustration or line drawing. This is a conceptual product render, not a verified exact supplier photo. Critical: check the specified step count before finalizing.\nRequested model ISL5-FRP: SINGLE-SIDED A-frame step ladder, red pultruded FIBREGLASS side rails, exactly 5 silver aluminium climbing TREADS on its front side, plus a separate BLACK molded tool cap above the highest tread. The tool cap is NOT a step and must not be counted as one. Rear side is support legs with braces, NOT a second set of climbing treads. Preserve the reference's red fiberglass and black tool-cap/feet construction. Exactly 5 front treads, all visible.",
+      "reference": [
+        "public/images/ladders/catalogue/isl4-frp.webp"
+      ],
+      "original": "docs/commercial/ladders/render-originals/isl5-frp.png",
+      "review": {
+        "accepted": true,
+        "front": 5
+      }
+    },
+    {
+      "model": "ISL6-FRP",
+      "slug": "isl6-frp",
+      "family": "single-step-fibreglass",
+      "material": "fibreglass",
+      "configuration": "6 STEP",
+      "prompt": "Use case: product-mockup, precise product-reference adaptation. Create ONE photorealistic high-resolution studio catalogue product render of the requested ladder, using the supplied real family photograph as the visual reference for construction, hardware, rail shape, materials and finish. Change the specified rung/step count and scale the physical ladder appropriately; do not merely stretch or duplicate the reference. Premium commercial equipment photography, crisp real metal and fibreglass textures, realistic joints and feet, physically plausible perspective. One complete ladder, all feet and top visible, centered with generous clearance, portrait composition, seamless very light warm ivory studio background, soft grounded contact shadow, long-lens three-quarter product view, every specified step clearly separated and countable. No people, typography, model labels, logos, watermarks, fake certification markings, props, collage, diagram, illustration or line drawing. This is a conceptual product render, not a verified exact supplier photo. Critical: check the specified step count before finalizing.\nRequested model ISL6-FRP: SINGLE-SIDED A-frame step ladder, red pultruded FIBREGLASS side rails, exactly 6 silver aluminium climbing TREADS on its front side, plus a separate BLACK molded tool cap above the highest tread. The tool cap is NOT a step and must not be counted as one. Rear side is support legs with braces, NOT a second set of climbing treads. Preserve the reference's red fiberglass and black tool-cap/feet construction. Exactly 6 front treads, all visible.",
+      "reference": [
+        "public/images/ladders/catalogue/isl4-frp.webp"
+      ],
+      "original": "docs/commercial/ladders/render-originals/isl6-frp.png",
+      "review": {
+        "accepted": true,
+        "front": 6
+      }
+    },
+    {
+      "model": "ISL7-FRP",
+      "slug": "isl7-frp",
+      "family": "single-step-fibreglass",
+      "material": "fibreglass",
+      "configuration": "7 STEP",
+      "prompt": "Use case: product-mockup, precise product-reference adaptation. Create ONE photorealistic high-resolution studio catalogue product render of the requested ladder, using the supplied real family photograph as the visual reference for construction, hardware, rail shape, materials and finish. Change the specified rung/step count and scale the physical ladder appropriately; do not merely stretch or duplicate the reference. Premium commercial equipment photography, crisp real metal and fibreglass textures, realistic joints and feet, physically plausible perspective. One complete ladder, all feet and top visible, centered with generous clearance, portrait composition, seamless very light warm ivory studio background, soft grounded contact shadow, long-lens three-quarter product view, every specified step clearly separated and countable. No people, typography, model labels, logos, watermarks, fake certification markings, props, collage, diagram, illustration or line drawing. This is a conceptual product render, not a verified exact supplier photo. Critical: check the specified step count before finalizing.\nRequested model ISL7-FRP: SINGLE-SIDED A-frame step ladder, red pultruded FIBREGLASS side rails, exactly 7 silver aluminium climbing TREADS on its front side, plus a separate BLACK molded tool cap above the highest tread. The tool cap is NOT a step and must not be counted as one. Rear side is support legs with braces, NOT a second set of climbing treads. Preserve the reference's red fiberglass and black tool-cap/feet construction. Exactly 7 front treads, all visible.",
+      "reference": [
+        "public/images/ladders/catalogue/isl4-frp.webp"
+      ],
+      "original": "docs/commercial/ladders/render-originals/isl7-frp.png",
+      "review": {
+        "accepted": true,
+        "front": 7
+      }
+    },
+    {
+      "model": "ISL8-FRP",
+      "slug": "isl8-frp",
+      "family": "single-step-fibreglass",
+      "material": "fibreglass",
+      "configuration": "8 STEP",
+      "prompt": "Use case: product-mockup, precise product-reference adaptation. Create ONE photorealistic high-resolution studio catalogue product render of the requested ladder, using the supplied real family photograph as the visual reference for construction, hardware, rail shape, materials and finish. Change the specified rung/step count and scale the physical ladder appropriately; do not merely stretch or duplicate the reference. Premium commercial equipment photography, crisp real metal and fibreglass textures, realistic joints and feet, physically plausible perspective. One complete ladder, all feet and top visible, centered with generous clearance, portrait composition, seamless very light warm ivory studio background, soft grounded contact shadow, long-lens three-quarter product view, every specified step clearly separated and countable. No people, typography, model labels, logos, watermarks, fake certification markings, props, collage, diagram, illustration or line drawing. This is a conceptual product render, not a verified exact supplier photo. Critical: check the specified step count before finalizing.\nRequested model ISL8-FRP: SINGLE-SIDED A-frame step ladder, red pultruded FIBREGLASS side rails, exactly 8 silver aluminium climbing TREADS on its front side, plus a separate BLACK molded tool cap above the highest tread. The tool cap is NOT a step and must not be counted as one. Rear side is support legs with braces, NOT a second set of climbing treads. Preserve the reference's red fiberglass and black tool-cap/feet construction. Exactly 8 front treads, all visible.",
+      "reference": [
+        "public/images/ladders/catalogue/isl4-frp.webp"
+      ],
+      "original": "docs/commercial/ladders/render-originals/isl8-frp.png",
+      "review": {
+        "accepted": true,
+        "front": 8
+      }
+    },
+    {
+      "model": "ISL10-FRP",
+      "slug": "isl10-frp",
+      "family": "single-step-fibreglass",
+      "material": "fibreglass",
+      "configuration": "10 STEP",
+      "prompt": "Use case: product-mockup, precise product-reference adaptation. Create ONE photorealistic high-resolution studio catalogue product render of the requested ladder, using the supplied real family photograph as the visual reference for construction, hardware, rail shape, materials and finish. Change the specified rung/step count and scale the physical ladder appropriately; do not merely stretch or duplicate the reference. Premium commercial equipment photography, crisp real metal and fibreglass textures, realistic joints and feet, physically plausible perspective. One complete ladder, all feet and top visible, centered with generous clearance, portrait composition, seamless very light warm ivory studio background, soft grounded contact shadow, long-lens three-quarter product view, every specified step clearly separated and countable. No people, typography, model labels, logos, watermarks, fake certification markings, props, collage, diagram, illustration or line drawing. This is a conceptual product render, not a verified exact supplier photo. Critical: check the specified step count before finalizing.\nRequested ISL10-FRP, 10 STEP. CORRECTION EDIT: input has NINE silver front treads, below a separate black tool cap. ADD EXACTLY ONE silver front tread, redistributing spacing evenly, resulting in TEN front treads below the black cap. Do not count the cap as a step. Preserve red fiberglass rails, real metal textures, clear back support frame and all four feet.",
+      "reference": [
+        "docs/commercial/ladders/render-reference-inputs/e94305ac91b28c6f.png"
+      ],
+      "original": "docs/commercial/ladders/render-originals/isl10-frp.png",
+      "review": {
+        "accepted": true,
+        "front": 10
+      }
+    },
+    {
+      "model": "ISL12-FRP",
+      "slug": "isl12-frp",
+      "family": "single-step-fibreglass",
+      "material": "fibreglass",
+      "configuration": "12 STEP",
+      "prompt": "Use case: product-mockup, precise product-reference adaptation. Create ONE photorealistic high-resolution studio catalogue product render of the requested ladder, using the supplied real family photograph as the visual reference for construction, hardware, rail shape, materials and finish. Change the specified rung/step count and scale the physical ladder appropriately; do not merely stretch or duplicate the reference. Premium commercial equipment photography, crisp real metal and fibreglass textures, realistic joints and feet, physically plausible perspective. One complete ladder, all feet and top visible, centered with generous clearance, portrait composition, seamless very light warm ivory studio background, soft grounded contact shadow, long-lens three-quarter product view, every specified step clearly separated and countable. No people, typography, model labels, logos, watermarks, fake certification markings, props, collage, diagram, illustration or line drawing. This is a conceptual product render, not a verified exact supplier photo. Critical: check the specified step count before finalizing.\nRequested model ISL12-FRP, 12 STEP. SINGLE-SIDED A-frame ladder with exactly 12 separate silver aluminium front climbing treads, plus a separate black molded tool cap above them which is NOT counted as a step. Red fibreglass front and rear rails. Rear support frame has braces, not a second climbing side. The reference gives construction and finish only; its existing step count must be changed to the requested count.",
+      "reference": [
+        "public/images/ladders/catalogue/isl4-frp.webp"
+      ],
+      "original": "docs/commercial/ladders/render-originals/isl12-frp.png",
+      "review": {
+        "accepted": true,
+        "front": 12
+      }
+    },
+    {
+      "model": "IDSL6-FRP",
+      "slug": "idsl6-frp",
+      "family": "dual-step-fibreglass",
+      "material": "fibreglass",
+      "configuration": "6 + 6 STEP",
+      "prompt": "Use case: product-mockup, precise product-reference adaptation. Create ONE photorealistic high-resolution studio catalogue product render of the requested ladder, using the supplied real family photograph as the visual reference for construction, hardware, rail shape, materials and finish. Change the specified rung/step count and scale the physical ladder appropriately; do not merely stretch or duplicate the reference. Premium commercial equipment photography, crisp real metal and fibreglass textures, realistic joints and feet, physically plausible perspective. One complete ladder, all feet and top visible, centered with generous clearance, portrait composition, seamless very light warm ivory studio background, soft grounded contact shadow, long-lens three-quarter product view, every specified step clearly separated and countable. No people, typography, model labels, logos, watermarks, fake certification markings, props, collage, diagram, illustration or line drawing. This is a conceptual product render, not a verified exact supplier photo. Critical: check the specified step count before finalizing.\nRequested model IDSL6-FRP, 6 + 6 STEP. DUAL-STEP A-frame ladder with exactly 6 separate silver aluminium treads on the FRONT climbing side and exactly 6 on the REAR climbing side (6+6 configuration), plus the separate top hinge/bridge, not counted as a tread. Red-orange fibreglass rails, silver aluminium treads, black protective feet; preserve the reference's fiberglass rail profile. Show a three-quarter view with both climbing sides legible; increase the height for the specified step count. No black household tool cap on the dual-step ladder. The reference gives construction and finish only; its existing step count must be changed to the requested count.",
+      "reference": [
+        "public/images/ladders/models/idsl4-frp.webp"
+      ],
+      "original": "docs/commercial/ladders/render-originals/idsl6-frp.png",
+      "review": {
+        "accepted": true,
+        "front": 6,
+        "rear": 6
+      }
+    },
+    {
+      "model": "IDSL7-FRP",
+      "slug": "idsl7-frp",
+      "family": "dual-step-fibreglass",
+      "material": "fibreglass",
+      "configuration": "7 + 7  STEP",
+      "prompt": "Use case: product-mockup, precise product-reference adaptation. Create ONE photorealistic high-resolution studio catalogue product render of the requested ladder, using the supplied real family photograph as the visual reference for construction, hardware, rail shape, materials and finish. Change the specified rung/step count and scale the physical ladder appropriately; do not merely stretch or duplicate the reference. Premium commercial equipment photography, crisp real metal and fibreglass textures, realistic joints and feet, physically plausible perspective. One complete ladder, all feet and top visible, centered with generous clearance, portrait composition, seamless very light warm ivory studio background, soft grounded contact shadow, long-lens three-quarter product view, every specified step clearly separated and countable. No people, typography, model labels, logos, watermarks, fake certification markings, props, collage, diagram, illustration or line drawing. This is a conceptual product render, not a verified exact supplier photo. Critical: check the specified step count before finalizing.\nRequested IDSL7-FRP, 7 + 7  STEP. CORRECTION EDIT: input has SIX front treads and SEVEN rear treads. Add exactly ONE silver front tread and re-space the front treads evenly so there are SEVEN FRONT and SEVEN REAR treads, excluding the separate top hinge platform. Preserve the realistic red-orange fiberglass rails, metal, black feet and studio finish.",
+      "reference": [
+        "docs/commercial/ladders/render-reference-inputs/e4709c9cb1457918.png"
+      ],
+      "original": "docs/commercial/ladders/render-originals/idsl7-frp.png",
+      "review": {
+        "accepted": true,
+        "front": 7,
+        "rear": 7
+      }
+    },
+    {
+      "model": "IDSL8-FRP",
+      "slug": "idsl8-frp",
+      "family": "dual-step-fibreglass",
+      "material": "fibreglass",
+      "configuration": "8 + 8 STEP",
+      "prompt": "Use case: product-mockup, precise product-reference adaptation. Create ONE photorealistic high-resolution studio catalogue product render of the requested ladder, using the supplied real family photograph as the visual reference for construction, hardware, rail shape, materials and finish. Change the specified rung/step count and scale the physical ladder appropriately; do not merely stretch or duplicate the reference. Premium commercial equipment photography, crisp real metal and fibreglass textures, realistic joints and feet, physically plausible perspective. One complete ladder, all feet and top visible, centered with generous clearance, portrait composition, seamless very light warm ivory studio background, soft grounded contact shadow, long-lens three-quarter product view, every specified step clearly separated and countable. No people, typography, model labels, logos, watermarks, fake certification markings, props, collage, diagram, illustration or line drawing. This is a conceptual product render, not a verified exact supplier photo. Critical: check the specified step count before finalizing.\nRequested model IDSL8-FRP, 8 + 8 STEP. DUAL-STEP A-frame ladder with exactly 8 separate silver aluminium treads on the FRONT climbing side and exactly 8 on the REAR climbing side (8+8 configuration), plus the separate top hinge/bridge, not counted as a tread. Red-orange fibreglass rails, silver aluminium treads, black protective feet; preserve the reference's fiberglass rail profile. Show a three-quarter view with both climbing sides legible; increase the height for the specified step count. No black household tool cap on the dual-step ladder. The reference gives construction and finish only; its existing step count must be changed to the requested count.",
+      "reference": [
+        "public/images/ladders/models/idsl4-frp.webp"
+      ],
+      "original": "docs/commercial/ladders/render-originals/idsl8-frp.png",
+      "review": {
+        "accepted": true,
+        "front": 8,
+        "rear": 8
+      }
+    },
+    {
+      "model": "IDSL10-FRP",
+      "slug": "idsl10-frp",
+      "family": "dual-step-fibreglass",
+      "material": "fibreglass",
+      "configuration": "10 + 10  STEP",
+      "prompt": "Use case: product-mockup, precise product-reference adaptation. Create ONE photorealistic high-resolution studio catalogue product render of the requested ladder, using the supplied real family photograph as the visual reference for construction, hardware, rail shape, materials and finish. Change the specified rung/step count and scale the physical ladder appropriately; do not merely stretch or duplicate the reference. Premium commercial equipment photography, crisp real metal and fibreglass textures, realistic joints and feet, physically plausible perspective. One complete ladder, all feet and top visible, centered with generous clearance, portrait composition, seamless very light warm ivory studio background, soft grounded contact shadow, long-lens three-quarter product view, every specified step clearly separated and countable. No people, typography, model labels, logos, watermarks, fake certification markings, props, collage, diagram, illustration or line drawing. This is a conceptual product render, not a verified exact supplier photo. Critical: check the specified step count before finalizing.\nRequested model IDSL10-FRP, 10 + 10  STEP. DUAL-STEP A-frame ladder with exactly 10 separate silver aluminium treads on the FRONT climbing side and exactly 10 on the REAR climbing side (10+10 configuration), plus the separate top hinge/bridge, not counted as a tread. Red-orange fibreglass rails, silver aluminium treads, black protective feet; preserve the reference's fiberglass rail profile. Show a three-quarter view with both climbing sides legible; increase the height for the specified step count. No black household tool cap on the dual-step ladder. The reference gives construction and finish only; its existing step count must be changed to the requested count.",
+      "reference": [
+        "public/images/ladders/models/idsl4-frp.webp"
+      ],
+      "original": "docs/commercial/ladders/render-originals/idsl10-frp.png",
+      "review": {
+        "accepted": true,
+        "front": 10,
+        "rear": 10
+      }
+    },
+    {
+      "model": "STL6",
+      "slug": "stl6",
+      "family": "stick-aluminium",
+      "material": "aluminium",
+      "configuration": "6 STEP",
+      "prompt": "Use case: product-mockup, precise product-reference adaptation. Create ONE photorealistic high-resolution studio catalogue product render of the requested ladder, using the supplied real family photograph as the visual reference for construction, hardware, rail shape, materials and finish. Change the specified rung/step count and scale the physical ladder appropriately; do not merely stretch or duplicate the reference. Premium commercial equipment photography, crisp real metal and fibreglass textures, realistic joints and feet, physically plausible perspective. One complete ladder, all feet and top visible, centered with generous clearance, portrait composition, seamless very light warm ivory studio background, soft grounded contact shadow, long-lens three-quarter product view, every specified step clearly separated and countable. No people, typography, model labels, logos, watermarks, fake certification markings, props, collage, diagram, illustration or line drawing. This is a conceptual product render, not a verified exact supplier photo. Critical: check the specified step count before finalizing.\nRequested STL6, 6 STEP. A SINGLE straight, non-telescoping aluminium ladder with exactly 6 individual climbing rungs between two silver aluminium side rails. NOT A-frame, not a double ladder, not folding 2x6. The stick family reference gives extrusion/hinge detail only; the requested STL6 is 6 STEP single ladder. Show all 6 rungs countable in a nearly frontal full-length slightly oblique studio view. Brushed silver aluminium, black rubber caps, physically realistic rails. ",
+      "reference": [
+        "public/images/ladders/catalogue/stl26.webp"
+      ],
+      "original": "docs/commercial/ladders/render-originals/stl6.png",
+      "review": {
+        "accepted": true,
+        "front": 6
+      }
+    },
+    {
+      "model": "IDSL12-FRP",
+      "slug": "idsl12-frp",
+      "family": "dual-step-fibreglass",
+      "material": "fibreglass",
+      "configuration": "12 + 12  STEP",
+      "prompt": "Use case: product-mockup, precise product-reference adaptation. Create ONE photorealistic high-resolution studio catalogue product render of the requested ladder, using the supplied real family photograph as the visual reference for construction, hardware, rail shape, materials and finish. Change the specified rung/step count and scale the physical ladder appropriately; do not merely stretch or duplicate the reference. Premium commercial equipment photography, crisp real metal and fibreglass textures, realistic joints and feet, physically plausible perspective. One complete ladder, all feet and top visible, centered with generous clearance, portrait composition, seamless very light warm ivory studio background, soft grounded contact shadow, long-lens three-quarter product view, every specified step clearly separated and countable. No people, typography, model labels, logos, watermarks, fake certification markings, props, collage, diagram, illustration or line drawing. This is a conceptual product render, not a verified exact supplier photo. Critical: check the specified step count before finalizing.\nRequested IDSL12-FRP, 12 + 12  STEP. DUAL-STEP A-frame, red-orange FIBREGLASS rails, silver metal treads, black feet. EXACTLY 12 climbing treads on front and 12 on rear, excluding separate top hinge bar. Both sides must have the same 12-tread count. Show the full tall ladder in a clean three-quarter view; wide treads, real hinges/braces and correctly attached all four feet.",
+      "reference": [
+        "public/images/ladders/models/idsl4-frp.webp"
+      ],
+      "original": "docs/commercial/ladders/render-originals/idsl12-frp.png",
+      "review": {
+        "accepted": true,
+        "front": 12,
+        "rear": 12
+      }
+    },
+    {
+      "model": "STL8",
+      "slug": "stl8",
+      "family": "stick-aluminium",
+      "material": "aluminium",
+      "configuration": "8 STEP",
+      "prompt": "Use case: product-mockup, precise product-reference adaptation. Create ONE photorealistic high-resolution studio catalogue product render of the requested ladder, using the supplied real family photograph as the visual reference for construction, hardware, rail shape, materials and finish. Change the specified rung/step count and scale the physical ladder appropriately; do not merely stretch or duplicate the reference. Premium commercial equipment photography, crisp real metal and fibreglass textures, realistic joints and feet, physically plausible perspective. One complete ladder, all feet and top visible, centered with generous clearance, portrait composition, seamless very light warm ivory studio background, soft grounded contact shadow, long-lens three-quarter product view, every specified step clearly separated and countable. No people, typography, model labels, logos, watermarks, fake certification markings, props, collage, diagram, illustration or line drawing. This is a conceptual product render, not a verified exact supplier photo. Critical: check the specified step count before finalizing.\nRequested STL8, 8 STEP. A SINGLE straight, non-telescoping aluminium ladder with exactly 8 individual climbing rungs between two silver aluminium side rails. NOT A-frame, not a double ladder, not folding 2x6. The stick family reference gives extrusion/hinge detail only; the requested STL8 is 8 STEP single ladder. Show all 8 rungs countable in a nearly frontal full-length slightly oblique studio view. Brushed silver aluminium, black rubber caps, physically realistic rails. ",
+      "reference": [
+        "public/images/ladders/catalogue/stl26.webp"
+      ],
+      "original": "docs/commercial/ladders/render-originals/stl8.png",
+      "review": {
+        "accepted": true,
+        "front": 8
+      }
+    },
+    {
+      "model": "IDSL14-FRP",
+      "slug": "idsl14-frp",
+      "family": "dual-step-fibreglass",
+      "material": "fibreglass",
+      "configuration": "14 + 14  STEP",
+      "prompt": "Use case: product-mockup, precise product-reference adaptation. Create ONE photorealistic high-resolution studio catalogue product render of the requested ladder, using the supplied real family photograph as the visual reference for construction, hardware, rail shape, materials and finish. Change the specified rung/step count and scale the physical ladder appropriately; do not merely stretch or duplicate the reference. Premium commercial equipment photography, crisp real metal and fibreglass textures, realistic joints and feet, physically plausible perspective. One complete ladder, all feet and top visible, centered with generous clearance, portrait composition, seamless very light warm ivory studio background, soft grounded contact shadow, long-lens three-quarter product view, every specified step clearly separated and countable. No people, typography, model labels, logos, watermarks, fake certification markings, props, collage, diagram, illustration or line drawing. This is a conceptual product render, not a verified exact supplier photo. Critical: check the specified step count before finalizing.\nRequested IDSL14-FRP, 14 + 14  STEP. DUAL-STEP A-frame, red-orange FIBREGLASS rails, silver metal treads, black feet. EXACTLY 14 climbing treads on front and 14 on rear, excluding separate top hinge bar. Both sides must have the same 14-tread count. Show the full tall ladder in a clean three-quarter view; wide treads, real hinges/braces and correctly attached all four feet.",
+      "reference": [
+        "public/images/ladders/models/idsl4-frp.webp"
+      ],
+      "original": "docs/commercial/ladders/render-originals/idsl14-frp.png",
+      "review": {
+        "accepted": true,
+        "front": 14,
+        "rear": 14
+      }
+    },
+    {
+      "model": "STL10",
+      "slug": "stl10",
+      "family": "stick-aluminium",
+      "material": "aluminium",
+      "configuration": "10 STEP",
+      "prompt": "Use case: precise-object-edit. Photorealistic product catalogue correction for STL10, 10 STEP. Create a SINGLE straight non-telescoping silver ALUMINIUM ladder with EXACTLY TEN visible ribbed metal rungs between two realistic extruded stiles. No A-frame. Black rubber feet and top caps. Portrait studio photo with all ten rungs separately visible, no extra end bars. Change ONLY the specified tread count and corresponding rail length/spacing as needed. Preserve the reference's real material, lighting, warm ivory studio background, camera, metallic textures, plausible feet and hinges. This is a realistic product render, NEVER a drawing or diagram. No text/logo/labels. Check the final count carefully, independently on both sides where applicable.",
+      "reference": [
+        "public/images/ladders/catalogue/stl26.webp"
+      ],
+      "original": "docs/commercial/ladders/render-originals/stl10.png",
+      "review": {
+        "accepted": true,
+        "front": 10
+      }
+    }
+  ]
+}

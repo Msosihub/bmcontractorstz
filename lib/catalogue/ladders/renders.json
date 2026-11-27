@@ -1,0 +1,887 @@
+{
+  "FFL46-FRP": {
+    "src": "/images/ladders/renders/ffl46-frp.webp",
+    "small": "/images/ladders/renders/ffl46-frp-480.webp",
+    "width": 1024,
+    "height": 1536,
+    "smallWidth": 480,
+    "configuration": "4 x 6 STEP",
+    "material": "fibreglass",
+    "scope": "realistic-model-render",
+    "photoVerified": false,
+    "review": {
+      "accepted": true,
+      "sectionCounts": [
+        6,
+        6,
+        6,
+        6
+      ]
+    },
+    "sha256": "6ff71a4528656fa7c20958d896286c58c724c2db61833310f62818f1fa4745dc",
+    "smallSHA256": "0158b39532d04fe5c2734cbd0ceabf380029f2de656952c5d1f62445a3df4228",
+    "originalSHA256": "c5093978a9263da3fb0cd04665af04612a5fd0f485683eabaab95938e89abe77",
+    "promptSet": "docs/commercial/ladders/REALISTIC-RENDER-PROMPTS.json"
+  },
+  "FFL47-FRP": {
+    "src": "/images/ladders/renders/ffl47-frp.webp",
+    "small": "/images/ladders/renders/ffl47-frp-480.webp",
+    "width": 1024,
+    "height": 1536,
+    "smallWidth": 480,
+    "configuration": "4 x 7 STEP",
+    "material": "fibreglass",
+    "scope": "realistic-model-render",
+    "photoVerified": false,
+    "review": {
+      "accepted": true,
+      "visibleRows": 7,
+      "pose": "Four-section compact folded transport bundle; front rows counted, other panels partly occluded"
+    },
+    "sha256": "5e25e864a2c2fd0c2d23151e64bebfe53a72151db747047c428789318b4a0264",
+    "smallSHA256": "593791eb4e389c8d3b4f0029fe8251ec37afd12a840ab48a0d706613aba66f02",
+    "originalSHA256": "676bcf6a14594f6d22c0f5f097aa2698e44503a3b0e86c8c159b59280eeba40b",
+    "promptSet": "docs/commercial/ladders/REALISTIC-RENDER-PROMPTS.json"
+  },
+  "FFL48-FRP": {
+    "src": "/images/ladders/renders/ffl48-frp.webp",
+    "small": "/images/ladders/renders/ffl48-frp-480.webp",
+    "width": 1024,
+    "height": 1536,
+    "smallWidth": 480,
+    "configuration": "4 x 8 STEP",
+    "material": "fibreglass",
+    "scope": "realistic-model-render",
+    "photoVerified": false,
+    "review": {
+      "accepted": true,
+      "sectionCounts": [
+        8,
+        8,
+        8,
+        8
+      ]
+    },
+    "sha256": "bb1bb771cf0b15e63c2854e3f4e56f0d5800c4c1836a7acb87b305a435c9c13f",
+    "smallSHA256": "893d1a32b465bb0f5b629e361535d5d32040481b028a9658ca4b1809e0ec998b",
+    "originalSHA256": "e11ade53fb911d0c23a41879eb15079484b75f98f119e8dc7e72d306c163b974",
+    "promptSet": "docs/commercial/ladders/REALISTIC-RENDER-PROMPTS.json"
+  },
+  "FFL210": {
+    "src": "/images/ladders/renders/ffl210.webp",
+    "small": "/images/ladders/renders/ffl210-480.webp",
+    "width": 1024,
+    "height": 1536,
+    "smallWidth": 480,
+    "configuration": "2 x 10 STEP",
+    "material": "aluminium",
+    "scope": "realistic-model-render",
+    "photoVerified": false,
+    "review": {
+      "accepted": true,
+      "visibleRows": 10,
+      "pose": "Two sections folded flat; front tread rows counted, rear aligned/occluded"
+    },
+    "sha256": "774362ab070627d8d1769944f0abd05734509ce0149ba089b12e191cc5d6aa13",
+    "smallSHA256": "eb35eb4d6694c24db8af8833946753bc62c62214999cb827ace6fe308a28346c",
+    "originalSHA256": "83892c6c737b9051f711b2c37cc7d2e7fe5deaa377f29b562e2698ae3f25ce35",
+    "promptSet": "docs/commercial/ladders/REALISTIC-RENDER-PROMPTS.json"
+  },
+  "FFL212": {
+    "src": "/images/ladders/renders/ffl212.webp",
+    "small": "/images/ladders/renders/ffl212-480.webp",
+    "width": 1024,
+    "height": 1536,
+    "smallWidth": 480,
+    "configuration": "2 x 12 STEP",
+    "material": "aluminium",
+    "scope": "realistic-model-render",
+    "photoVerified": false,
+    "review": {
+      "accepted": true,
+      "visibleRows": 12,
+      "pose": "Two sections folded flat; rear aligned/occluded"
+    },
+    "sha256": "ce1fc0e445e1300c9e7175d8f220bd6ec95f255ba4df14370aa21a5501a76497",
+    "smallSHA256": "cf6de517bd8cd86bfd931ee714166b7189832443dd4e9a7b3a56c7f8a6cdb744",
+    "originalSHA256": "96217e2e78a4998a38a8d5f0fcd83268dd26fe5a974d3e7bf02c9c92d20258db",
+    "promptSet": "docs/commercial/ladders/REALISTIC-RENDER-PROMPTS.json"
+  },
+  "FFL214": {
+    "src": "/images/ladders/renders/ffl214.webp",
+    "small": "/images/ladders/renders/ffl214-480.webp",
+    "width": 1024,
+    "height": 1536,
+    "smallWidth": 480,
+    "configuration": "2 x 14 STEP",
+    "material": "aluminium",
+    "scope": "realistic-model-render",
+    "photoVerified": false,
+    "review": {
+      "accepted": true,
+      "visibleRows": 14,
+      "pose": "Two sections folded flat; rear aligned/occluded"
+    },
+    "sha256": "dfdea862c10dc824096cc0f2854733fff80bff5b8ff5f3b69969a6098c46d472",
+    "smallSHA256": "1bbb654329cb32029b746c2005d668d9608876fda8a32ec29d286e566605e9df",
+    "originalSHA256": "681bf7a6a98ff4c46b9df6032f197c81f1e8f50b1e06187c4363c0ffb12d2574",
+    "promptSet": "docs/commercial/ladders/REALISTIC-RENDER-PROMPTS.json"
+  },
+  "TSL6": {
+    "src": "/images/ladders/renders/tsl6.webp",
+    "small": "/images/ladders/renders/tsl6-480.webp",
+    "width": 1024,
+    "height": 1536,
+    "smallWidth": 480,
+    "configuration": "2.3m - 6 STEP",
+    "material": "steel",
+    "scope": "realistic-model-render",
+    "photoVerified": false,
+    "review": {
+      "accepted": true,
+      "front": 6
+    },
+    "sha256": "00c02c911fb8f8dcfe7921df3369aca451aa1fcf7cb409ca5e1d09e9705588df",
+    "smallSHA256": "715d9d098e03173274709c70351bf22c6f8ae5ae2a4d65b7bfef1821b9690423",
+    "originalSHA256": "0555c02bf6d561f4d027125fa2e19bc8a08c5b598841537e3bd1fe7a0bb33321",
+    "promptSet": "docs/commercial/ladders/REALISTIC-RENDER-PROMPTS.json"
+  },
+  "TSL7": {
+    "src": "/images/ladders/renders/tsl7.webp",
+    "small": "/images/ladders/renders/tsl7-480.webp",
+    "width": 1024,
+    "height": 1536,
+    "smallWidth": 480,
+    "configuration": "2.7m - 7 STEP",
+    "material": "steel",
+    "scope": "realistic-model-render",
+    "photoVerified": false,
+    "review": {
+      "accepted": true,
+      "front": 7
+    },
+    "sha256": "69d69e785b73b628d08aa9b5102062008735b7eacf13c6f6ab5bbb9fc38c61a8",
+    "smallSHA256": "b8b780d1e634e416d2d30f3a58ebf4f95aeac2e5c6a3b4e6be6dceaafe95c08b",
+    "originalSHA256": "70bd000763992437de18589650a3e5268859a387e2565af3a3ba8782d2a71a5a",
+    "promptSet": "docs/commercial/ladders/REALISTIC-RENDER-PROMPTS.json"
+  },
+  "TSL9": {
+    "src": "/images/ladders/renders/tsl9.webp",
+    "small": "/images/ladders/renders/tsl9-480.webp",
+    "width": 1024,
+    "height": 1536,
+    "smallWidth": 480,
+    "configuration": "3.5m - 9 STEP",
+    "material": "steel",
+    "scope": "realistic-model-render",
+    "photoVerified": false,
+    "review": {
+      "accepted": true,
+      "front": 9
+    },
+    "sha256": "d0ec960b0d3f499f5b4d18e703b3972804318ce8233df6e76faa7962cba327da",
+    "smallSHA256": "a62f7ab8e395fdce8a40019c01593fe151aaf41310057da6373f0706aaf395e7",
+    "originalSHA256": "923bcaac35445b33d316e8c96249b9003a3fe6fee23da158d0e0baf8d45c03da",
+    "promptSet": "docs/commercial/ladders/REALISTIC-RENDER-PROMPTS.json"
+  },
+  "TSL10": {
+    "src": "/images/ladders/renders/tsl10.webp",
+    "small": "/images/ladders/renders/tsl10-480.webp",
+    "width": 1024,
+    "height": 1536,
+    "smallWidth": 480,
+    "configuration": "3.9m - 10 STEP",
+    "material": "steel",
+    "scope": "realistic-model-render",
+    "photoVerified": false,
+    "review": {
+      "accepted": true,
+      "front": 10
+    },
+    "sha256": "347e82cb16b607044299224bc2d9f35244f93d720b2a5df515afb62adb186653",
+    "smallSHA256": "0f92220f7b15ec45024d71e2de143aebb7afd15930830032c4c1a368b20ffd63",
+    "originalSHA256": "33e61dbd3e27d98ada01592d31242bff9eb4e4a8785b79ee80823a32fba3a960",
+    "promptSet": "docs/commercial/ladders/REALISTIC-RENDER-PROMPTS.json"
+  },
+  "TSL11": {
+    "src": "/images/ladders/renders/tsl11.webp",
+    "small": "/images/ladders/renders/tsl11-480.webp",
+    "width": 1024,
+    "height": 1536,
+    "smallWidth": 480,
+    "configuration": "4.3m - 11 STEP",
+    "material": "steel",
+    "scope": "realistic-model-render",
+    "photoVerified": false,
+    "review": {
+      "accepted": true,
+      "front": 11
+    },
+    "sha256": "37b15b2ff7b194acbd53b7a01d8142932b080b6f63ddabc0e36d23b312ae2b41",
+    "smallSHA256": "ee89b5a7ff67a04d6a08de9325a75ac89bf91d28e5606124198fa740f2cebef4",
+    "originalSHA256": "d651e4ea40ed5612287cb248833e4c768f7b59ff1428c386eb6e496f20121a6e",
+    "promptSet": "docs/commercial/ladders/REALISTIC-RENDER-PROMPTS.json"
+  },
+  "IDSL6": {
+    "src": "/images/ladders/renders/idsl6.webp",
+    "small": "/images/ladders/renders/idsl6-480.webp",
+    "width": 1024,
+    "height": 1536,
+    "smallWidth": 480,
+    "configuration": "6 + 6 STEP",
+    "material": "aluminium",
+    "scope": "realistic-model-render",
+    "photoVerified": false,
+    "review": {
+      "accepted": true,
+      "front": 6,
+      "rear": 6
+    },
+    "sha256": "66c97ec96e4e630c959a52157100b1be605e121d9ecf7a6061c39bb68a719f76",
+    "smallSHA256": "66e914396b071110154c4697b40eb2790fd285b63755a1ba3b14f50bb350eb86",
+    "originalSHA256": "c76ff8835e0633b08da6cc396e4f34ff753b4dbc5971224984df1819e09d5341",
+    "promptSet": "docs/commercial/ladders/REALISTIC-RENDER-PROMPTS.json"
+  },
+  "TSL12": {
+    "src": "/images/ladders/renders/tsl12.webp",
+    "small": "/images/ladders/renders/tsl12-480.webp",
+    "width": 1024,
+    "height": 1536,
+    "smallWidth": 480,
+    "configuration": "4.7m - 12 STEP",
+    "material": "steel",
+    "scope": "realistic-model-render",
+    "photoVerified": false,
+    "review": {
+      "accepted": true,
+      "front": 12
+    },
+    "sha256": "1e062d3d21620172f951e92a93e0798148a49643d749edcbc7ab5a493fb7db59",
+    "smallSHA256": "8e68bbd8b0df2c96d3f97e85e8ed407031bc766b5cbc072f9775a03b1636ca77",
+    "originalSHA256": "4f3550854503bc33fffe1ba803cadbb8f8f7714f27bb9b0e17fa2e650e972795",
+    "promptSet": "docs/commercial/ladders/REALISTIC-RENDER-PROMPTS.json"
+  },
+  "IDSL7": {
+    "src": "/images/ladders/renders/idsl7.webp",
+    "small": "/images/ladders/renders/idsl7-480.webp",
+    "width": 1024,
+    "height": 1536,
+    "smallWidth": 480,
+    "configuration": "7 + 7 STEP",
+    "material": "aluminium",
+    "scope": "realistic-model-render",
+    "photoVerified": false,
+    "review": {
+      "accepted": true,
+      "front": 7,
+      "rear": 7
+    },
+    "sha256": "934fd3c371461f20e95fa1845d8de05566f67ccec25dffd06cfa57c3a2772e62",
+    "smallSHA256": "a386945d6235712300b1f3ebbcbca790daf7e8235eec2ab2b5735ff9b00b403b",
+    "originalSHA256": "bfa5a453f7b5612b6b0de871c0f02c17a63a1dfdabf034125d7762debf01df7b",
+    "promptSet": "docs/commercial/ladders/REALISTIC-RENDER-PROMPTS.json"
+  },
+  "TSL13": {
+    "src": "/images/ladders/renders/tsl13.webp",
+    "small": "/images/ladders/renders/tsl13-480.webp",
+    "width": 1024,
+    "height": 1536,
+    "smallWidth": 480,
+    "configuration": "5.1m - 13 STEP",
+    "material": "steel",
+    "scope": "realistic-model-render",
+    "photoVerified": false,
+    "review": {
+      "accepted": true,
+      "front": 13
+    },
+    "sha256": "446e9f4889dd0047ed4345c0f0ecc3397a7866995f4d36ee7d1773fae23fc320",
+    "smallSHA256": "fac46666da0fc045d496ff61a33048b14621834266cbca9ec2d5bd6e8d299349",
+    "originalSHA256": "9740a4d1b84a8c9770585cdfaf253a54b7892fcde1cf1a87c875700bc02189ac",
+    "promptSet": "docs/commercial/ladders/REALISTIC-RENDER-PROMPTS.json"
+  },
+  "TSL14": {
+    "src": "/images/ladders/renders/tsl14.webp",
+    "small": "/images/ladders/renders/tsl14-480.webp",
+    "width": 1024,
+    "height": 1536,
+    "smallWidth": 480,
+    "configuration": "5.5m - 14 STEP",
+    "material": "steel",
+    "scope": "realistic-model-render",
+    "photoVerified": false,
+    "review": {
+      "accepted": true,
+      "front": 14
+    },
+    "sha256": "648df63573309384dbdfb9a1b2f06e133e30545308466dca0940c5b55405da08",
+    "smallSHA256": "8f7e656e114956d4816fff70a281a454bae0de0c5fa17c8dffb5b31a9e24a834",
+    "originalSHA256": "48a53c81549f5d2f7768b502975dfd767074aaa9a76963157f0fdab0c0bd6752",
+    "promptSet": "docs/commercial/ladders/REALISTIC-RENDER-PROMPTS.json"
+  },
+  "TSL15": {
+    "src": "/images/ladders/renders/tsl15.webp",
+    "small": "/images/ladders/renders/tsl15-480.webp",
+    "width": 1024,
+    "height": 1536,
+    "smallWidth": 480,
+    "configuration": "5.9m - 15 STEP",
+    "material": "steel",
+    "scope": "realistic-model-render",
+    "photoVerified": false,
+    "review": {
+      "accepted": true,
+      "front": 15
+    },
+    "sha256": "0154755b71a2fa50a72cf4a4babcfd714f004a8f01be2c3f7612036306ddf3a4",
+    "smallSHA256": "e3237112e85a3a07bc9af3192cc563d29e8bc0992cec8045e7743686fe2b129a",
+    "originalSHA256": "8e0d37daf6850e325dac017d3ebfc628f42ec3556438ff868e408fbf0a2cbb2b",
+    "promptSet": "docs/commercial/ladders/REALISTIC-RENDER-PROMPTS.json"
+  },
+  "TDL5": {
+    "src": "/images/ladders/renders/tdl5.webp",
+    "small": "/images/ladders/renders/tdl5-480.webp",
+    "width": 1024,
+    "height": 1536,
+    "smallWidth": 480,
+    "configuration": "2.1m x 2 (4.2m - 5+5 STEP)",
+    "material": "steel",
+    "scope": "realistic-model-render",
+    "photoVerified": false,
+    "review": {
+      "accepted": true,
+      "front": 5,
+      "rear": 5
+    },
+    "sha256": "38dc7d7371595ec55f56c5e180e5ea94b44581fe402a8387f0392f159ade88e1",
+    "smallSHA256": "78942e76115a0ef3673d258d608914eb3be84a835f4155ec946f371f32815e5b",
+    "originalSHA256": "a13e4e8c81f4f676c7151d1f764ed807dbc38bc4f366338e91b7f308310cb561",
+    "promptSet": "docs/commercial/ladders/REALISTIC-RENDER-PROMPTS.json"
+  },
+  "TDL6": {
+    "src": "/images/ladders/renders/tdl6.webp",
+    "small": "/images/ladders/renders/tdl6-480.webp",
+    "width": 1024,
+    "height": 1536,
+    "smallWidth": 480,
+    "configuration": "2.5m x 2 (5.0m - 6+6 STEP)",
+    "material": "steel",
+    "scope": "realistic-model-render",
+    "photoVerified": false,
+    "review": {
+      "accepted": true,
+      "front": 6,
+      "rear": 6
+    },
+    "sha256": "577b39889a8d57abde8e6c623053218113734d54a528e22b4cf65e87f5026dca",
+    "smallSHA256": "16c8c711a904d7fe940e524915293757ecd1924e03ed8ff820708464429a547d",
+    "originalSHA256": "06fed377b4fc446d37f659e961c8306f1919eeb205c03c73419aaa5899e984d1",
+    "promptSet": "docs/commercial/ladders/REALISTIC-RENDER-PROMPTS.json"
+  },
+  "TDL7": {
+    "src": "/images/ladders/renders/tdl7.webp",
+    "small": "/images/ladders/renders/tdl7-480.webp",
+    "width": 1024,
+    "height": 1536,
+    "smallWidth": 480,
+    "configuration": "2.9m x 2 (5.8m - 7+7 STEP)",
+    "material": "steel",
+    "scope": "realistic-model-render",
+    "photoVerified": false,
+    "review": {
+      "accepted": true,
+      "front": 7,
+      "rear": 7
+    },
+    "sha256": "5ae4d8820e0f2bab764728150282a8d6763eed55f775424de565659ceee8f85e",
+    "smallSHA256": "83cc54e91a9bf0bd71f409da885df1cec025d4ca55165d2187210fc9d5df7f26",
+    "originalSHA256": "30f9605c039dae82d5d2de73e4eb933754befbddb99f7849180ebc1c1f28920c",
+    "promptSet": "docs/commercial/ladders/REALISTIC-RENDER-PROMPTS.json"
+  },
+  "TDL8": {
+    "src": "/images/ladders/renders/tdl8.webp",
+    "small": "/images/ladders/renders/tdl8-480.webp",
+    "width": 1024,
+    "height": 1536,
+    "smallWidth": 480,
+    "configuration": "3.3m x 2 (6.6m - 8+8 STEP)",
+    "material": "steel",
+    "scope": "realistic-model-render",
+    "photoVerified": false,
+    "review": {
+      "accepted": true,
+      "front": 8,
+      "rear": 8
+    },
+    "sha256": "198782529b6719e2e8a9af18f566ca0bf471d5b98ce6c8759289b15b1c39ac98",
+    "smallSHA256": "91581b614fda839b127d72aa067c36f853c6c4a375a0d20661b3f287d233adc7",
+    "originalSHA256": "5df8748247701f38e6c52b286188f4ad9d2b58e31ffeb07f4c610cbb414bab7d",
+    "promptSet": "docs/commercial/ladders/REALISTIC-RENDER-PROMPTS.json"
+  },
+  "TDL9": {
+    "src": "/images/ladders/renders/tdl9.webp",
+    "small": "/images/ladders/renders/tdl9-480.webp",
+    "width": 1024,
+    "height": 1536,
+    "smallWidth": 480,
+    "configuration": "3.7m x 2 (7.4m - 9+9 STEP)",
+    "material": "steel",
+    "scope": "realistic-model-render",
+    "photoVerified": false,
+    "review": {
+      "accepted": true,
+      "front": 9,
+      "rear": 9
+    },
+    "sha256": "826f41540100dc5f54d7418f612fb3b4e4d34f5b43b8941fb0f4ddf974f899ce",
+    "smallSHA256": "6e2fb7391fab96ab60fdae7e290a7a5f915059e90ad1e3e8dc589f47113a6a12",
+    "originalSHA256": "daa7307be4c7ae058554df29db171a8142b66b4dd4406042733792e736c0cb3c",
+    "promptSet": "docs/commercial/ladders/REALISTIC-RENDER-PROMPTS.json"
+  },
+  "ISWL14": {
+    "src": "/images/ladders/renders/iswl14.webp",
+    "small": "/images/ladders/renders/iswl14-480.webp",
+    "width": 1024,
+    "height": 1536,
+    "smallWidth": 480,
+    "configuration": "14 STEP",
+    "material": "aluminium",
+    "scope": "realistic-model-render",
+    "photoVerified": false,
+    "review": {
+      "accepted": true,
+      "front": 14
+    },
+    "sha256": "1daba525987d463245f452e5234fc33fe982cd66fe79064f6c79feed1143cb2b",
+    "smallSHA256": "9bacb214b37f06fe57041fb2ab8678897f41903f991f1dcfacbd8bf83734ea71",
+    "originalSHA256": "7d2427c577d051d4b4249765c1be24f355fa494c232322da8142d9eb2cc47f04",
+    "promptSet": "docs/commercial/ladders/REALISTIC-RENDER-PROMPTS.json"
+  },
+  "LNL43": {
+    "src": "/images/ladders/renders/lnl43.webp",
+    "small": "/images/ladders/renders/lnl43-480.webp",
+    "width": 1199,
+    "height": 1312,
+    "smallWidth": 480,
+    "configuration": "4 x 3 STEP",
+    "material": "aluminium",
+    "scope": "realistic-model-render",
+    "photoVerified": false,
+    "review": {
+      "accepted": true,
+      "sectionCounts": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "sha256": "d0259d37a539f80353fb3f1675565ec56d345c43c13115685258e333cce49ff4",
+    "smallSHA256": "c6e074b43463db3ea398c2b5ba624ede6f8ceb0c7367f6878e3cd602f5009e81",
+    "originalSHA256": "3f36834bfecf9ba5fcd1a9a64833ab3abad8e4581879cdc5e4cea62b5957650d",
+    "promptSet": "docs/commercial/ladders/REALISTIC-RENDER-PROMPTS.json"
+  },
+  "LNL44": {
+    "src": "/images/ladders/renders/lnl44.webp",
+    "small": "/images/ladders/renders/lnl44-480.webp",
+    "width": 1199,
+    "height": 1312,
+    "smallWidth": 480,
+    "configuration": "4 x 4 STEP",
+    "material": "aluminium",
+    "scope": "realistic-model-render",
+    "photoVerified": false,
+    "review": {
+      "accepted": true,
+      "sectionCounts": [
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    "sha256": "c1b76816741a9cfc2e2829fbc3863e9b74b8dbdf43499f168d25794714d2767e",
+    "smallSHA256": "05ad14d643b7994f7f25c8541ccc02ca1754071a8cef4f622a2e9fae4143c746",
+    "originalSHA256": "d0d7a8bc2bb1615d7b4ae497c7b2589b23045b645a901f480be7293fcfbcc1f1",
+    "promptSet": "docs/commercial/ladders/REALISTIC-RENDER-PROMPTS.json"
+  },
+  "LNL45": {
+    "src": "/images/ladders/renders/lnl45.webp",
+    "small": "/images/ladders/renders/lnl45-480.webp",
+    "width": 1199,
+    "height": 1312,
+    "smallWidth": 480,
+    "configuration": "4 x 5 STEP",
+    "material": "aluminium",
+    "scope": "realistic-model-render",
+    "photoVerified": false,
+    "review": {
+      "accepted": true,
+      "sectionCounts": [
+        5,
+        5,
+        5,
+        5
+      ]
+    },
+    "sha256": "970af657532d309914557e7acefe00b1a0713733ac916f879657f53fd16585c7",
+    "smallSHA256": "9761f81883358a898fc365a090dd2ea66c4efd78b736fc6012f87784b528eede",
+    "originalSHA256": "605217cca8925eebbaac28e5dbd963ed8029c506285a0123ebfa2eba3c6c6678",
+    "promptSet": "docs/commercial/ladders/REALISTIC-RENDER-PROMPTS.json"
+  },
+  "LNL46": {
+    "src": "/images/ladders/renders/lnl46.webp",
+    "small": "/images/ladders/renders/lnl46-480.webp",
+    "width": 1024,
+    "height": 1536,
+    "smallWidth": 480,
+    "configuration": "4 x 6 STEP",
+    "material": "aluminium",
+    "scope": "realistic-model-render",
+    "photoVerified": false,
+    "review": {
+      "accepted": true,
+      "sectionCounts": [
+        6,
+        6,
+        6,
+        6
+      ]
+    },
+    "sha256": "25a1c95f174439ef9040680defac09f56254ab22a50c1ad843d24fe83694bed3",
+    "smallSHA256": "039f0d1500e7ca3d32706abd40cbafac8d49d1eca29d8eccf8eb0a0e60a1b4cf",
+    "originalSHA256": "adcf4f40c2edc082cb6e50fd93cc32fe479f72a3be79211bac578dde1f90262c",
+    "promptSet": "docs/commercial/ladders/REALISTIC-RENDER-PROMPTS.json"
+  },
+  "MEL214-FRP": {
+    "src": "/images/ladders/renders/mel214-frp.webp",
+    "small": "/images/ladders/renders/mel214-frp-480.webp",
+    "width": 1024,
+    "height": 1536,
+    "smallWidth": 480,
+    "configuration": "2 x 14 STEP",
+    "material": "fibreglass",
+    "scope": "realistic-model-render",
+    "photoVerified": false,
+    "review": {
+      "accepted": true,
+      "visibleRows": 14,
+      "pose": "Two extension sections nested closed; rear aligned/occluded"
+    },
+    "sha256": "2756444c6e49f93704219c78cdab7602e3c254f6db31a7f668fb32eb8cac511f",
+    "smallSHA256": "f92fd13f6fd681b2b443bd73426f4605675dc130a98ef096c8f3fe5918be8003",
+    "originalSHA256": "8590dfede8081d21f2e8886a8b2ec41f23c4110c35fb161f941aa2abe238af29",
+    "promptSet": "docs/commercial/ladders/REALISTIC-RENDER-PROMPTS.json"
+  },
+  "MEL216-FRP": {
+    "src": "/images/ladders/renders/mel216-frp.webp",
+    "small": "/images/ladders/renders/mel216-frp-480.webp",
+    "width": 1024,
+    "height": 1536,
+    "smallWidth": 480,
+    "configuration": "2 x 16 STEP",
+    "material": "fibreglass",
+    "scope": "realistic-model-render",
+    "photoVerified": false,
+    "review": {
+      "accepted": true,
+      "visibleRows": 16,
+      "pose": "Two extension sections nested closed; rear aligned/occluded"
+    },
+    "sha256": "a8c735aa772a651a9e788af13370af4f47e815996bb5d7151627da09b3b59977",
+    "smallSHA256": "9e0002efea687214146df76a5b982a8a54e411b483d832d42c755db17604e88a",
+    "originalSHA256": "43179f134692bae554149c0cce99d9128a7be1bd184ba8323bd789e7a7db09c2",
+    "promptSet": "docs/commercial/ladders/REALISTIC-RENDER-PROMPTS.json"
+  },
+  "ISL5-FRP": {
+    "src": "/images/ladders/renders/isl5-frp.webp",
+    "small": "/images/ladders/renders/isl5-frp-480.webp",
+    "width": 1142,
+    "height": 1377,
+    "smallWidth": 480,
+    "configuration": "5 STEP",
+    "material": "fibreglass",
+    "scope": "realistic-model-render",
+    "photoVerified": false,
+    "review": {
+      "accepted": true,
+      "front": 5
+    },
+    "sha256": "0bce754a99822460e456e43ec13989464a71a0c8470554a79ca9b4cf0e112b76",
+    "smallSHA256": "8e890bbf896b511c6015470ada4a628a996ac2f44f231c6b7835783184e80aaf",
+    "originalSHA256": "e237b14a955690ddd7bcac10a11dde17ffb708a9e2073d5ea829c51bd3ad7c1d",
+    "promptSet": "docs/commercial/ladders/REALISTIC-RENDER-PROMPTS.json"
+  },
+  "ISL6-FRP": {
+    "src": "/images/ladders/renders/isl6-frp.webp",
+    "small": "/images/ladders/renders/isl6-frp-480.webp",
+    "width": 1024,
+    "height": 1536,
+    "smallWidth": 480,
+    "configuration": "6 STEP",
+    "material": "fibreglass",
+    "scope": "realistic-model-render",
+    "photoVerified": false,
+    "review": {
+      "accepted": true,
+      "front": 6
+    },
+    "sha256": "eaeded8f2a032d11ec8fa6beac60b8f75b2e8d04ce956babda46c4cf30a416d3",
+    "smallSHA256": "fdc7ddf68f5f7ad37d004e5099708483736b75decae0e16272a3fc49196cb3ab",
+    "originalSHA256": "49e75f5f99ac7cab28237bc4c2ffe1939b82497cf01ce0a96331a72ab59abc1d",
+    "promptSet": "docs/commercial/ladders/REALISTIC-RENDER-PROMPTS.json"
+  },
+  "ISL7-FRP": {
+    "src": "/images/ladders/renders/isl7-frp.webp",
+    "small": "/images/ladders/renders/isl7-frp-480.webp",
+    "width": 1024,
+    "height": 1536,
+    "smallWidth": 480,
+    "configuration": "7 STEP",
+    "material": "fibreglass",
+    "scope": "realistic-model-render",
+    "photoVerified": false,
+    "review": {
+      "accepted": true,
+      "front": 7
+    },
+    "sha256": "b5bb80cc4967bd7365c567446e828f023d05a24dc4fa2aa30de980ce861461d7",
+    "smallSHA256": "bf62836a678092d05784967b44411203fc0cc490a13499c54df0a44a48a96be1",
+    "originalSHA256": "5f403697a64cba6308a4db4b221d0c84da1baf8e9c0bbc4297a850a402ba162e",
+    "promptSet": "docs/commercial/ladders/REALISTIC-RENDER-PROMPTS.json"
+  },
+  "ISL8-FRP": {
+    "src": "/images/ladders/renders/isl8-frp.webp",
+    "small": "/images/ladders/renders/isl8-frp-480.webp",
+    "width": 1024,
+    "height": 1536,
+    "smallWidth": 480,
+    "configuration": "8 STEP",
+    "material": "fibreglass",
+    "scope": "realistic-model-render",
+    "photoVerified": false,
+    "review": {
+      "accepted": true,
+      "front": 8
+    },
+    "sha256": "dd15e2944b64be1abf18d925813f1791420b3c206ecfe5571ed695a83e687a7c",
+    "smallSHA256": "a5b7648f97941bd611eccbd43046769f18ecb245c23aaed7e55cb60503ecffd8",
+    "originalSHA256": "84ed9c498efc1c4161527d6aa6284d164be5e377cfc732ce22b8e054a8d6f49d",
+    "promptSet": "docs/commercial/ladders/REALISTIC-RENDER-PROMPTS.json"
+  },
+  "ISL10-FRP": {
+    "src": "/images/ladders/renders/isl10-frp.webp",
+    "small": "/images/ladders/renders/isl10-frp-480.webp",
+    "width": 1024,
+    "height": 1536,
+    "smallWidth": 480,
+    "configuration": "10 STEP",
+    "material": "fibreglass",
+    "scope": "realistic-model-render",
+    "photoVerified": false,
+    "review": {
+      "accepted": true,
+      "front": 10
+    },
+    "sha256": "58c3be546a7aa1d37f2fd50bd06cffca1c0467f9b4ef779b6ae020169d92c009",
+    "smallSHA256": "77b4851aad44d7b691abf2e964d57e304be3ea620f42bdc3911426cd989225a1",
+    "originalSHA256": "d7a1ee1b7b9dc98dde432c6bade76771661ea2736072c16b1a0fb447acf4da45",
+    "promptSet": "docs/commercial/ladders/REALISTIC-RENDER-PROMPTS.json"
+  },
+  "ISL12-FRP": {
+    "src": "/images/ladders/renders/isl12-frp.webp",
+    "small": "/images/ladders/renders/isl12-frp-480.webp",
+    "width": 1024,
+    "height": 1536,
+    "smallWidth": 480,
+    "configuration": "12 STEP",
+    "material": "fibreglass",
+    "scope": "realistic-model-render",
+    "photoVerified": false,
+    "review": {
+      "accepted": true,
+      "front": 12
+    },
+    "sha256": "eb885d8e923f97196ca0fe9972afba4f3f2c4b884edcbb7efb1299c8189fe2c6",
+    "smallSHA256": "070393f4fc040a6b188dee9ef34216cb38a7cf68191ed259fed76f7c494b4266",
+    "originalSHA256": "28ef015f639fcb4e155e4c7108d7c15a36b63d7df52ea0ee2fcf88b3e103df79",
+    "promptSet": "docs/commercial/ladders/REALISTIC-RENDER-PROMPTS.json"
+  },
+  "IDSL6-FRP": {
+    "src": "/images/ladders/renders/idsl6-frp.webp",
+    "small": "/images/ladders/renders/idsl6-frp-480.webp",
+    "width": 959,
+    "height": 1639,
+    "smallWidth": 480,
+    "configuration": "6 + 6 STEP",
+    "material": "fibreglass",
+    "scope": "realistic-model-render",
+    "photoVerified": false,
+    "review": {
+      "accepted": true,
+      "front": 6,
+      "rear": 6
+    },
+    "sha256": "af59a5e9cde0e1f1fc8c36672723d2c46ef567fe8f4bd4fca2ac5df277331b58",
+    "smallSHA256": "9b689d02576ad854bd7699e200bacc7d50a602f0e4ce3a0ef0ab99d03ebb4b81",
+    "originalSHA256": "753674f55beb6e27f4ae25f875e60fb4fb90a5ad3ef1eb0c3dd5beafc381055a",
+    "promptSet": "docs/commercial/ladders/REALISTIC-RENDER-PROMPTS.json"
+  },
+  "IDSL7-FRP": {
+    "src": "/images/ladders/renders/idsl7-frp.webp",
+    "small": "/images/ladders/renders/idsl7-frp-480.webp",
+    "width": 959,
+    "height": 1639,
+    "smallWidth": 480,
+    "configuration": "7 + 7  STEP",
+    "material": "fibreglass",
+    "scope": "realistic-model-render",
+    "photoVerified": false,
+    "review": {
+      "accepted": true,
+      "front": 7,
+      "rear": 7
+    },
+    "sha256": "6738761579386ff04d4fab55dc39a4d644ae3edf56b08ce6b502493a12fc28ed",
+    "smallSHA256": "d4d7ed0fafc70bee7579f764c7b1852c5712153c739f89fb6dc9fa15327c9571",
+    "originalSHA256": "0f43487ad839c0134480e024f643f5d66eb00a2000bb114eb27b0b9cd46acd60",
+    "promptSet": "docs/commercial/ladders/REALISTIC-RENDER-PROMPTS.json"
+  },
+  "IDSL8-FRP": {
+    "src": "/images/ladders/renders/idsl8-frp.webp",
+    "small": "/images/ladders/renders/idsl8-frp-480.webp",
+    "width": 959,
+    "height": 1639,
+    "smallWidth": 480,
+    "configuration": "8 + 8 STEP",
+    "material": "fibreglass",
+    "scope": "realistic-model-render",
+    "photoVerified": false,
+    "review": {
+      "accepted": true,
+      "front": 8,
+      "rear": 8
+    },
+    "sha256": "1c40053d7c2fe4d62b200496202e9b637d51a42e608ab6d71c2e43b25c469a3f",
+    "smallSHA256": "bdf6790e95bb71953184a9f1295a7f258531fb19f8fe880205918a219e829d86",
+    "originalSHA256": "12fd13d5f852690917adc579e75b0c5ccb783a56a2af34857825b19049f6c3d8",
+    "promptSet": "docs/commercial/ladders/REALISTIC-RENDER-PROMPTS.json"
+  },
+  "IDSL10-FRP": {
+    "src": "/images/ladders/renders/idsl10-frp.webp",
+    "small": "/images/ladders/renders/idsl10-frp-480.webp",
+    "width": 959,
+    "height": 1639,
+    "smallWidth": 480,
+    "configuration": "10 + 10  STEP",
+    "material": "fibreglass",
+    "scope": "realistic-model-render",
+    "photoVerified": false,
+    "review": {
+      "accepted": true,
+      "front": 10,
+      "rear": 10
+    },
+    "sha256": "d181ade5151aa1b5c836a208d5f7a7d67b6518ae5840a5dc44e99809a143e808",
+    "smallSHA256": "352fba6abb17c49fe5a89671fe7adf0f020a582791f8ae98f7cff2f7fd3b7749",
+    "originalSHA256": "fe43e3445600f18c1a29ae6b86d21b79b8bf6ef556fec304f5539e1a3ea44d0d",
+    "promptSet": "docs/commercial/ladders/REALISTIC-RENDER-PROMPTS.json"
+  },
+  "STL6": {
+    "src": "/images/ladders/renders/stl6.webp",
+    "small": "/images/ladders/renders/stl6-480.webp",
+    "width": 1024,
+    "height": 1536,
+    "smallWidth": 480,
+    "configuration": "6 STEP",
+    "material": "aluminium",
+    "scope": "realistic-model-render",
+    "photoVerified": false,
+    "review": {
+      "accepted": true,
+      "front": 6
+    },
+    "sha256": "1f40fec658ce118d2caf36e47eb0e9ab7f36a8cb02f521eb1d53740e4aa8f50b",
+    "smallSHA256": "778c9549bc48d7346570804696fda6a8390b96b3550e3b7f7093098b5ecfb7f1",
+    "originalSHA256": "22da9d87f498258b0b8a2a7456d3cf8a3ebbb241ee9821ab0d044df9c68968fb",
+    "promptSet": "docs/commercial/ladders/REALISTIC-RENDER-PROMPTS.json"
+  },
+  "IDSL12-FRP": {
+    "src": "/images/ladders/renders/idsl12-frp.webp",
+    "small": "/images/ladders/renders/idsl12-frp-480.webp",
+    "width": 959,
+    "height": 1639,
+    "smallWidth": 480,
+    "configuration": "12 + 12  STEP",
+    "material": "fibreglass",
+    "scope": "realistic-model-render",
+    "photoVerified": false,
+    "review": {
+      "accepted": true,
+      "front": 12,
+      "rear": 12
+    },
+    "sha256": "86a99bad771b3788f877154c0e28d2b3fa4833c2736b5cf4e383a65263518da3",
+    "smallSHA256": "6d27c526f88195a8c12227c65bd75d3b2f572da4d702ddba34ccc577e3af6421",
+    "originalSHA256": "eb0993f289f945105f7f5daa719c3cb1ee9039384c02335d4c5f414a25a1008e",
+    "promptSet": "docs/commercial/ladders/REALISTIC-RENDER-PROMPTS.json"
+  },
+  "STL8": {
+    "src": "/images/ladders/renders/stl8.webp",
+    "small": "/images/ladders/renders/stl8-480.webp",
+    "width": 1024,
+    "height": 1536,
+    "smallWidth": 480,
+    "configuration": "8 STEP",
+    "material": "aluminium",
+    "scope": "realistic-model-render",
+    "photoVerified": false,
+    "review": {
+      "accepted": true,
+      "front": 8
+    },
+    "sha256": "4e087078201a6dd03ad25773b5cc8c865c1b1377646b208c38c33a7a74ff4efa",
+    "smallSHA256": "7e07063e9d95d1f0ee67dcb87cb497eb02833d67c7ac492ca1432d1b1b4356f8",
+    "originalSHA256": "fb90fc945a34efb85fdb7e998d1c9edc1c8640e98a326e066e6f632affde2103",
+    "promptSet": "docs/commercial/ladders/REALISTIC-RENDER-PROMPTS.json"
+  },
+  "IDSL14-FRP": {
+    "src": "/images/ladders/renders/idsl14-frp.webp",
+    "small": "/images/ladders/renders/idsl14-frp-480.webp",
+    "width": 1024,
+    "height": 1536,
+    "smallWidth": 480,
+    "configuration": "14 + 14  STEP",
+    "material": "fibreglass",
+    "scope": "realistic-model-render",
+    "photoVerified": false,
+    "review": {
+      "accepted": true,
+      "front": 14,
+      "rear": 14
+    },
+    "sha256": "d195a1f2cef2910dee73c5c6053b02b46ec1a617ad22da73af765bf88ecd336c",
+    "smallSHA256": "5f9e868616f4714cadee822927724bfb38bf2a42d4c8720aafcecd954de41840",
+    "originalSHA256": "22771bf03fb96dd3348c66e329ec65c925a53bf142cfec187695bf1e28f5db88",
+    "promptSet": "docs/commercial/ladders/REALISTIC-RENDER-PROMPTS.json"
+  },
+  "STL10": {
+    "src": "/images/ladders/renders/stl10.webp",
+    "small": "/images/ladders/renders/stl10-480.webp",
+    "width": 1145,
+    "height": 1374,
+    "smallWidth": 480,
+    "configuration": "10 STEP",
+    "material": "aluminium",
+    "scope": "realistic-model-render",
+    "photoVerified": false,
+    "review": {
+      "accepted": true,
+      "front": 10
+    },
+    "sha256": "467316dd8c2f9421a0a1ab0472f3efceab681aa5da16604f1315ab879dffb2b1",
+    "smallSHA256": "9f6a5a10c7ba56f5a04a2d36b37a066d925c319afd04c4544e99a8515bf4ef2b",
+    "originalSHA256": "25f92e3cd77ef52d14980aabf6a44e423130477542f92326ce8dcab2ce411fb2",
+    "promptSet": "docs/commercial/ladders/REALISTIC-RENDER-PROMPTS.json"
+  }
+}

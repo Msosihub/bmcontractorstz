@@ -1,0 +1,368 @@
+{
+  "renderPages": [
+    {
+      "count": "44 matching model references · Page 1 / 4",
+      "images": [
+        {
+          "alt": "FFL46-FRP · 4 x 6 STEP · Reference-based model render",
+          "loaded": true,
+          "src": "http://127.0.0.1:3078/images/ladders/renders/ffl46-frp-480.webp"
+        },
+        {
+          "alt": "FFL47-FRP · 4 x 7 STEP · Reference-based model render",
+          "loaded": true,
+          "src": "http://127.0.0.1:3078/images/ladders/renders/ffl47-frp-480.webp"
+        },
+        {
+          "alt": "FFL48-FRP · 4 x 8 STEP · Reference-based model render",
+          "loaded": true,
+          "src": "http://127.0.0.1:3078/images/ladders/renders/ffl48-frp-480.webp"
+        },
+        {
+          "alt": "FFL210 · 2 x 10 STEP · Reference-based model render",
+          "loaded": true,
+          "src": "http://127.0.0.1:3078/images/ladders/renders/ffl210-480.webp"
+        },
+        {
+          "alt": "FFL212 · 2 x 12 STEP · Reference-based model render",
+          "loaded": true,
+          "src": "http://127.0.0.1:3078/images/ladders/renders/ffl212-480.webp"
+        },
+        {
+          "alt": "FFL214 · 2 x 14 STEP · Reference-based model render",
+          "loaded": true,
+          "src": "http://127.0.0.1:3078/images/ladders/renders/ffl214-480.webp"
+        },
+        {
+          "alt": "TSL6 · 2.3m - 6 STEP · Reference-based model render",
+          "loaded": true,
+          "src": "http://127.0.0.1:3078/images/ladders/renders/tsl6-480.webp"
+        },
+        {
+          "alt": "TSL7 · 2.7m - 7 STEP · Reference-based model render",
+          "loaded": true,
+          "src": "http://127.0.0.1:3078/images/ladders/renders/tsl7-480.webp"
+        },
+        {
+          "alt": "TSL9 · 3.5m - 9 STEP · Reference-based model render",
+          "loaded": true,
+          "src": "http://127.0.0.1:3078/images/ladders/renders/tsl9-480.webp"
+        },
+        {
+          "alt": "TSL10 · 3.9m - 10 STEP · Reference-based model render",
+          "loaded": true,
+          "src": "http://127.0.0.1:3078/images/ladders/renders/tsl10-480.webp"
+        },
+        {
+          "alt": "TSL11 · 4.3m - 11 STEP · Reference-based model render",
+          "loaded": true,
+          "src": "http://127.0.0.1:3078/images/ladders/renders/tsl11-480.webp"
+        },
+        {
+          "alt": "IDSL6 · 6 + 6 STEP · Reference-based model render",
+          "loaded": true,
+          "src": "http://127.0.0.1:3078/images/ladders/renders/idsl6-480.webp"
+        }
+      ],
+      "overflow": false,
+      "url": "http://127.0.0.1:3078/catalogue/ladders?lang=en&visual=render#catalogue-models"
+    },
+    {
+      "count": "44 matching model references · Page 2 / 4",
+      "images": [
+        {
+          "alt": "TSL12 · 4.7m - 12 STEP · Reference-based model render",
+          "loaded": true,
+          "src": "http://127.0.0.1:3078/images/ladders/renders/tsl12-480.webp"
+        },
+        {
+          "alt": "IDSL7 · 7 + 7 STEP · Reference-based model render",
+          "loaded": true,
+          "src": "http://127.0.0.1:3078/images/ladders/renders/idsl7-480.webp"
+        },
+        {
+          "alt": "TSL13 · 5.1m - 13 STEP · Reference-based model render",
+          "loaded": true,
+          "src": "http://127.0.0.1:3078/images/ladders/renders/tsl13-480.webp"
+        },
+        {
+          "alt": "TSL14 · 5.5m - 14 STEP · Reference-based model render",
+          "loaded": true,
+          "src": "http://127.0.0.1:3078/images/ladders/renders/tsl14-480.webp"
+        },
+        {
+          "alt": "TSL15 · 5.9m - 15 STEP · Reference-based model render",
+          "loaded": true,
+          "src": "http://127.0.0.1:3078/images/ladders/renders/tsl15-480.webp"
+        },
+        {
+          "alt": "TDL5 · 2.1m x 2 (4.2m - 5+5 STEP) · Reference-based model render",
+          "loaded": true,
+          "src": "http://127.0.0.1:3078/images/ladders/renders/tdl5-480.webp"
+        },
+        {
+          "alt": "TDL6 · 2.5m x 2 (5.0m - 6+6 STEP) · Reference-based model render",
+          "loaded": true,
+          "src": "http://127.0.0.1:3078/images/ladders/renders/tdl6-480.webp"
+        },
+        {
+          "alt": "TDL7 · 2.9m x 2 (5.8m - 7+7 STEP) · Reference-based model render",
+          "loaded": true,
+          "src": "http://127.0.0.1:3078/images/ladders/renders/tdl7-480.webp"
+        },
+        {
+          "alt": "TDL8 · 3.3m x 2 (6.6m - 8+8 STEP) · Reference-based model render",
+          "loaded": true,
+          "src": "http://127.0.0.1:3078/images/ladders/renders/tdl8-480.webp"
+        },
+        {
+          "alt": "TDL9 · 3.7m x 2 (7.4m - 9+9 STEP) · Reference-based model render",
+          "loaded": true,
+          "src": "http://127.0.0.1:3078/images/ladders/renders/tdl9-480.webp"
+        },
+        {
+          "alt": "ISWL14 · 14 STEP · Reference-based model render",
+          "loaded": true,
+          "src": "http://127.0.0.1:3078/images/ladders/renders/iswl14-480.webp"
+        },
+        {
+          "alt": "LNL43 · 4 x 3 STEP · Reference-based model render",
+          "loaded": true,
+          "src": "http://127.0.0.1:3078/images/ladders/renders/lnl43-480.webp"
+        }
+      ],
+      "overflow": false,
+      "url": "http://127.0.0.1:3078/catalogue/ladders?lang=en&visual=render&page=2#catalogue-models"
+    },
+    {
+      "count": "44 matching model references · Page 3 / 4",
+      "images": [
+        {
+          "alt": "LNL44 · 4 x 4 STEP · Reference-based model render",
+          "loaded": true,
+          "src": "http://127.0.0.1:3078/images/ladders/renders/lnl44-480.webp"
+        },
+        {
+          "alt": "LNL45 · 4 x 5 STEP · Reference-based model render",
+          "loaded": true,
+          "src": "http://127.0.0.1:3078/images/ladders/renders/lnl45-480.webp"
+        },
+        {
+          "alt": "LNL46 · 4 x 6 STEP · Reference-based model render",
+          "loaded": true,
+          "src": "http://127.0.0.1:3078/images/ladders/renders/lnl46-480.webp"
+        },
+        {
+          "alt": "MEL214-FRP · 2 x 14 STEP · Reference-based model render",
+          "loaded": true,
+          "src": "http://127.0.0.1:3078/images/ladders/renders/mel214-frp-480.webp"
+        },
+        {
+          "alt": "MEL216-FRP · 2 x 16 STEP · Reference-based model render",
+          "loaded": true,
+          "src": "http://127.0.0.1:3078/images/ladders/renders/mel216-frp-480.webp"
+        },
+        {
+          "alt": "ISL5-FRP · 5 STEP · Reference-based model render",
+          "loaded": true,
+          "src": "http://127.0.0.1:3078/images/ladders/renders/isl5-frp-480.webp"
+        },
+        {
+          "alt": "ISL6-FRP · 6 STEP · Reference-based model render",
+          "loaded": true,
+          "src": "http://127.0.0.1:3078/images/ladders/renders/isl6-frp-480.webp"
+        },
+        {
+          "alt": "ISL7-FRP · 7 STEP · Reference-based model render",
+          "loaded": true,
+          "src": "http://127.0.0.1:3078/images/ladders/renders/isl7-frp-480.webp"
+        },
+        {
+          "alt": "ISL8-FRP · 8 STEP · Reference-based model render",
+          "loaded": true,
+          "src": "http://127.0.0.1:3078/images/ladders/renders/isl8-frp-480.webp"
+        },
+        {
+          "alt": "ISL10-FRP · 10 STEP · Reference-based model render",
+          "loaded": true,
+          "src": "http://127.0.0.1:3078/images/ladders/renders/isl10-frp-480.webp"
+        },
+        {
+          "alt": "ISL12-FRP · 12 STEP · Reference-based model render",
+          "loaded": true,
+          "src": "http://127.0.0.1:3078/images/ladders/renders/isl12-frp-480.webp"
+        },
+        {
+          "alt": "IDSL6-FRP · 6 + 6 STEP · Reference-based model render",
+          "loaded": true,
+          "src": "http://127.0.0.1:3078/images/ladders/renders/idsl6-frp-480.webp"
+        }
+      ],
+      "overflow": false,
+      "url": "http://127.0.0.1:3078/catalogue/ladders?lang=en&visual=render&page=3#catalogue-models"
+    },
+    {
+      "count": "44 matching model references · Page 4 / 4",
+      "images": [
+        {
+          "alt": "IDSL7-FRP · 7 + 7  STEP · Reference-based model render",
+          "loaded": true,
+          "src": "http://127.0.0.1:3078/images/ladders/renders/idsl7-frp-480.webp"
+        },
+        {
+          "alt": "IDSL8-FRP · 8 + 8 STEP · Reference-based model render",
+          "loaded": true,
+          "src": "http://127.0.0.1:3078/images/ladders/renders/idsl8-frp-480.webp"
+        },
+        {
+          "alt": "IDSL10-FRP · 10 + 10  STEP · Reference-based model render",
+          "loaded": true,
+          "src": "http://127.0.0.1:3078/images/ladders/renders/idsl10-frp-480.webp"
+        },
+        {
+          "alt": "STL6 · 6 STEP · Reference-based model render",
+          "loaded": true,
+          "src": "http://127.0.0.1:3078/images/ladders/renders/stl6-480.webp"
+        },
+        {
+          "alt": "IDSL12-FRP · 12 + 12  STEP · Reference-based model render",
+          "loaded": true,
+          "src": "http://127.0.0.1:3078/images/ladders/renders/idsl12-frp-480.webp"
+        },
+        {
+          "alt": "STL8 · 8 STEP · Reference-based model render",
+          "loaded": true,
+          "src": "http://127.0.0.1:3078/images/ladders/renders/stl8-480.webp"
+        },
+        {
+          "alt": "IDSL14-FRP · 14 + 14  STEP · Reference-based model render",
+          "loaded": true,
+          "src": "http://127.0.0.1:3078/images/ladders/renders/idsl14-frp-480.webp"
+        },
+        {
+          "alt": "STL10 · 10 STEP · Reference-based model render",
+          "loaded": true,
+          "src": "http://127.0.0.1:3078/images/ladders/renders/stl10-480.webp"
+        }
+      ],
+      "overflow": false,
+      "url": "http://127.0.0.1:3078/catalogue/ladders?lang=en&visual=render&page=4#catalogue-models"
+    }
+  ],
+  "responsive": [
+    {
+      "captions": 12,
+      "lang": "en",
+      "loaded": true,
+      "overflow": false,
+      "selected": "render",
+      "vendor": false,
+      "width": 320
+    },
+    {
+      "captions": 12,
+      "lang": "en",
+      "loaded": true,
+      "overflow": false,
+      "selected": "render",
+      "vendor": false,
+      "width": 375
+    },
+    {
+      "captions": 12,
+      "lang": "en",
+      "loaded": true,
+      "overflow": false,
+      "selected": "render",
+      "vendor": false,
+      "width": 390
+    },
+    {
+      "captions": 12,
+      "lang": "en",
+      "loaded": true,
+      "overflow": false,
+      "selected": "render",
+      "vendor": false,
+      "width": 820
+    },
+    {
+      "captions": 12,
+      "lang": "en",
+      "loaded": true,
+      "overflow": false,
+      "selected": "render",
+      "vendor": false,
+      "width": 1440
+    },
+    {
+      "captions": 12,
+      "lang": "en",
+      "loaded": true,
+      "overflow": false,
+      "selected": "render",
+      "vendor": false,
+      "width": 1920
+    },
+    {
+      "captions": 12,
+      "lang": "sw",
+      "loaded": true,
+      "overflow": false,
+      "selected": "render",
+      "vendor": false,
+      "width": 320
+    },
+    {
+      "captions": 12,
+      "lang": "sw",
+      "loaded": true,
+      "overflow": false,
+      "selected": "render",
+      "vendor": false,
+      "width": 375
+    },
+    {
+      "captions": 12,
+      "lang": "sw",
+      "loaded": true,
+      "overflow": false,
+      "selected": "render",
+      "vendor": false,
+      "width": 390
+    },
+    {
+      "captions": 12,
+      "lang": "sw",
+      "loaded": true,
+      "overflow": false,
+      "selected": "render",
+      "vendor": false,
+      "width": 820
+    },
+    {
+      "captions": 12,
+      "lang": "sw",
+      "loaded": true,
+      "overflow": false,
+      "selected": "render",
+      "vendor": false,
+      "width": 1440
+    },
+    {
+      "captions": 12,
+      "lang": "sw",
+      "loaded": true,
+      "overflow": false,
+      "selected": "render",
+      "vendor": false,
+      "width": 1920
+    }
+  ],
+  "nativeFilter": {
+    "photographs": 74,
+    "renders": 44,
+    "language": "sw"
+  },
+  "quoteContext": "SW IDSL12-FRP: equipment purpose, model, multiline brief retained; no submission"
+}
