@@ -1,0 +1,6310 @@
+[
+  {
+    "slug": "ffl42",
+    "name": "FFL42",
+    "brand": "Fundi",
+    "category": "folding-aluminium",
+    "generation": "2026 supplier reference",
+    "images": [
+      {
+        "src": "/images/ladders/ffl42.webp",
+        "alt": "Fundi FFL42 (4 x 2 STEP)"
+      }
+    ],
+    "summary": {
+      "en": "Folding aluminium · 4 x 2 STEP",
+      "sw": "Ngazi za alumini za kukunja · 4 x 2 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Aluminium",
+          "sw": "Alumini"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "4 x 2 STEP",
+          "sw": "4 x 2 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "FFL42"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "aluminium",
+    "groups": [
+      "folding"
+    ],
+    "configuration": "4 x 2 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "supplier-labelled",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "nsl3",
+    "name": "NSL3",
+    "brand": "Nyumba",
+    "category": "nyumba-step-aluminium",
+    "generation": "2026 supplier reference",
+    "images": [
+      {
+        "src": "/images/ladders/nsl3.webp",
+        "alt": "Nyumba NSL3 ( 3 STEP )"
+      }
+    ],
+    "summary": {
+      "en": "Step aluminium · 3 STEP",
+      "sw": "Ngazi za hatua za alumini · 3 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Aluminium",
+          "sw": "Alumini"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "3 STEP",
+          "sw": "3 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "NSL3"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "aluminium",
+    "groups": [
+      "steps",
+      "general"
+    ],
+    "configuration": "3 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "supplier-labelled",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "ffl43",
+    "name": "FFL43",
+    "brand": "Fundi",
+    "category": "folding-aluminium",
+    "generation": "2026 supplier reference",
+    "images": [
+      {
+        "src": "/images/ladders/ffl43.webp",
+        "alt": "Fundi FFL43 (4 x 3 STEP)"
+      }
+    ],
+    "summary": {
+      "en": "Folding aluminium · 4 x 3 STEP",
+      "sw": "Ngazi za alumini za kukunja · 4 x 3 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Aluminium",
+          "sw": "Alumini"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "4 x 3 STEP",
+          "sw": "4 x 3 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "FFL43"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "aluminium",
+    "groups": [
+      "folding"
+    ],
+    "configuration": "4 x 3 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "supplier-labelled",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "nsl4",
+    "name": "NSL4",
+    "brand": "Nyumba",
+    "category": "nyumba-step-aluminium",
+    "generation": "2026 supplier reference",
+    "images": [
+      {
+        "src": "/images/ladders/nsl4.webp",
+        "alt": "Nyumba NSL4 ( 4 STEP )"
+      }
+    ],
+    "summary": {
+      "en": "Step aluminium · 4 STEP",
+      "sw": "Ngazi za hatua za alumini · 4 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Aluminium",
+          "sw": "Alumini"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "4 STEP",
+          "sw": "4 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "NSL4"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "aluminium",
+    "groups": [
+      "steps",
+      "general"
+    ],
+    "configuration": "4 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "supplier-labelled",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "ffl44",
+    "name": "FFL44",
+    "brand": "Fundi",
+    "category": "folding-aluminium",
+    "generation": "2026 supplier reference",
+    "images": [],
+    "summary": {
+      "en": "Folding aluminium · 4 x 4 STEP",
+      "sw": "Ngazi za alumini za kukunja · 4 x 4 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Aluminium",
+          "sw": "Alumini"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "4 x 4 STEP",
+          "sw": "4 x 4 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "FFL44"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "aluminium",
+    "groups": [
+      "folding"
+    ],
+    "configuration": "4 x 4 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "awaiting-exact-model-verification",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "nsl5",
+    "name": "NSL5",
+    "brand": "Nyumba",
+    "category": "nyumba-step-aluminium",
+    "generation": "2026 supplier reference",
+    "images": [
+      {
+        "src": "/images/ladders/nsl5.webp",
+        "alt": "Nyumba NSL5 ( 5 STEP )"
+      }
+    ],
+    "summary": {
+      "en": "Step aluminium · 5 STEP",
+      "sw": "Ngazi za hatua za alumini · 5 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Aluminium",
+          "sw": "Alumini"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "5 STEP",
+          "sw": "5 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "NSL5"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "aluminium",
+    "groups": [
+      "steps",
+      "general"
+    ],
+    "configuration": "5 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "supplier-labelled",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "ffl45",
+    "name": "FFL45",
+    "brand": "Fundi",
+    "category": "folding-aluminium",
+    "generation": "2026 supplier reference",
+    "images": [
+      {
+        "src": "/images/ladders/ffl45.webp",
+        "alt": "Fundi FFL45 (4 x 5 STEP)"
+      }
+    ],
+    "summary": {
+      "en": "Folding aluminium · 4 x 5 STEP",
+      "sw": "Ngazi za alumini za kukunja · 4 x 5 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Aluminium",
+          "sw": "Alumini"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "4 x 5 STEP",
+          "sw": "4 x 5 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "FFL45"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "aluminium",
+    "groups": [
+      "folding"
+    ],
+    "configuration": "4 x 5 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "supplier-labelled",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "nsl6",
+    "name": "NSL6",
+    "brand": "Nyumba",
+    "category": "nyumba-step-aluminium",
+    "generation": "2026 supplier reference",
+    "images": [
+      {
+        "src": "/images/ladders/nsl6.webp",
+        "alt": "Nyumba NSL6 ( 6 STEP )"
+      }
+    ],
+    "summary": {
+      "en": "Step aluminium · 6 STEP",
+      "sw": "Ngazi za hatua za alumini · 6 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Aluminium",
+          "sw": "Alumini"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "6 STEP",
+          "sw": "6 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "NSL6"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "aluminium",
+    "groups": [
+      "steps",
+      "general"
+    ],
+    "configuration": "6 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "supplier-labelled",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "ffl46",
+    "name": "FFL46",
+    "brand": "Fundi",
+    "category": "folding-aluminium",
+    "generation": "2026 supplier reference",
+    "images": [
+      {
+        "src": "/images/ladders/ffl46.webp",
+        "alt": "Fundi FFL46 (4 x 6 STEP)"
+      }
+    ],
+    "summary": {
+      "en": "Folding aluminium · 4 x 6 STEP",
+      "sw": "Ngazi za alumini za kukunja · 4 x 6 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Aluminium",
+          "sw": "Alumini"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "4 x 6 STEP",
+          "sw": "4 x 6 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "FFL46"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "aluminium",
+    "groups": [
+      "folding"
+    ],
+    "configuration": "4 x 6 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "supplier-labelled",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "nsl7",
+    "name": "NSL7",
+    "brand": "Nyumba",
+    "category": "nyumba-step-aluminium",
+    "generation": "2026 supplier reference",
+    "images": [
+      {
+        "src": "/images/ladders/nsl7.webp",
+        "alt": "Nyumba NSL7 ( 7 STEP )"
+      }
+    ],
+    "summary": {
+      "en": "Step aluminium · 7 STEP",
+      "sw": "Ngazi za hatua za alumini · 7 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Aluminium",
+          "sw": "Alumini"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "7 STEP",
+          "sw": "7 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "NSL7"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "aluminium",
+    "groups": [
+      "steps",
+      "general"
+    ],
+    "configuration": "7 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "supplier-labelled",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "ffl47",
+    "name": "FFL47",
+    "brand": "Fundi",
+    "category": "folding-aluminium",
+    "generation": "2026 supplier reference",
+    "images": [
+      {
+        "src": "/images/ladders/ffl47.webp",
+        "alt": "Fundi FFL47 (4 x 7 STEP)"
+      }
+    ],
+    "summary": {
+      "en": "Folding aluminium · 4 x 7 STEP",
+      "sw": "Ngazi za alumini za kukunja · 4 x 7 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Aluminium",
+          "sw": "Alumini"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "4 x 7 STEP",
+          "sw": "4 x 7 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "FFL47"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "aluminium",
+    "groups": [
+      "folding"
+    ],
+    "configuration": "4 x 7 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "supplier-labelled",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "nsl8",
+    "name": "NSL8",
+    "brand": "Nyumba",
+    "category": "nyumba-step-aluminium",
+    "generation": "2026 supplier reference",
+    "images": [
+      {
+        "src": "/images/ladders/nsl8.webp",
+        "alt": "Nyumba NSL8 ( 8 STEP )"
+      }
+    ],
+    "summary": {
+      "en": "Step aluminium · 8 STEP",
+      "sw": "Ngazi za hatua za alumini · 8 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Aluminium",
+          "sw": "Alumini"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "8 STEP",
+          "sw": "8 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "NSL8"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "aluminium",
+    "groups": [
+      "steps",
+      "general"
+    ],
+    "configuration": "8 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "supplier-labelled",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "ffl48",
+    "name": "FFL48",
+    "brand": "Fundi",
+    "category": "folding-aluminium",
+    "generation": "2026 supplier reference",
+    "images": [
+      {
+        "src": "/images/ladders/ffl48.webp",
+        "alt": "Fundi FFL48 (4 x 8 STEP)"
+      }
+    ],
+    "summary": {
+      "en": "Folding aluminium · 4 x 8 STEP",
+      "sw": "Ngazi za alumini za kukunja · 4 x 8 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Aluminium",
+          "sw": "Alumini"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "4 x 8 STEP",
+          "sw": "4 x 8 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "FFL48"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "aluminium",
+    "groups": [
+      "folding"
+    ],
+    "configuration": "4 x 8 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "supplier-labelled",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "nsl9",
+    "name": "NSL9",
+    "brand": "Nyumba",
+    "category": "nyumba-step-aluminium",
+    "generation": "2026 supplier reference",
+    "images": [
+      {
+        "src": "/images/ladders/nsl9.webp",
+        "alt": "Nyumba NSL9 ( 9 STEP )"
+      }
+    ],
+    "summary": {
+      "en": "Step aluminium · 9 STEP",
+      "sw": "Ngazi za hatua za alumini · 9 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Aluminium",
+          "sw": "Alumini"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "9 STEP",
+          "sw": "9 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "NSL9"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "aluminium",
+    "groups": [
+      "steps",
+      "general"
+    ],
+    "configuration": "9 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "supplier-labelled",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "ffl49",
+    "name": "FFL49",
+    "brand": "Fundi",
+    "category": "folding-aluminium",
+    "generation": "2026 supplier reference",
+    "images": [
+      {
+        "src": "/images/ladders/ffl49.webp",
+        "alt": "Fundi FFL49 (4 x 9 STEP)"
+      }
+    ],
+    "summary": {
+      "en": "Folding aluminium · 4 x 9 STEP",
+      "sw": "Ngazi za alumini za kukunja · 4 x 9 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Aluminium",
+          "sw": "Alumini"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "4 x 9 STEP",
+          "sw": "4 x 9 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "FFL49"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "aluminium",
+    "groups": [
+      "folding"
+    ],
+    "configuration": "4 x 9 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "supplier-labelled",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "nsl10",
+    "name": "NSL10",
+    "brand": "Nyumba",
+    "category": "nyumba-step-aluminium",
+    "generation": "2026 supplier reference",
+    "images": [
+      {
+        "src": "/images/ladders/nsl10.webp",
+        "alt": "Nyumba NSL10 ( 10 STEP )"
+      }
+    ],
+    "summary": {
+      "en": "Step aluminium · 10 STEP",
+      "sw": "Ngazi za hatua za alumini · 10 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Aluminium",
+          "sw": "Alumini"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "10 STEP",
+          "sw": "10 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "NSL10"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "aluminium",
+    "groups": [
+      "steps",
+      "general"
+    ],
+    "configuration": "10 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "supplier-labelled",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "ffl410",
+    "name": "FFL410",
+    "brand": "Fundi",
+    "category": "folding-aluminium",
+    "generation": "2026 supplier reference",
+    "images": [
+      {
+        "src": "/images/ladders/ffl410.webp",
+        "alt": "Fundi FFL410 (4 x 10 STEP)"
+      }
+    ],
+    "summary": {
+      "en": "Folding aluminium · 4 x 10 STEP",
+      "sw": "Ngazi za alumini za kukunja · 4 x 10 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Aluminium",
+          "sw": "Alumini"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "4 x 10 STEP",
+          "sw": "4 x 10 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "FFL410"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "aluminium",
+    "groups": [
+      "folding"
+    ],
+    "configuration": "4 x 10 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "supplier-labelled",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "mel26",
+    "name": "MEL26",
+    "brand": "Marangi",
+    "category": "extension-aluminium",
+    "generation": "2026 supplier reference",
+    "images": [
+      {
+        "src": "/images/ladders/mel26.webp",
+        "alt": "Marangi MEL26 ( 2 x 6 STEP )"
+      }
+    ],
+    "summary": {
+      "en": "Two-section extension aluminium · 2 x 6 STEP",
+      "sw": "Ngazi za alumini za kurefusha, sehemu mbili · 2 x 6 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Aluminium",
+          "sw": "Alumini"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "2 x 6 STEP",
+          "sw": "2 x 6 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "MEL26"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "aluminium",
+    "groups": [
+      "extension"
+    ],
+    "configuration": "2 x 6 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "supplier-labelled",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "ffl43-frp",
+    "name": "FFL43-FRP",
+    "brand": "Fundi",
+    "category": "folding-fibreglass",
+    "generation": "2026 supplier reference",
+    "images": [
+      {
+        "src": "/images/ladders/ffl43-frp.webp",
+        "alt": "Fundi FFL43-FRP (4 x 3 STEP) (RED)"
+      }
+    ],
+    "summary": {
+      "en": "Folding fibreglass · 4 x 3 STEP",
+      "sw": "Ngazi za fibreglass za kukunja · 4 x 3 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Fibreglass",
+          "sw": "Fibreglass"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "4 x 3 STEP",
+          "sw": "4 x 3 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "FFL43-FRP"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "fibreglass",
+    "groups": [
+      "folding",
+      "fibreglass"
+    ],
+    "configuration": "4 x 3 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "supplier-labelled",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "mel28",
+    "name": "MEL28",
+    "brand": "Marangi",
+    "category": "extension-aluminium",
+    "generation": "2026 supplier reference",
+    "images": [
+      {
+        "src": "/images/ladders/mel28.webp",
+        "alt": "Marangi MEL28 ( 2 x 8 STEP )"
+      }
+    ],
+    "summary": {
+      "en": "Two-section extension aluminium · 2 x 8 STEP",
+      "sw": "Ngazi za alumini za kurefusha, sehemu mbili · 2 x 8 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Aluminium",
+          "sw": "Alumini"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "2 x 8 STEP",
+          "sw": "2 x 8 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "MEL28"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "aluminium",
+    "groups": [
+      "extension"
+    ],
+    "configuration": "2 x 8 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "supplier-labelled",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "ffl44-frp",
+    "name": "FFL44-FRP",
+    "brand": "Fundi",
+    "category": "folding-fibreglass",
+    "generation": "2026 supplier reference",
+    "images": [
+      {
+        "src": "/images/ladders/ffl44-frp.webp",
+        "alt": "Fundi FFL44-FRP (4 x 4 STEP) (RED)"
+      }
+    ],
+    "summary": {
+      "en": "Folding fibreglass · 4 x 4 STEP",
+      "sw": "Ngazi za fibreglass za kukunja · 4 x 4 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Fibreglass",
+          "sw": "Fibreglass"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "4 x 4 STEP",
+          "sw": "4 x 4 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "FFL44-FRP"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "fibreglass",
+    "groups": [
+      "folding",
+      "fibreglass"
+    ],
+    "configuration": "4 x 4 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "supplier-labelled",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "mel210",
+    "name": "MEL210",
+    "brand": "Marangi",
+    "category": "extension-aluminium",
+    "generation": "2026 supplier reference",
+    "images": [
+      {
+        "src": "/images/ladders/mel210.webp",
+        "alt": "Marangi MEL210 ( 2 x 10 STEP )"
+      }
+    ],
+    "summary": {
+      "en": "Two-section extension aluminium · 2 x 10 STEP",
+      "sw": "Ngazi za alumini za kurefusha, sehemu mbili · 2 x 10 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Aluminium",
+          "sw": "Alumini"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "2 x 10 STEP",
+          "sw": "2 x 10 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "MEL210"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "aluminium",
+    "groups": [
+      "extension"
+    ],
+    "configuration": "2 x 10 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "supplier-labelled",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "ffl45-frp",
+    "name": "FFL45-FRP",
+    "brand": "Fundi",
+    "category": "folding-fibreglass",
+    "generation": "2026 supplier reference",
+    "images": [
+      {
+        "src": "/images/ladders/ffl45-frp.webp",
+        "alt": "Fundi FFL45-FRP (4 x 5 STEP) (RED)"
+      }
+    ],
+    "summary": {
+      "en": "Folding fibreglass · 4 x 5 STEP",
+      "sw": "Ngazi za fibreglass za kukunja · 4 x 5 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Fibreglass",
+          "sw": "Fibreglass"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "4 x 5 STEP",
+          "sw": "4 x 5 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "FFL45-FRP"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "fibreglass",
+    "groups": [
+      "folding",
+      "fibreglass"
+    ],
+    "configuration": "4 x 5 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "supplier-labelled",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "mel212",
+    "name": "MEL212",
+    "brand": "Marangi",
+    "category": "extension-aluminium",
+    "generation": "2026 supplier reference",
+    "images": [
+      {
+        "src": "/images/ladders/mel212.webp",
+        "alt": "Marangi MEL212 ( 2 x 12 STEP )"
+      }
+    ],
+    "summary": {
+      "en": "Two-section extension aluminium · 2 x 12 STEP",
+      "sw": "Ngazi za alumini za kurefusha, sehemu mbili · 2 x 12 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Aluminium",
+          "sw": "Alumini"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "2 x 12 STEP",
+          "sw": "2 x 12 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "MEL212"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "aluminium",
+    "groups": [
+      "extension"
+    ],
+    "configuration": "2 x 12 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "supplier-labelled",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "ffl46-frp",
+    "name": "FFL46-FRP",
+    "brand": "Fundi",
+    "category": "folding-fibreglass",
+    "generation": "2026 supplier reference",
+    "images": [
+      {
+        "src": "/images/ladders/ffl46-frp.webp",
+        "alt": "Fundi FFL46-FRP (4 x 6 STEP) (RED)"
+      }
+    ],
+    "summary": {
+      "en": "Folding fibreglass · 4 x 6 STEP",
+      "sw": "Ngazi za fibreglass za kukunja · 4 x 6 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Fibreglass",
+          "sw": "Fibreglass"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "4 x 6 STEP",
+          "sw": "4 x 6 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "FFL46-FRP"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "fibreglass",
+    "groups": [
+      "folding",
+      "fibreglass"
+    ],
+    "configuration": "4 x 6 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "supplier-labelled",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "mel214",
+    "name": "MEL214",
+    "brand": "Marangi",
+    "category": "extension-aluminium",
+    "generation": "2026 supplier reference",
+    "images": [
+      {
+        "src": "/images/ladders/mel214.webp",
+        "alt": "Marangi MEL214 ( 2 x 14 STEP )"
+      }
+    ],
+    "summary": {
+      "en": "Two-section extension aluminium · 2 x 14 STEP",
+      "sw": "Ngazi za alumini za kurefusha, sehemu mbili · 2 x 14 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Aluminium",
+          "sw": "Alumini"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "2 x 14 STEP",
+          "sw": "2 x 14 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "MEL214"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "aluminium",
+    "groups": [
+      "extension"
+    ],
+    "configuration": "2 x 14 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "supplier-labelled",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "ffl47-frp",
+    "name": "FFL47-FRP",
+    "brand": "Fundi",
+    "category": "folding-fibreglass",
+    "generation": "2026 supplier reference",
+    "images": [],
+    "summary": {
+      "en": "Folding fibreglass · 4 x 7 STEP",
+      "sw": "Ngazi za fibreglass za kukunja · 4 x 7 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Fibreglass",
+          "sw": "Fibreglass"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "4 x 7 STEP",
+          "sw": "4 x 7 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "FFL47-FRP"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "fibreglass",
+    "groups": [
+      "folding",
+      "fibreglass"
+    ],
+    "configuration": "4 x 7 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "awaiting-exact-model-verification",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "mel216",
+    "name": "MEL216",
+    "brand": "Marangi",
+    "category": "extension-aluminium",
+    "generation": "2026 supplier reference",
+    "images": [
+      {
+        "src": "/images/ladders/mel216.webp",
+        "alt": "Marangi MEL216 ( 2 x 16 STEP )"
+      }
+    ],
+    "summary": {
+      "en": "Two-section extension aluminium · 2 x 16 STEP",
+      "sw": "Ngazi za alumini za kurefusha, sehemu mbili · 2 x 16 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Aluminium",
+          "sw": "Alumini"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "2 x 16 STEP",
+          "sw": "2 x 16 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "MEL216"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "aluminium",
+    "groups": [
+      "extension"
+    ],
+    "configuration": "2 x 16 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "supplier-labelled",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "ffl48-frp",
+    "name": "FFL48-FRP",
+    "brand": "Fundi",
+    "category": "folding-fibreglass",
+    "generation": "2026 supplier reference",
+    "images": [
+      {
+        "src": "/images/ladders/ffl48-frp.webp",
+        "alt": "Fundi FFL48-FRP (4 x 8 STEP) (RED)"
+      }
+    ],
+    "summary": {
+      "en": "Folding fibreglass · 4 x 8 STEP",
+      "sw": "Ngazi za fibreglass za kukunja · 4 x 8 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Fibreglass",
+          "sw": "Fibreglass"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "4 x 8 STEP",
+          "sw": "4 x 8 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "FFL48-FRP"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "fibreglass",
+    "groups": [
+      "folding",
+      "fibreglass"
+    ],
+    "configuration": "4 x 8 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "supplier-labelled",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "mel218",
+    "name": "MEL218",
+    "brand": "Marangi",
+    "category": "extension-aluminium",
+    "generation": "2026 supplier reference",
+    "images": [
+      {
+        "src": "/images/ladders/mel218.webp",
+        "alt": "Marangi MEL218 ( 2 x 18 STEP )"
+      }
+    ],
+    "summary": {
+      "en": "Two-section extension aluminium · 2 x 18 STEP",
+      "sw": "Ngazi za alumini za kurefusha, sehemu mbili · 2 x 18 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Aluminium",
+          "sw": "Alumini"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "2 x 18 STEP",
+          "sw": "2 x 18 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "MEL218"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "aluminium",
+    "groups": [
+      "extension"
+    ],
+    "configuration": "2 x 18 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "supplier-labelled",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "mel220",
+    "name": "MEL220",
+    "brand": "Marangi",
+    "category": "extension-aluminium",
+    "generation": "2026 supplier reference",
+    "images": [
+      {
+        "src": "/images/ladders/mel220.webp",
+        "alt": "Marangi MEL220 ( 2 x 20 STEP )"
+      }
+    ],
+    "summary": {
+      "en": "Two-section extension aluminium · 2 x 20 STEP",
+      "sw": "Ngazi za alumini za kurefusha, sehemu mbili · 2 x 20 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Aluminium",
+          "sw": "Alumini"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "2 x 20 STEP",
+          "sw": "2 x 20 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "MEL220"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "aluminium",
+    "groups": [
+      "extension"
+    ],
+    "configuration": "2 x 20 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "supplier-labelled",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "ffl26",
+    "name": "FFL26",
+    "brand": "Fundi",
+    "category": "folding-aluminium",
+    "generation": "2026 supplier reference",
+    "images": [
+      {
+        "src": "/images/ladders/ffl26.webp",
+        "alt": "Fundi FFL26 (2 x 6 STEP)"
+      }
+    ],
+    "summary": {
+      "en": "Folding aluminium · 2 x 6 STEP",
+      "sw": "Ngazi za alumini za kukunja · 2 x 6 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Aluminium",
+          "sw": "Alumini"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "2 x 6 STEP",
+          "sw": "2 x 6 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "FFL26"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "aluminium",
+    "groups": [
+      "folding"
+    ],
+    "configuration": "2 x 6 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "supplier-labelled",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "ffl27",
+    "name": "FFL27",
+    "brand": "Fundi",
+    "category": "folding-aluminium",
+    "generation": "2026 supplier reference",
+    "images": [
+      {
+        "src": "/images/ladders/ffl27.webp",
+        "alt": "Fundi FFL27 (2 x 7 STEP)"
+      }
+    ],
+    "summary": {
+      "en": "Folding aluminium · 2 x 7 STEP",
+      "sw": "Ngazi za alumini za kukunja · 2 x 7 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Aluminium",
+          "sw": "Alumini"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "2 x 7 STEP",
+          "sw": "2 x 7 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "FFL27"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "aluminium",
+    "groups": [
+      "folding"
+    ],
+    "configuration": "2 x 7 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "supplier-labelled",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "mel37",
+    "name": "MEL37",
+    "brand": "Marangi",
+    "category": "triple-extension-aluminium",
+    "generation": "2026 supplier reference",
+    "images": [
+      {
+        "src": "/images/ladders/mel37.webp",
+        "alt": "Marangi MEL37 ( 3 x 7 STEP )"
+      }
+    ],
+    "summary": {
+      "en": "Three-section extension aluminium · 3 x 7 STEP",
+      "sw": "Ngazi za alumini za kurefusha, sehemu tatu · 3 x 7 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Aluminium",
+          "sw": "Alumini"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "3 x 7 STEP",
+          "sw": "3 x 7 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "MEL37"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "aluminium",
+    "groups": [
+      "extension"
+    ],
+    "configuration": "3 x 7 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "supplier-labelled",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "ffl28",
+    "name": "FFL28",
+    "brand": "Fundi",
+    "category": "folding-aluminium",
+    "generation": "2026 supplier reference",
+    "images": [
+      {
+        "src": "/images/ladders/ffl28.webp",
+        "alt": "Fundi FFL28 (2 x 8 STEP)"
+      }
+    ],
+    "summary": {
+      "en": "Folding aluminium · 2 x 8 STEP",
+      "sw": "Ngazi za alumini za kukunja · 2 x 8 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Aluminium",
+          "sw": "Alumini"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "2 x 8 STEP",
+          "sw": "2 x 8 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "FFL28"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "aluminium",
+    "groups": [
+      "folding"
+    ],
+    "configuration": "2 x 8 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "supplier-labelled",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "mel39",
+    "name": "MEL39",
+    "brand": "Marangi",
+    "category": "triple-extension-aluminium",
+    "generation": "2026 supplier reference",
+    "images": [
+      {
+        "src": "/images/ladders/mel39.webp",
+        "alt": "Marangi MEL39 ( 3 x 9 STEP )"
+      }
+    ],
+    "summary": {
+      "en": "Three-section extension aluminium · 3 x 9 STEP",
+      "sw": "Ngazi za alumini za kurefusha, sehemu tatu · 3 x 9 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Aluminium",
+          "sw": "Alumini"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "3 x 9 STEP",
+          "sw": "3 x 9 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "MEL39"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "aluminium",
+    "groups": [
+      "extension"
+    ],
+    "configuration": "3 x 9 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "supplier-labelled",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "ffl29",
+    "name": "FFL29",
+    "brand": "Fundi",
+    "category": "folding-aluminium",
+    "generation": "2026 supplier reference",
+    "images": [
+      {
+        "src": "/images/ladders/ffl29.webp",
+        "alt": "Fundi FFL29 (2 x 9 STEP)"
+      }
+    ],
+    "summary": {
+      "en": "Folding aluminium · 2 x 9 STEP",
+      "sw": "Ngazi za alumini za kukunja · 2 x 9 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Aluminium",
+          "sw": "Alumini"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "2 x 9 STEP",
+          "sw": "2 x 9 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "FFL29"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "aluminium",
+    "groups": [
+      "folding"
+    ],
+    "configuration": "2 x 9 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "supplier-labelled",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "mel310",
+    "name": "MEL310",
+    "brand": "Marangi",
+    "category": "triple-extension-aluminium",
+    "generation": "2026 supplier reference",
+    "images": [
+      {
+        "src": "/images/ladders/mel310.webp",
+        "alt": "Marangi MEL310 ( 3 x 10 STEP )"
+      }
+    ],
+    "summary": {
+      "en": "Three-section extension aluminium · 3 x 10 STEP",
+      "sw": "Ngazi za alumini za kurefusha, sehemu tatu · 3 x 10 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Aluminium",
+          "sw": "Alumini"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "3 x 10 STEP",
+          "sw": "3 x 10 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "MEL310"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "aluminium",
+    "groups": [
+      "extension"
+    ],
+    "configuration": "3 x 10 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "supplier-labelled",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "ffl210",
+    "name": "FFL210",
+    "brand": "Fundi",
+    "category": "folding-aluminium",
+    "generation": "2026 supplier reference",
+    "images": [
+      {
+        "src": "/images/ladders/ffl210.webp",
+        "alt": "Fundi FFL210 (2 x 10 STEP)"
+      }
+    ],
+    "summary": {
+      "en": "Folding aluminium · 2 x 10 STEP",
+      "sw": "Ngazi za alumini za kukunja · 2 x 10 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Aluminium",
+          "sw": "Alumini"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "2 x 10 STEP",
+          "sw": "2 x 10 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "FFL210"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "aluminium",
+    "groups": [
+      "folding"
+    ],
+    "configuration": "2 x 10 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "supplier-labelled",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "mel312",
+    "name": "MEL312",
+    "brand": "Marangi",
+    "category": "triple-extension-aluminium",
+    "generation": "2026 supplier reference",
+    "images": [
+      {
+        "src": "/images/ladders/mel312.webp",
+        "alt": "Marangi MEL312 ( 3 x 12 STEP )"
+      }
+    ],
+    "summary": {
+      "en": "Three-section extension aluminium · 3 x 12 STEP",
+      "sw": "Ngazi za alumini za kurefusha, sehemu tatu · 3 x 12 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Aluminium",
+          "sw": "Alumini"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "3 x 12 STEP",
+          "sw": "3 x 12 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "MEL312"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "aluminium",
+    "groups": [
+      "extension"
+    ],
+    "configuration": "3 x 12 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "supplier-labelled",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "ffl212",
+    "name": "FFL212",
+    "brand": "Fundi",
+    "category": "folding-aluminium",
+    "generation": "2026 supplier reference",
+    "images": [],
+    "summary": {
+      "en": "Folding aluminium · 2 x 12 STEP",
+      "sw": "Ngazi za alumini za kukunja · 2 x 12 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Aluminium",
+          "sw": "Alumini"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "2 x 12 STEP",
+          "sw": "2 x 12 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "FFL212"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "aluminium",
+    "groups": [
+      "folding"
+    ],
+    "configuration": "2 x 12 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "awaiting-exact-model-verification",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "mel314",
+    "name": "MEL314",
+    "brand": "Marangi",
+    "category": "triple-extension-aluminium",
+    "generation": "2026 supplier reference",
+    "images": [
+      {
+        "src": "/images/ladders/mel314.webp",
+        "alt": "Marangi MEL314 ( 3 x 14 STEP )"
+      }
+    ],
+    "summary": {
+      "en": "Three-section extension aluminium · 3 x 14 STEP",
+      "sw": "Ngazi za alumini za kurefusha, sehemu tatu · 3 x 14 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Aluminium",
+          "sw": "Alumini"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "3 x 14 STEP",
+          "sw": "3 x 14 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "MEL314"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "aluminium",
+    "groups": [
+      "extension"
+    ],
+    "configuration": "3 x 14 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "supplier-labelled",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "ffl214",
+    "name": "FFL214",
+    "brand": "Fundi",
+    "category": "folding-aluminium",
+    "generation": "2026 supplier reference",
+    "images": [],
+    "summary": {
+      "en": "Folding aluminium · 2 x 14 STEP",
+      "sw": "Ngazi za alumini za kukunja · 2 x 14 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Aluminium",
+          "sw": "Alumini"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "2 x 14 STEP",
+          "sw": "2 x 14 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "FFL214"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "aluminium",
+    "groups": [
+      "folding"
+    ],
+    "configuration": "2 x 14 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "awaiting-exact-model-verification",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "mel316",
+    "name": "MEL316",
+    "brand": "Marangi",
+    "category": "triple-extension-aluminium",
+    "generation": "2026 supplier reference",
+    "images": [
+      {
+        "src": "/images/ladders/mel316.webp",
+        "alt": "Marangi MEL316 ( 3 x 16 STEP )"
+      }
+    ],
+    "summary": {
+      "en": "Three-section extension aluminium · 3 x 16 STEP",
+      "sw": "Ngazi za alumini za kurefusha, sehemu tatu · 3 x 16 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Aluminium",
+          "sw": "Alumini"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "3 x 16 STEP",
+          "sw": "3 x 16 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "MEL316"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "aluminium",
+    "groups": [
+      "extension"
+    ],
+    "configuration": "3 x 16 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "supplier-labelled",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "ffl216",
+    "name": "FFL216",
+    "brand": "Fundi",
+    "category": "folding-aluminium",
+    "generation": "2026 supplier reference",
+    "images": [],
+    "summary": {
+      "en": "Folding aluminium · 2 x 16 STEP",
+      "sw": "Ngazi za alumini za kukunja · 2 x 16 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Aluminium",
+          "sw": "Alumini"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "2 x 16 STEP",
+          "sw": "2 x 16 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "FFL216"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "aluminium",
+    "groups": [
+      "folding"
+    ],
+    "configuration": "2 x 16 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "awaiting-exact-model-verification",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "tsl6",
+    "name": "TSL6",
+    "brand": "Minara",
+    "category": "telescopic-single-steel",
+    "generation": "2026 supplier reference",
+    "images": [],
+    "summary": {
+      "en": "Telescopic single steel · 2.3m - 6 STEP",
+      "sw": "Ngazi za chuma za kurefusha, upande mmoja · 2.3m - 6 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Steel",
+          "sw": "Chuma"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "2.3m - 6 STEP",
+          "sw": "2.3m - 6 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "TSL6"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "steel",
+    "groups": [
+      "telescopic"
+    ],
+    "configuration": "2.3m - 6 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "awaiting-exact-model-verification",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "idsl2",
+    "name": "IDSL2",
+    "brand": "Imara",
+    "category": "dual-step-aluminium",
+    "generation": "2026 supplier reference",
+    "images": [],
+    "summary": {
+      "en": "Dual-step aluminium · 2 + 2 STEP",
+      "sw": "Ngazi za alumini za kupandia pande mbili · 2 + 2 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Aluminium",
+          "sw": "Alumini"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "2 + 2 STEP",
+          "sw": "2 + 2 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "IDSL2"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "aluminium",
+    "groups": [
+      "steps"
+    ],
+    "configuration": "2 + 2 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "awaiting-exact-model-verification",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "tsl7",
+    "name": "TSL7",
+    "brand": "Minara",
+    "category": "telescopic-single-steel",
+    "generation": "2026 supplier reference",
+    "images": [],
+    "summary": {
+      "en": "Telescopic single steel · 2.7m - 7 STEP",
+      "sw": "Ngazi za chuma za kurefusha, upande mmoja · 2.7m - 7 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Steel",
+          "sw": "Chuma"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "2.7m - 7 STEP",
+          "sw": "2.7m - 7 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "TSL7"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "steel",
+    "groups": [
+      "telescopic"
+    ],
+    "configuration": "2.7m - 7 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "awaiting-exact-model-verification",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "idsl3",
+    "name": "IDSL3",
+    "brand": "Imara",
+    "category": "dual-step-aluminium",
+    "generation": "2026 supplier reference",
+    "images": [],
+    "summary": {
+      "en": "Dual-step aluminium · 3 + 3 STEP",
+      "sw": "Ngazi za alumini za kupandia pande mbili · 3 + 3 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Aluminium",
+          "sw": "Alumini"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "3 + 3 STEP",
+          "sw": "3 + 3 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "IDSL3"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "aluminium",
+    "groups": [
+      "steps"
+    ],
+    "configuration": "3 + 3 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "awaiting-exact-model-verification",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "tsl9",
+    "name": "TSL9",
+    "brand": "Minara",
+    "category": "telescopic-single-steel",
+    "generation": "2026 supplier reference",
+    "images": [],
+    "summary": {
+      "en": "Telescopic single steel · 3.5m - 9 STEP",
+      "sw": "Ngazi za chuma za kurefusha, upande mmoja · 3.5m - 9 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Steel",
+          "sw": "Chuma"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "3.5m - 9 STEP",
+          "sw": "3.5m - 9 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "TSL9"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "steel",
+    "groups": [
+      "telescopic"
+    ],
+    "configuration": "3.5m - 9 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "awaiting-exact-model-verification",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "idsl4",
+    "name": "IDSL4",
+    "brand": "Imara",
+    "category": "dual-step-aluminium",
+    "generation": "2026 supplier reference",
+    "images": [],
+    "summary": {
+      "en": "Dual-step aluminium · 4 + 4 STEP",
+      "sw": "Ngazi za alumini za kupandia pande mbili · 4 + 4 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Aluminium",
+          "sw": "Alumini"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "4 + 4 STEP",
+          "sw": "4 + 4 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "IDSL4"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "aluminium",
+    "groups": [
+      "steps"
+    ],
+    "configuration": "4 + 4 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "awaiting-exact-model-verification",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "tsl10",
+    "name": "TSL10",
+    "brand": "Minara",
+    "category": "telescopic-single-steel",
+    "generation": "2026 supplier reference",
+    "images": [],
+    "summary": {
+      "en": "Telescopic single steel · 3.9m - 10 STEP",
+      "sw": "Ngazi za chuma za kurefusha, upande mmoja · 3.9m - 10 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Steel",
+          "sw": "Chuma"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "3.9m - 10 STEP",
+          "sw": "3.9m - 10 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "TSL10"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "steel",
+    "groups": [
+      "telescopic"
+    ],
+    "configuration": "3.9m - 10 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "awaiting-exact-model-verification",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "idsl5",
+    "name": "IDSL5",
+    "brand": "Imara",
+    "category": "dual-step-aluminium",
+    "generation": "2026 supplier reference",
+    "images": [],
+    "summary": {
+      "en": "Dual-step aluminium · 5 + 5 STEP",
+      "sw": "Ngazi za alumini za kupandia pande mbili · 5 + 5 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Aluminium",
+          "sw": "Alumini"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "5 + 5 STEP",
+          "sw": "5 + 5 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "IDSL5"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "aluminium",
+    "groups": [
+      "steps"
+    ],
+    "configuration": "5 + 5 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "awaiting-exact-model-verification",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "tsl11",
+    "name": "TSL11",
+    "brand": "Minara",
+    "category": "telescopic-single-steel",
+    "generation": "2026 supplier reference",
+    "images": [],
+    "summary": {
+      "en": "Telescopic single steel · 4.3m - 11 STEP",
+      "sw": "Ngazi za chuma za kurefusha, upande mmoja · 4.3m - 11 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Steel",
+          "sw": "Chuma"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "4.3m - 11 STEP",
+          "sw": "4.3m - 11 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "TSL11"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "steel",
+    "groups": [
+      "telescopic"
+    ],
+    "configuration": "4.3m - 11 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "awaiting-exact-model-verification",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "idsl6",
+    "name": "IDSL6",
+    "brand": "Imara",
+    "category": "dual-step-aluminium",
+    "generation": "2026 supplier reference",
+    "images": [],
+    "summary": {
+      "en": "Dual-step aluminium · 6 + 6 STEP",
+      "sw": "Ngazi za alumini za kupandia pande mbili · 6 + 6 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Aluminium",
+          "sw": "Alumini"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "6 + 6 STEP",
+          "sw": "6 + 6 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "IDSL6"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "aluminium",
+    "groups": [
+      "steps"
+    ],
+    "configuration": "6 + 6 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "awaiting-exact-model-verification",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "tsl12",
+    "name": "TSL12",
+    "brand": "Minara",
+    "category": "telescopic-single-steel",
+    "generation": "2026 supplier reference",
+    "images": [],
+    "summary": {
+      "en": "Telescopic single steel · 4.7m - 12 STEP",
+      "sw": "Ngazi za chuma za kurefusha, upande mmoja · 4.7m - 12 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Steel",
+          "sw": "Chuma"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "4.7m - 12 STEP",
+          "sw": "4.7m - 12 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "TSL12"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "steel",
+    "groups": [
+      "telescopic"
+    ],
+    "configuration": "4.7m - 12 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "awaiting-exact-model-verification",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "idsl7",
+    "name": "IDSL7",
+    "brand": "Imara",
+    "category": "dual-step-aluminium",
+    "generation": "2026 supplier reference",
+    "images": [],
+    "summary": {
+      "en": "Dual-step aluminium · 7 + 7 STEP",
+      "sw": "Ngazi za alumini za kupandia pande mbili · 7 + 7 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Aluminium",
+          "sw": "Alumini"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "7 + 7 STEP",
+          "sw": "7 + 7 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "IDSL7"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "aluminium",
+    "groups": [
+      "steps"
+    ],
+    "configuration": "7 + 7 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "awaiting-exact-model-verification",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "tsl13",
+    "name": "TSL13",
+    "brand": "Minara",
+    "category": "telescopic-single-steel",
+    "generation": "2026 supplier reference",
+    "images": [],
+    "summary": {
+      "en": "Telescopic single steel · 5.1m - 13 STEP",
+      "sw": "Ngazi za chuma za kurefusha, upande mmoja · 5.1m - 13 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Steel",
+          "sw": "Chuma"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "5.1m - 13 STEP",
+          "sw": "5.1m - 13 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "TSL13"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "steel",
+    "groups": [
+      "telescopic"
+    ],
+    "configuration": "5.1m - 13 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "awaiting-exact-model-verification",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "idsl8",
+    "name": "IDSL8",
+    "brand": "Imara",
+    "category": "dual-step-aluminium",
+    "generation": "2026 supplier reference",
+    "images": [],
+    "summary": {
+      "en": "Dual-step aluminium · 8 + 8 STEP",
+      "sw": "Ngazi za alumini za kupandia pande mbili · 8 + 8 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Aluminium",
+          "sw": "Alumini"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "8 + 8 STEP",
+          "sw": "8 + 8 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "IDSL8"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "aluminium",
+    "groups": [
+      "steps"
+    ],
+    "configuration": "8 + 8 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "awaiting-exact-model-verification",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "tsl14",
+    "name": "TSL14",
+    "brand": "Minara",
+    "category": "telescopic-single-steel",
+    "generation": "2026 supplier reference",
+    "images": [],
+    "summary": {
+      "en": "Telescopic single steel · 5.5m - 14 STEP",
+      "sw": "Ngazi za chuma za kurefusha, upande mmoja · 5.5m - 14 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Steel",
+          "sw": "Chuma"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "5.5m - 14 STEP",
+          "sw": "5.5m - 14 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "TSL14"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "steel",
+    "groups": [
+      "telescopic"
+    ],
+    "configuration": "5.5m - 14 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "awaiting-exact-model-verification",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "idsl9",
+    "name": "IDSL9",
+    "brand": "Imara",
+    "category": "dual-step-aluminium",
+    "generation": "2026 supplier reference",
+    "images": [],
+    "summary": {
+      "en": "Dual-step aluminium · 9 + 9 STEP",
+      "sw": "Ngazi za alumini za kupandia pande mbili · 9 + 9 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Aluminium",
+          "sw": "Alumini"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "9 + 9 STEP",
+          "sw": "9 + 9 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "IDSL9"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "aluminium",
+    "groups": [
+      "steps"
+    ],
+    "configuration": "9 + 9 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "awaiting-exact-model-verification",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "tsl15",
+    "name": "TSL15",
+    "brand": "Minara",
+    "category": "telescopic-single-steel",
+    "generation": "2026 supplier reference",
+    "images": [],
+    "summary": {
+      "en": "Telescopic single steel · 5.9m - 15 STEP",
+      "sw": "Ngazi za chuma za kurefusha, upande mmoja · 5.9m - 15 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Steel",
+          "sw": "Chuma"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "5.9m - 15 STEP",
+          "sw": "5.9m - 15 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "TSL15"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "steel",
+    "groups": [
+      "telescopic"
+    ],
+    "configuration": "5.9m - 15 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "awaiting-exact-model-verification",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "idsl10",
+    "name": "IDSL10",
+    "brand": "Imara",
+    "category": "dual-step-aluminium",
+    "generation": "2026 supplier reference",
+    "images": [],
+    "summary": {
+      "en": "Dual-step aluminium · 10 + 10 STEP",
+      "sw": "Ngazi za alumini za kupandia pande mbili · 10 + 10 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Aluminium",
+          "sw": "Alumini"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "10 + 10 STEP",
+          "sw": "10 + 10 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "IDSL10"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "aluminium",
+    "groups": [
+      "steps"
+    ],
+    "configuration": "10 + 10 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "awaiting-exact-model-verification",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "idsl12",
+    "name": "IDSL12",
+    "brand": "Imara",
+    "category": "dual-step-aluminium",
+    "generation": "2026 supplier reference",
+    "images": [],
+    "summary": {
+      "en": "Dual-step aluminium · 12 + 12 STEP",
+      "sw": "Ngazi za alumini za kupandia pande mbili · 12 + 12 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Aluminium",
+          "sw": "Alumini"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "12 + 12 STEP",
+          "sw": "12 + 12 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "IDSL12"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "aluminium",
+    "groups": [
+      "steps"
+    ],
+    "configuration": "12 + 12 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "awaiting-exact-model-verification",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "idsl14",
+    "name": "IDSL14",
+    "brand": "Imara",
+    "category": "dual-step-aluminium",
+    "generation": "2026 supplier reference",
+    "images": [],
+    "summary": {
+      "en": "Dual-step aluminium · 14 + 14 STEP",
+      "sw": "Ngazi za alumini za kupandia pande mbili · 14 + 14 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Aluminium",
+          "sw": "Alumini"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "14 + 14 STEP",
+          "sw": "14 + 14 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "IDSL14"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "aluminium",
+    "groups": [
+      "steps"
+    ],
+    "configuration": "14 + 14 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "awaiting-exact-model-verification",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "tdl4",
+    "name": "TDL4",
+    "brand": "Minara",
+    "category": "telescopic-double-steel",
+    "generation": "2026 supplier reference",
+    "images": [],
+    "summary": {
+      "en": "Telescopic double steel · 1.7m x 2 (3.4m - 4+4 STEP)",
+      "sw": "Ngazi za chuma za kurefusha, pande mbili · 1.7m x 2 (3.4m - 4+4 STEP)"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Steel",
+          "sw": "Chuma"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "1.7m x 2 (3.4m - 4+4 STEP)",
+          "sw": "1.7m x 2 (3.4m - 4+4 STEP)"
+        }
+      }
+    ],
+    "variants": [
+      "TDL4"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "steel",
+    "groups": [
+      "telescopic"
+    ],
+    "configuration": "1.7m x 2 (3.4m - 4+4 STEP)",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "awaiting-exact-model-verification",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "tdl5",
+    "name": "TDL5",
+    "brand": "Minara",
+    "category": "telescopic-double-steel",
+    "generation": "2026 supplier reference",
+    "images": [],
+    "summary": {
+      "en": "Telescopic double steel · 2.1m x 2 (4.2m - 5+5 STEP)",
+      "sw": "Ngazi za chuma za kurefusha, pande mbili · 2.1m x 2 (4.2m - 5+5 STEP)"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Steel",
+          "sw": "Chuma"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "2.1m x 2 (4.2m - 5+5 STEP)",
+          "sw": "2.1m x 2 (4.2m - 5+5 STEP)"
+        }
+      }
+    ],
+    "variants": [
+      "TDL5"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "steel",
+    "groups": [
+      "telescopic"
+    ],
+    "configuration": "2.1m x 2 (4.2m - 5+5 STEP)",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "awaiting-exact-model-verification",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "tdl6",
+    "name": "TDL6",
+    "brand": "Minara",
+    "category": "telescopic-double-steel",
+    "generation": "2026 supplier reference",
+    "images": [],
+    "summary": {
+      "en": "Telescopic double steel · 2.5m x 2 (5.0m - 6+6 STEP)",
+      "sw": "Ngazi za chuma za kurefusha, pande mbili · 2.5m x 2 (5.0m - 6+6 STEP)"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Steel",
+          "sw": "Chuma"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "2.5m x 2 (5.0m - 6+6 STEP)",
+          "sw": "2.5m x 2 (5.0m - 6+6 STEP)"
+        }
+      }
+    ],
+    "variants": [
+      "TDL6"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "steel",
+    "groups": [
+      "telescopic"
+    ],
+    "configuration": "2.5m x 2 (5.0m - 6+6 STEP)",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "awaiting-exact-model-verification",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "iswl6",
+    "name": "ISWL6",
+    "brand": "Imara",
+    "category": "single-wide-aluminium",
+    "generation": "2026 supplier reference",
+    "images": [
+      {
+        "src": "/images/ladders/iswl6.webp",
+        "alt": "Imara ISWL6 ( 6 STEP )"
+      }
+    ],
+    "summary": {
+      "en": "Single-wide aluminium · 6 STEP",
+      "sw": "Ngazi pana za alumini · 6 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Aluminium",
+          "sw": "Alumini"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "6 STEP",
+          "sw": "6 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "ISWL6"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "aluminium",
+    "groups": [
+      "general"
+    ],
+    "configuration": "6 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "supplier-labelled",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "tdl7",
+    "name": "TDL7",
+    "brand": "Minara",
+    "category": "telescopic-double-steel",
+    "generation": "2026 supplier reference",
+    "images": [],
+    "summary": {
+      "en": "Telescopic double steel · 2.9m x 2 (5.8m - 7+7 STEP)",
+      "sw": "Ngazi za chuma za kurefusha, pande mbili · 2.9m x 2 (5.8m - 7+7 STEP)"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Steel",
+          "sw": "Chuma"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "2.9m x 2 (5.8m - 7+7 STEP)",
+          "sw": "2.9m x 2 (5.8m - 7+7 STEP)"
+        }
+      }
+    ],
+    "variants": [
+      "TDL7"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "steel",
+    "groups": [
+      "telescopic"
+    ],
+    "configuration": "2.9m x 2 (5.8m - 7+7 STEP)",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "awaiting-exact-model-verification",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "iswl8",
+    "name": "ISWL8",
+    "brand": "Imara",
+    "category": "single-wide-aluminium",
+    "generation": "2026 supplier reference",
+    "images": [
+      {
+        "src": "/images/ladders/iswl8.webp",
+        "alt": "Imara ISWL8 ( 8 STEP )"
+      }
+    ],
+    "summary": {
+      "en": "Single-wide aluminium · 8 STEP",
+      "sw": "Ngazi pana za alumini · 8 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Aluminium",
+          "sw": "Alumini"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "8 STEP",
+          "sw": "8 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "ISWL8"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "aluminium",
+    "groups": [
+      "general"
+    ],
+    "configuration": "8 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "supplier-labelled",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "tdl8",
+    "name": "TDL8",
+    "brand": "Minara",
+    "category": "telescopic-double-steel",
+    "generation": "2026 supplier reference",
+    "images": [],
+    "summary": {
+      "en": "Telescopic double steel · 3.3m x 2 (6.6m - 8+8 STEP)",
+      "sw": "Ngazi za chuma za kurefusha, pande mbili · 3.3m x 2 (6.6m - 8+8 STEP)"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Steel",
+          "sw": "Chuma"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "3.3m x 2 (6.6m - 8+8 STEP)",
+          "sw": "3.3m x 2 (6.6m - 8+8 STEP)"
+        }
+      }
+    ],
+    "variants": [
+      "TDL8"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "steel",
+    "groups": [
+      "telescopic"
+    ],
+    "configuration": "3.3m x 2 (6.6m - 8+8 STEP)",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "awaiting-exact-model-verification",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "iswl10",
+    "name": "ISWL10",
+    "brand": "Imara",
+    "category": "single-wide-aluminium",
+    "generation": "2026 supplier reference",
+    "images": [
+      {
+        "src": "/images/ladders/iswl10.webp",
+        "alt": "Imara ISWL10 ( 10 STEP )"
+      }
+    ],
+    "summary": {
+      "en": "Single-wide aluminium · 10 STEP",
+      "sw": "Ngazi pana za alumini · 10 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Aluminium",
+          "sw": "Alumini"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "10 STEP",
+          "sw": "10 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "ISWL10"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "aluminium",
+    "groups": [
+      "general"
+    ],
+    "configuration": "10 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "supplier-labelled",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "tdl9",
+    "name": "TDL9",
+    "brand": "Minara",
+    "category": "telescopic-double-steel",
+    "generation": "2026 supplier reference",
+    "images": [],
+    "summary": {
+      "en": "Telescopic double steel · 3.7m x 2 (7.4m - 9+9 STEP)",
+      "sw": "Ngazi za chuma za kurefusha, pande mbili · 3.7m x 2 (7.4m - 9+9 STEP)"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Steel",
+          "sw": "Chuma"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "3.7m x 2 (7.4m - 9+9 STEP)",
+          "sw": "3.7m x 2 (7.4m - 9+9 STEP)"
+        }
+      }
+    ],
+    "variants": [
+      "TDL9"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "steel",
+    "groups": [
+      "telescopic"
+    ],
+    "configuration": "3.7m x 2 (7.4m - 9+9 STEP)",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "awaiting-exact-model-verification",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "iswl12",
+    "name": "ISWL12",
+    "brand": "Imara",
+    "category": "single-wide-aluminium",
+    "generation": "2026 supplier reference",
+    "images": [
+      {
+        "src": "/images/ladders/iswl12.webp",
+        "alt": "Imara ISWL12 ( 12 STEP )"
+      }
+    ],
+    "summary": {
+      "en": "Single-wide aluminium · 12 STEP",
+      "sw": "Ngazi pana za alumini · 12 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Aluminium",
+          "sw": "Alumini"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "12 STEP",
+          "sw": "12 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "ISWL12"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "aluminium",
+    "groups": [
+      "general"
+    ],
+    "configuration": "12 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "supplier-labelled",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "iswl14",
+    "name": "ISWL14",
+    "brand": "Imara",
+    "category": "single-wide-aluminium",
+    "generation": "2026 supplier reference",
+    "images": [
+      {
+        "src": "/images/ladders/iswl14.webp",
+        "alt": "Imara ISWL14 ( 14 STEP )"
+      }
+    ],
+    "summary": {
+      "en": "Single-wide aluminium · 14 STEP",
+      "sw": "Ngazi pana za alumini · 14 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Aluminium",
+          "sw": "Alumini"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "14 STEP",
+          "sw": "14 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "ISWL14"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "aluminium",
+    "groups": [
+      "general"
+    ],
+    "configuration": "14 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "supplier-labelled",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "lnl43",
+    "name": "LNL43",
+    "brand": "Little Ndovu",
+    "category": "little-ndovu-aluminium",
+    "generation": "2026 supplier reference",
+    "images": [],
+    "summary": {
+      "en": "Little Ndovu aluminium · 4 x 3 STEP",
+      "sw": "Ngazi za alumini Little Ndovu · 4 x 3 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Aluminium",
+          "sw": "Alumini"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "4 x 3 STEP",
+          "sw": "4 x 3 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "LNL43"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "aluminium",
+    "groups": [
+      "folding"
+    ],
+    "configuration": "4 x 3 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "awaiting-exact-model-verification",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "lnl44",
+    "name": "LNL44",
+    "brand": "Little Ndovu",
+    "category": "little-ndovu-aluminium",
+    "generation": "2026 supplier reference",
+    "images": [],
+    "summary": {
+      "en": "Little Ndovu aluminium · 4 x 4 STEP",
+      "sw": "Ngazi za alumini Little Ndovu · 4 x 4 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Aluminium",
+          "sw": "Alumini"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "4 x 4 STEP",
+          "sw": "4 x 4 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "LNL44"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "aluminium",
+    "groups": [
+      "folding"
+    ],
+    "configuration": "4 x 4 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "awaiting-exact-model-verification",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "mel28-frp",
+    "name": "MEL28-FRP",
+    "brand": "Marangi",
+    "category": "extension-fibreglass",
+    "generation": "2026 supplier reference",
+    "images": [
+      {
+        "src": "/images/ladders/mel28-frp.webp",
+        "alt": "Marangi MEL28-FRP ( 2 x 8 STEP )"
+      }
+    ],
+    "summary": {
+      "en": "Extension fibreglass · 2 x 8 STEP",
+      "sw": "Ngazi za fibreglass za kurefusha · 2 x 8 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Fibreglass",
+          "sw": "Fibreglass"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "2 x 8 STEP",
+          "sw": "2 x 8 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "MEL28-FRP"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "fibreglass",
+    "groups": [
+      "extension",
+      "fibreglass"
+    ],
+    "configuration": "2 x 8 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "supplier-labelled",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "lnl45",
+    "name": "LNL45",
+    "brand": "Little Ndovu",
+    "category": "little-ndovu-aluminium",
+    "generation": "2026 supplier reference",
+    "images": [],
+    "summary": {
+      "en": "Little Ndovu aluminium · 4 x 5 STEP",
+      "sw": "Ngazi za alumini Little Ndovu · 4 x 5 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Aluminium",
+          "sw": "Alumini"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "4 x 5 STEP",
+          "sw": "4 x 5 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "LNL45"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "aluminium",
+    "groups": [
+      "folding"
+    ],
+    "configuration": "4 x 5 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "awaiting-exact-model-verification",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "mel210-frp",
+    "name": "MEL210-FRP",
+    "brand": "Marangi",
+    "category": "extension-fibreglass",
+    "generation": "2026 supplier reference",
+    "images": [
+      {
+        "src": "/images/ladders/mel210-frp.webp",
+        "alt": "Marangi MEL210-FRP ( 2 x 10 STEP )"
+      }
+    ],
+    "summary": {
+      "en": "Extension fibreglass · 2 x 10 STEP",
+      "sw": "Ngazi za fibreglass za kurefusha · 2 x 10 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Fibreglass",
+          "sw": "Fibreglass"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "2 x 10 STEP",
+          "sw": "2 x 10 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "MEL210-FRP"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "fibreglass",
+    "groups": [
+      "extension",
+      "fibreglass"
+    ],
+    "configuration": "2 x 10 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "supplier-labelled",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "lnl46",
+    "name": "LNL46",
+    "brand": "Little Ndovu",
+    "category": "little-ndovu-aluminium",
+    "generation": "2026 supplier reference",
+    "images": [],
+    "summary": {
+      "en": "Little Ndovu aluminium · 4 x 6 STEP",
+      "sw": "Ngazi za alumini Little Ndovu · 4 x 6 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Aluminium",
+          "sw": "Alumini"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "4 x 6 STEP",
+          "sw": "4 x 6 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "LNL46"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "aluminium",
+    "groups": [
+      "folding"
+    ],
+    "configuration": "4 x 6 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "awaiting-exact-model-verification",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "mel212-frp",
+    "name": "MEL212-FRP",
+    "brand": "Marangi",
+    "category": "extension-fibreglass",
+    "generation": "2026 supplier reference",
+    "images": [
+      {
+        "src": "/images/ladders/mel212-frp.webp",
+        "alt": "Marangi MEL212-FRP ( 2 x 12 STEP )"
+      }
+    ],
+    "summary": {
+      "en": "Extension fibreglass · 2 x 12 STEP",
+      "sw": "Ngazi za fibreglass za kurefusha · 2 x 12 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Fibreglass",
+          "sw": "Fibreglass"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "2 x 12 STEP",
+          "sw": "2 x 12 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "MEL212-FRP"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "fibreglass",
+    "groups": [
+      "extension",
+      "fibreglass"
+    ],
+    "configuration": "2 x 12 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "supplier-labelled",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "mel214-frp",
+    "name": "MEL214-FRP",
+    "brand": "Marangi",
+    "category": "extension-fibreglass",
+    "generation": "2026 supplier reference",
+    "images": [],
+    "summary": {
+      "en": "Extension fibreglass · 2 x 14 STEP",
+      "sw": "Ngazi za fibreglass za kurefusha · 2 x 14 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Fibreglass",
+          "sw": "Fibreglass"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "2 x 14 STEP",
+          "sw": "2 x 14 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "MEL214-FRP"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "fibreglass",
+    "groups": [
+      "extension",
+      "fibreglass"
+    ],
+    "configuration": "2 x 14 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "awaiting-exact-model-verification",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "mel216-frp",
+    "name": "MEL216-FRP",
+    "brand": "Marangi",
+    "category": "extension-fibreglass",
+    "generation": "2026 supplier reference",
+    "images": [
+      {
+        "src": "/images/ladders/mel216-frp.webp",
+        "alt": "Marangi MEL216-FRP ( 2 x 16 STEP )"
+      }
+    ],
+    "summary": {
+      "en": "Extension fibreglass · 2 x 16 STEP",
+      "sw": "Ngazi za fibreglass za kurefusha · 2 x 16 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Fibreglass",
+          "sw": "Fibreglass"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "2 x 16 STEP",
+          "sw": "2 x 16 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "MEL216-FRP"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "fibreglass",
+    "groups": [
+      "extension",
+      "fibreglass"
+    ],
+    "configuration": "2 x 16 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "supplier-labelled",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "mel220-frp",
+    "name": "MEL220-FRP",
+    "brand": "Marangi",
+    "category": "extension-fibreglass",
+    "generation": "2026 supplier reference",
+    "images": [
+      {
+        "src": "/images/ladders/mel220-frp.webp",
+        "alt": "Marangi MEL220-FRP ( 2 x 20 STEP )"
+      }
+    ],
+    "summary": {
+      "en": "Extension fibreglass · 2 x 20 STEP",
+      "sw": "Ngazi za fibreglass za kurefusha · 2 x 20 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Fibreglass",
+          "sw": "Fibreglass"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "2 x 20 STEP",
+          "sw": "2 x 20 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "MEL220-FRP"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "fibreglass",
+    "groups": [
+      "extension",
+      "fibreglass"
+    ],
+    "configuration": "2 x 20 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "supplier-labelled",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "kksl6",
+    "name": "KKSL6",
+    "brand": "Kazi Kazi",
+    "category": "kazi-kazi-aluminium",
+    "generation": "2026 supplier reference",
+    "images": [],
+    "summary": {
+      "en": "Kazi Kazi single aluminium · 6 STEP",
+      "sw": "Ngazi za alumini Kazi Kazi · 6 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Aluminium",
+          "sw": "Alumini"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "6 STEP",
+          "sw": "6 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "KKSL6"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "aluminium",
+    "groups": [
+      "general"
+    ],
+    "configuration": "6 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "awaiting-exact-model-verification",
+    "codeStatus": "supplier-code-discrepancy"
+  },
+  {
+    "slug": "kksl8",
+    "name": "KKSL8",
+    "brand": "Kazi Kazi",
+    "category": "kazi-kazi-aluminium",
+    "generation": "2026 supplier reference",
+    "images": [],
+    "summary": {
+      "en": "Kazi Kazi single aluminium · 8 STEP",
+      "sw": "Ngazi za alumini Kazi Kazi · 8 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Aluminium",
+          "sw": "Alumini"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "8 STEP",
+          "sw": "8 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "KKSL8"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "aluminium",
+    "groups": [
+      "general"
+    ],
+    "configuration": "8 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "awaiting-exact-model-verification",
+    "codeStatus": "supplier-code-discrepancy"
+  },
+  {
+    "slug": "kksl10",
+    "name": "KKSL10",
+    "brand": "Kazi Kazi",
+    "category": "kazi-kazi-aluminium",
+    "generation": "2026 supplier reference",
+    "images": [],
+    "summary": {
+      "en": "Kazi Kazi single aluminium · 10 STEP",
+      "sw": "Ngazi za alumini Kazi Kazi · 10 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Aluminium",
+          "sw": "Alumini"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "10 STEP",
+          "sw": "10 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "KKSL10"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "aluminium",
+    "groups": [
+      "general"
+    ],
+    "configuration": "10 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "awaiting-exact-model-verification",
+    "codeStatus": "supplier-code-discrepancy"
+  },
+  {
+    "slug": "kksl12",
+    "name": "KKSL12",
+    "brand": "Kazi Kazi",
+    "category": "kazi-kazi-aluminium",
+    "generation": "2026 supplier reference",
+    "images": [],
+    "summary": {
+      "en": "Kazi Kazi single aluminium · 12 STEP",
+      "sw": "Ngazi za alumini Kazi Kazi · 12 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Aluminium",
+          "sw": "Alumini"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "12 STEP",
+          "sw": "12 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "KKSL12"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "aluminium",
+    "groups": [
+      "general"
+    ],
+    "configuration": "12 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "awaiting-exact-model-verification",
+    "codeStatus": "supplier-code-discrepancy"
+  },
+  {
+    "slug": "isl4-frp",
+    "name": "ISL4-FRP",
+    "brand": "Imara",
+    "category": "single-step-fibreglass",
+    "generation": "2026 supplier reference",
+    "images": [],
+    "summary": {
+      "en": "Single-step fibreglass · 4 STEP",
+      "sw": "Ngazi za fibreglass za kupandia upande mmoja · 4 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Fibreglass",
+          "sw": "Fibreglass"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "4 STEP",
+          "sw": "4 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "ISL4-FRP"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "fibreglass",
+    "groups": [
+      "steps",
+      "fibreglass"
+    ],
+    "configuration": "4 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "awaiting-exact-model-verification",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "kksl14",
+    "name": "KKSL14",
+    "brand": "Kazi Kazi",
+    "category": "kazi-kazi-aluminium",
+    "generation": "2026 supplier reference",
+    "images": [],
+    "summary": {
+      "en": "Kazi Kazi single aluminium · 14 STEP",
+      "sw": "Ngazi za alumini Kazi Kazi · 14 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Aluminium",
+          "sw": "Alumini"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "14 STEP",
+          "sw": "14 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "KKSL14"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "aluminium",
+    "groups": [
+      "general"
+    ],
+    "configuration": "14 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "awaiting-exact-model-verification",
+    "codeStatus": "supplier-code-discrepancy"
+  },
+  {
+    "slug": "isl5-frp",
+    "name": "ISL5-FRP",
+    "brand": "Imara",
+    "category": "single-step-fibreglass",
+    "generation": "2026 supplier reference",
+    "images": [],
+    "summary": {
+      "en": "Single-step fibreglass · 5 STEP",
+      "sw": "Ngazi za fibreglass za kupandia upande mmoja · 5 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Fibreglass",
+          "sw": "Fibreglass"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "5 STEP",
+          "sw": "5 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "ISL5-FRP"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "fibreglass",
+    "groups": [
+      "steps",
+      "fibreglass"
+    ],
+    "configuration": "5 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "awaiting-exact-model-verification",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "kksl16",
+    "name": "KKSL16",
+    "brand": "Kazi Kazi",
+    "category": "kazi-kazi-aluminium",
+    "generation": "2026 supplier reference",
+    "images": [],
+    "summary": {
+      "en": "Kazi Kazi single aluminium · 16 STEP",
+      "sw": "Ngazi za alumini Kazi Kazi · 16 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Aluminium",
+          "sw": "Alumini"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "16 STEP",
+          "sw": "16 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "KKSL16"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "aluminium",
+    "groups": [
+      "general"
+    ],
+    "configuration": "16 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "awaiting-exact-model-verification",
+    "codeStatus": "supplier-code-discrepancy"
+  },
+  {
+    "slug": "isl6-frp",
+    "name": "ISL6-FRP",
+    "brand": "Imara",
+    "category": "single-step-fibreglass",
+    "generation": "2026 supplier reference",
+    "images": [],
+    "summary": {
+      "en": "Single-step fibreglass · 6 STEP",
+      "sw": "Ngazi za fibreglass za kupandia upande mmoja · 6 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Fibreglass",
+          "sw": "Fibreglass"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "6 STEP",
+          "sw": "6 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "ISL6-FRP"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "fibreglass",
+    "groups": [
+      "steps",
+      "fibreglass"
+    ],
+    "configuration": "6 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "awaiting-exact-model-verification",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "kksl18",
+    "name": "KKSL18",
+    "brand": "Kazi Kazi",
+    "category": "kazi-kazi-aluminium",
+    "generation": "2026 supplier reference",
+    "images": [],
+    "summary": {
+      "en": "Kazi Kazi single aluminium · 18 STEP",
+      "sw": "Ngazi za alumini Kazi Kazi · 18 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Aluminium",
+          "sw": "Alumini"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "18 STEP",
+          "sw": "18 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "KKSL18"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "aluminium",
+    "groups": [
+      "general"
+    ],
+    "configuration": "18 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "awaiting-exact-model-verification",
+    "codeStatus": "supplier-code-discrepancy"
+  },
+  {
+    "slug": "isl7-frp",
+    "name": "ISL7-FRP",
+    "brand": "Imara",
+    "category": "single-step-fibreglass",
+    "generation": "2026 supplier reference",
+    "images": [],
+    "summary": {
+      "en": "Single-step fibreglass · 7 STEP",
+      "sw": "Ngazi za fibreglass za kupandia upande mmoja · 7 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Fibreglass",
+          "sw": "Fibreglass"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "7 STEP",
+          "sw": "7 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "ISL7-FRP"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "fibreglass",
+    "groups": [
+      "steps",
+      "fibreglass"
+    ],
+    "configuration": "7 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "awaiting-exact-model-verification",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "kksl20",
+    "name": "KKSL20",
+    "brand": "Kazi Kazi",
+    "category": "kazi-kazi-aluminium",
+    "generation": "2026 supplier reference",
+    "images": [],
+    "summary": {
+      "en": "Kazi Kazi single aluminium · 20 STEP",
+      "sw": "Ngazi za alumini Kazi Kazi · 20 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Aluminium",
+          "sw": "Alumini"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "20 STEP",
+          "sw": "20 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "KKSL20"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "aluminium",
+    "groups": [
+      "general"
+    ],
+    "configuration": "20 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "awaiting-exact-model-verification",
+    "codeStatus": "supplier-code-discrepancy"
+  },
+  {
+    "slug": "isl8-frp",
+    "name": "ISL8-FRP",
+    "brand": "Imara",
+    "category": "single-step-fibreglass",
+    "generation": "2026 supplier reference",
+    "images": [],
+    "summary": {
+      "en": "Single-step fibreglass · 8 STEP",
+      "sw": "Ngazi za fibreglass za kupandia upande mmoja · 8 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Fibreglass",
+          "sw": "Fibreglass"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "8 STEP",
+          "sw": "8 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "ISL8-FRP"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "fibreglass",
+    "groups": [
+      "steps",
+      "fibreglass"
+    ],
+    "configuration": "8 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "awaiting-exact-model-verification",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "isl10-frp",
+    "name": "ISL10-FRP",
+    "brand": "Imara",
+    "category": "single-step-fibreglass",
+    "generation": "2026 supplier reference",
+    "images": [],
+    "summary": {
+      "en": "Single-step fibreglass · 10 STEP",
+      "sw": "Ngazi za fibreglass za kupandia upande mmoja · 10 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Fibreglass",
+          "sw": "Fibreglass"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "10 STEP",
+          "sw": "10 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "ISL10-FRP"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "fibreglass",
+    "groups": [
+      "steps",
+      "fibreglass"
+    ],
+    "configuration": "10 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "awaiting-exact-model-verification",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "isl12-frp",
+    "name": "ISL12-FRP",
+    "brand": "Imara",
+    "category": "single-step-fibreglass",
+    "generation": "2026 supplier reference",
+    "images": [],
+    "summary": {
+      "en": "Single-step fibreglass · 12 STEP",
+      "sw": "Ngazi za fibreglass za kupandia upande mmoja · 12 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Fibreglass",
+          "sw": "Fibreglass"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "12 STEP",
+          "sw": "12 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "ISL12-FRP"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "fibreglass",
+    "groups": [
+      "steps",
+      "fibreglass"
+    ],
+    "configuration": "12 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "awaiting-exact-model-verification",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "hsl2",
+    "name": "HSL2",
+    "brand": "Minara",
+    "category": "household-steel",
+    "generation": "2026 supplier reference",
+    "images": [],
+    "summary": {
+      "en": "Household steel · 2 STEP",
+      "sw": "Ngazi za chuma za nyumbani · 2 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Steel",
+          "sw": "Chuma"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "2 STEP",
+          "sw": "2 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "HSL2"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "steel",
+    "groups": [
+      "general",
+      "steps"
+    ],
+    "configuration": "2 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "awaiting-exact-model-verification",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "hsl3",
+    "name": "HSL3",
+    "brand": "Minara",
+    "category": "household-steel",
+    "generation": "2026 supplier reference",
+    "images": [],
+    "summary": {
+      "en": "Household steel · 3 STEP",
+      "sw": "Ngazi za chuma za nyumbani · 3 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Steel",
+          "sw": "Chuma"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "3 STEP",
+          "sw": "3 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "HSL3"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "steel",
+    "groups": [
+      "general",
+      "steps"
+    ],
+    "configuration": "3 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "awaiting-exact-model-verification",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "hsl4",
+    "name": "HSL4",
+    "brand": "Minara",
+    "category": "household-steel",
+    "generation": "2026 supplier reference",
+    "images": [],
+    "summary": {
+      "en": "Household steel · 4 STEP",
+      "sw": "Ngazi za chuma za nyumbani · 4 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Steel",
+          "sw": "Chuma"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "4 STEP",
+          "sw": "4 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "HSL4"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "steel",
+    "groups": [
+      "general",
+      "steps"
+    ],
+    "configuration": "4 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "awaiting-exact-model-verification",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "idsl4-frp",
+    "name": "IDSL4-FRP",
+    "brand": "Imara",
+    "category": "dual-step-fibreglass",
+    "generation": "2026 supplier reference",
+    "images": [],
+    "summary": {
+      "en": "Dual-step fibreglass · 4 + 4 STEP",
+      "sw": "Ngazi za fibreglass za kupandia pande mbili · 4 + 4 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Fibreglass",
+          "sw": "Fibreglass"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "4 + 4 STEP",
+          "sw": "4 + 4 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "IDSL4-FRP"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "fibreglass",
+    "groups": [
+      "steps",
+      "fibreglass"
+    ],
+    "configuration": "4 + 4 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "awaiting-exact-model-verification",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "hsl5",
+    "name": "HSL5",
+    "brand": "Minara",
+    "category": "household-steel",
+    "generation": "2026 supplier reference",
+    "images": [],
+    "summary": {
+      "en": "Household steel · 5 STEP",
+      "sw": "Ngazi za chuma za nyumbani · 5 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Steel",
+          "sw": "Chuma"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "5 STEP",
+          "sw": "5 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "HSL5"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "steel",
+    "groups": [
+      "general",
+      "steps"
+    ],
+    "configuration": "5 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "awaiting-exact-model-verification",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "idsl5-frp",
+    "name": "IDSL5-FRP",
+    "brand": "Imara",
+    "category": "dual-step-fibreglass",
+    "generation": "2026 supplier reference",
+    "images": [],
+    "summary": {
+      "en": "Dual-step fibreglass · 5 + 5 STEP",
+      "sw": "Ngazi za fibreglass za kupandia pande mbili · 5 + 5 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Fibreglass",
+          "sw": "Fibreglass"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "5 + 5 STEP",
+          "sw": "5 + 5 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "IDSL5-FRP"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "fibreglass",
+    "groups": [
+      "steps",
+      "fibreglass"
+    ],
+    "configuration": "5 + 5 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "awaiting-exact-model-verification",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "hsl6",
+    "name": "HSL6",
+    "brand": "Minara",
+    "category": "household-steel",
+    "generation": "2026 supplier reference",
+    "images": [],
+    "summary": {
+      "en": "Household steel · 6 STEP",
+      "sw": "Ngazi za chuma za nyumbani · 6 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Steel",
+          "sw": "Chuma"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "6 STEP",
+          "sw": "6 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "HSL6"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "steel",
+    "groups": [
+      "general",
+      "steps"
+    ],
+    "configuration": "6 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "awaiting-exact-model-verification",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "idsl6-frp",
+    "name": "IDSL6-FRP",
+    "brand": "Imara",
+    "category": "dual-step-fibreglass",
+    "generation": "2026 supplier reference",
+    "images": [],
+    "summary": {
+      "en": "Dual-step fibreglass · 6 + 6 STEP",
+      "sw": "Ngazi za fibreglass za kupandia pande mbili · 6 + 6 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Fibreglass",
+          "sw": "Fibreglass"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "6 + 6 STEP",
+          "sw": "6 + 6 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "IDSL6-FRP"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "fibreglass",
+    "groups": [
+      "steps",
+      "fibreglass"
+    ],
+    "configuration": "6 + 6 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "awaiting-exact-model-verification",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "idsl7-frp",
+    "name": "IDSL7-FRP",
+    "brand": "Imara",
+    "category": "dual-step-fibreglass",
+    "generation": "2026 supplier reference",
+    "images": [],
+    "summary": {
+      "en": "Dual-step fibreglass · 7 + 7  STEP",
+      "sw": "Ngazi za fibreglass za kupandia pande mbili · 7 + 7  STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Fibreglass",
+          "sw": "Fibreglass"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "7 + 7  STEP",
+          "sw": "7 + 7  STEP"
+        }
+      }
+    ],
+    "variants": [
+      "IDSL7-FRP"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "fibreglass",
+    "groups": [
+      "steps",
+      "fibreglass"
+    ],
+    "configuration": "7 + 7  STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "awaiting-exact-model-verification",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "idsl8-frp",
+    "name": "IDSL8-FRP",
+    "brand": "Imara",
+    "category": "dual-step-fibreglass",
+    "generation": "2026 supplier reference",
+    "images": [],
+    "summary": {
+      "en": "Dual-step fibreglass · 8 + 8 STEP",
+      "sw": "Ngazi za fibreglass za kupandia pande mbili · 8 + 8 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Fibreglass",
+          "sw": "Fibreglass"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "8 + 8 STEP",
+          "sw": "8 + 8 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "IDSL8-FRP"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "fibreglass",
+    "groups": [
+      "steps",
+      "fibreglass"
+    ],
+    "configuration": "8 + 8 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "awaiting-exact-model-verification",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "idsl10-frp",
+    "name": "IDSL10-FRP",
+    "brand": "Imara",
+    "category": "dual-step-fibreglass",
+    "generation": "2026 supplier reference",
+    "images": [],
+    "summary": {
+      "en": "Dual-step fibreglass · 10 + 10  STEP",
+      "sw": "Ngazi za fibreglass za kupandia pande mbili · 10 + 10  STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Fibreglass",
+          "sw": "Fibreglass"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "10 + 10  STEP",
+          "sw": "10 + 10  STEP"
+        }
+      }
+    ],
+    "variants": [
+      "IDSL10-FRP"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "fibreglass",
+    "groups": [
+      "steps",
+      "fibreglass"
+    ],
+    "configuration": "10 + 10  STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "awaiting-exact-model-verification",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "stl6",
+    "name": "STL6",
+    "brand": "Minara",
+    "category": "stick-aluminium",
+    "generation": "2026 supplier reference",
+    "images": [],
+    "summary": {
+      "en": "Stick aluminium · 6 STEP",
+      "sw": "Ngazi za alumini za kukunjwa kama fimbo · 6 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Aluminium",
+          "sw": "Alumini"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "6 STEP",
+          "sw": "6 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "STL6"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "aluminium",
+    "groups": [
+      "general"
+    ],
+    "configuration": "6 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "awaiting-exact-model-verification",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "idsl12-frp",
+    "name": "IDSL12-FRP",
+    "brand": "Imara",
+    "category": "dual-step-fibreglass",
+    "generation": "2026 supplier reference",
+    "images": [],
+    "summary": {
+      "en": "Dual-step fibreglass · 12 + 12  STEP",
+      "sw": "Ngazi za fibreglass za kupandia pande mbili · 12 + 12  STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Fibreglass",
+          "sw": "Fibreglass"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "12 + 12  STEP",
+          "sw": "12 + 12  STEP"
+        }
+      }
+    ],
+    "variants": [
+      "IDSL12-FRP"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "fibreglass",
+    "groups": [
+      "steps",
+      "fibreglass"
+    ],
+    "configuration": "12 + 12  STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "awaiting-exact-model-verification",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "stl8",
+    "name": "STL8",
+    "brand": "Minara",
+    "category": "stick-aluminium",
+    "generation": "2026 supplier reference",
+    "images": [],
+    "summary": {
+      "en": "Stick aluminium · 8 STEP",
+      "sw": "Ngazi za alumini za kukunjwa kama fimbo · 8 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Aluminium",
+          "sw": "Alumini"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "8 STEP",
+          "sw": "8 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "STL8"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "aluminium",
+    "groups": [
+      "general"
+    ],
+    "configuration": "8 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "awaiting-exact-model-verification",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "idsl14-frp",
+    "name": "IDSL14-FRP",
+    "brand": "Imara",
+    "category": "dual-step-fibreglass",
+    "generation": "2026 supplier reference",
+    "images": [],
+    "summary": {
+      "en": "Dual-step fibreglass · 14 + 14  STEP",
+      "sw": "Ngazi za fibreglass za kupandia pande mbili · 14 + 14  STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Fibreglass",
+          "sw": "Fibreglass"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "14 + 14  STEP",
+          "sw": "14 + 14  STEP"
+        }
+      }
+    ],
+    "variants": [
+      "IDSL14-FRP"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "fibreglass",
+    "groups": [
+      "steps",
+      "fibreglass"
+    ],
+    "configuration": "14 + 14  STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "awaiting-exact-model-verification",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "stl10",
+    "name": "STL10",
+    "brand": "Minara",
+    "category": "stick-aluminium",
+    "generation": "2026 supplier reference",
+    "images": [],
+    "summary": {
+      "en": "Stick aluminium · 10 STEP",
+      "sw": "Ngazi za alumini za kukunjwa kama fimbo · 10 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Aluminium",
+          "sw": "Alumini"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "10 STEP",
+          "sw": "10 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "STL10"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "aluminium",
+    "groups": [
+      "general"
+    ],
+    "configuration": "10 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "awaiting-exact-model-verification",
+    "codeStatus": "pdf-confirmed"
+  },
+  {
+    "slug": "stl26",
+    "name": "STL26",
+    "brand": "Minara",
+    "category": "stick-aluminium",
+    "generation": "2026 supplier reference",
+    "images": [],
+    "summary": {
+      "en": "Stick aluminium · 2x6 STEP",
+      "sw": "Ngazi za alumini za kukunjwa kama fimbo · 2x6 STEP"
+    },
+    "specs": [
+      {
+        "label": {
+          "en": "Material",
+          "sw": "Nyenzo"
+        },
+        "value": {
+          "en": "Aluminium",
+          "sw": "Alumini"
+        }
+      },
+      {
+        "label": {
+          "en": "Supplier configuration",
+          "sw": "Mpangilio wa msambazaji"
+        },
+        "value": {
+          "en": "2x6 STEP",
+          "sw": "2x6 STEP"
+        }
+      }
+    ],
+    "variants": [
+      "STL26"
+    ],
+    "source": "Supplier 2026 reference, page 1",
+    "documents": [],
+    "related": [],
+    "price": null,
+    "availability": "Confirm on quotation",
+    "material": "aluminium",
+    "groups": [
+      "general"
+    ],
+    "configuration": "2x6 STEP",
+    "publicationState": "reference",
+    "specificationStatus": "configuration-verified",
+    "imageStatus": "awaiting-exact-model-verification",
+    "codeStatus": "pdf-confirmed"
+  }
+]

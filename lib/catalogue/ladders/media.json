@@ -1,0 +1,398 @@
+{
+  "FFL410": {
+    "src": "/images/ladders/ffl410.webp",
+    "alt": "Fundi FFL410 (4 x 10 STEP)",
+    "width": 1089,
+    "height": 1600
+  },
+  "FFL48-FRP": {
+    "src": "/images/ladders/ffl48-frp.webp",
+    "alt": "Fundi FFL48-FRP (4 x 8 STEP) (RED)",
+    "width": 1400,
+    "height": 1400
+  },
+  "FFL46-FRP": {
+    "src": "/images/ladders/ffl46-frp.webp",
+    "alt": "Fundi FFL46-FRP (4 x 6 STEP) (RED)",
+    "width": 1400,
+    "height": 1400
+  },
+  "FFL45-FRP": {
+    "src": "/images/ladders/ffl45-frp.webp",
+    "alt": "Fundi FFL45-FRP (4 x 5 STEP) (RED)",
+    "width": 1400,
+    "height": 1400
+  },
+  "MEL220-FRP": {
+    "src": "/images/ladders/mel220-frp.webp",
+    "alt": "Marangi MEL220-FRP ( 2 x 20 STEP )",
+    "width": 296,
+    "height": 1140
+  },
+  "MEL216-FRP": {
+    "src": "/images/ladders/mel216-frp.webp",
+    "alt": "Marangi MEL216-FRP ( 2 x 16 STEP )",
+    "width": 1060,
+    "height": 1146
+  },
+  "MEL212-FRP": {
+    "src": "/images/ladders/mel212-frp.webp",
+    "alt": "Marangi MEL212-FRP ( 2 x 12 STEP )",
+    "width": 916,
+    "height": 922
+  },
+  "MEL210-FRP": {
+    "src": "/images/ladders/mel210-frp.webp",
+    "alt": "Marangi MEL210-FRP ( 2 x 10 STEP )",
+    "width": 916,
+    "height": 918
+  },
+  "MEL28-FRP": {
+    "src": "/images/ladders/mel28-frp.webp",
+    "alt": "Marangi MEL28-FRP ( 2 x 8 STEP )",
+    "width": 918,
+    "height": 924
+  },
+  "MEL316": {
+    "src": "/images/ladders/mel316.webp",
+    "alt": "Marangi MEL316 ( 3 x 16 STEP )",
+    "width": 916,
+    "height": 924
+  },
+  "MEL314": {
+    "src": "/images/ladders/mel314.webp",
+    "alt": "Marangi MEL314 ( 3 x 14 STEP )",
+    "width": 920,
+    "height": 920
+  },
+  "MEL312": {
+    "src": "/images/ladders/mel312.webp",
+    "alt": "Marangi MEL312 ( 3 x 12 STEP )",
+    "width": 920,
+    "height": 922
+  },
+  "MEL310": {
+    "src": "/images/ladders/mel310.webp",
+    "alt": "Marangi MEL310 ( 3 x 10 STEP )",
+    "width": 922,
+    "height": 926
+  },
+  "MEL39": {
+    "src": "/images/ladders/mel39.webp",
+    "alt": "Marangi MEL39 ( 3 x 9 STEP )",
+    "width": 922,
+    "height": 928
+  },
+  "MEL37": {
+    "src": "/images/ladders/mel37.webp",
+    "alt": "Marangi MEL37 ( 3 x 7 STEP )",
+    "width": 922,
+    "height": 916
+  },
+  "MEL220": {
+    "src": "/images/ladders/mel220.webp",
+    "alt": "Marangi MEL220 ( 2 x 20 STEP )",
+    "width": 1068,
+    "height": 1068
+  },
+  "MEL218": {
+    "src": "/images/ladders/mel218.webp",
+    "alt": "Marangi MEL218 ( 2 x 18 STEP )",
+    "width": 1090,
+    "height": 1246
+  },
+  "MEL216": {
+    "src": "/images/ladders/mel216.webp",
+    "alt": "Marangi MEL216 ( 2 x 16 STEP )",
+    "width": 1130,
+    "height": 1138
+  },
+  "MEL214": {
+    "src": "/images/ladders/mel214.webp",
+    "alt": "Marangi MEL214 ( 2 x 14 STEP )",
+    "width": 916,
+    "height": 918
+  },
+  "MEL212": {
+    "src": "/images/ladders/mel212.webp",
+    "alt": "Marangi MEL212 ( 2 x 12 STEP )",
+    "width": 912,
+    "height": 918
+  },
+  "MEL210": {
+    "src": "/images/ladders/mel210.webp",
+    "alt": "Marangi MEL210 ( 2 x 10 STEP )",
+    "width": 908,
+    "height": 918
+  },
+  "FFL44-FRP": {
+    "src": "/images/ladders/ffl44-frp.webp",
+    "alt": "Fundi FFL44-FRP (4 x 4 STEP) (RED)",
+    "width": 934,
+    "height": 924
+  },
+  "FFL43-FRP": {
+    "src": "/images/ladders/ffl43-frp.webp",
+    "alt": "Fundi FFL43-FRP (4 x 3 STEP) (RED)",
+    "width": 918,
+    "height": 920
+  },
+  "FFL29": {
+    "src": "/images/ladders/ffl29.webp",
+    "alt": "Fundi FFL29 (2 x 9 STEP)",
+    "width": 916,
+    "height": 918
+  },
+  "MEL28": {
+    "src": "/images/ladders/mel28.webp",
+    "alt": "Marangi MEL28 ( 2 x 8 STEP )",
+    "width": 1013,
+    "height": 1600
+  },
+  "MEL26": {
+    "src": "/images/ladders/mel26.webp",
+    "alt": "Marangi MEL26 ( 2 x 6 STEP )",
+    "width": 1134,
+    "height": 1600
+  },
+  "IDSL14": {
+    "src": "/images/ladders/idsl14.webp",
+    "alt": "Imara IDSL14 ( 14 + 14 STEP )",
+    "width": 1400,
+    "height": 1400
+  },
+  "IDSL10": {
+    "src": "/images/ladders/idsl10.webp",
+    "alt": "Imara IDSL10 ( 10 + 10 STEP )",
+    "width": 1400,
+    "height": 1400
+  },
+  "IDSL7": {
+    "src": "/images/ladders/idsl7.webp",
+    "alt": "Imara IDSL7 ( 7 + 7 STEP )",
+    "width": 1400,
+    "height": 1400
+  },
+  "IDSL6": {
+    "src": "/images/ladders/idsl6.webp",
+    "alt": "Imara IDSL6 ( 6 + 6 STEP )",
+    "width": 1400,
+    "height": 1400
+  },
+  "IDSL5": {
+    "src": "/images/ladders/idsl5.webp",
+    "alt": "Imara IDSL5 ( 5 + 5 STEP )",
+    "width": 1400,
+    "height": 1400
+  },
+  "IDSL4": {
+    "src": "/images/ladders/idsl4.webp",
+    "alt": "Imara IDSL4 ( 4 + 4 STEP )",
+    "width": 1400,
+    "height": 1400
+  },
+  "IDSL3": {
+    "src": "/images/ladders/idsl3.webp",
+    "alt": "Imara IDSL3 ( 3 + 3 STEP )",
+    "width": 1400,
+    "height": 1400
+  },
+  "IDSL2": {
+    "src": "/images/ladders/idsl2.webp",
+    "alt": "Imara IDSL2 ( 2+ 2 STEP )",
+    "width": 1400,
+    "height": 1400
+  },
+  "IDSL12": {
+    "src": "/images/ladders/idsl12.webp",
+    "alt": "Imara IDSL12 ( 12 + 12 STEP )",
+    "width": 1400,
+    "height": 1400
+  },
+  "ISWL14": {
+    "src": "/images/ladders/iswl14.webp",
+    "alt": "Imara ISWL14 ( 14 STEP )",
+    "width": 762,
+    "height": 1122
+  },
+  "ISWL12": {
+    "src": "/images/ladders/iswl12.webp",
+    "alt": "Imara ISWL12 ( 12 STEP )",
+    "width": 1044,
+    "height": 1128
+  },
+  "ISWL10": {
+    "src": "/images/ladders/iswl10.webp",
+    "alt": "Imara ISWL10 ( 10 STEP )",
+    "width": 1034,
+    "height": 1132
+  },
+  "ISWL8": {
+    "src": "/images/ladders/iswl8.webp",
+    "alt": "Imara ISWL8 ( 8 STEP )",
+    "width": 1056,
+    "height": 1140
+  },
+  "ISWL6": {
+    "src": "/images/ladders/iswl6.webp",
+    "alt": "Imara ISWL6 ( 6 STEP )",
+    "width": 1028,
+    "height": 1138
+  },
+  "SL20": {
+    "src": "/images/ladders/sl20.webp",
+    "alt": "Kazi Kazi SL20 ( 20 STEP )",
+    "width": 1040,
+    "height": 1134
+  },
+  "SL18": {
+    "src": "/images/ladders/sl18.webp",
+    "alt": "Kazi Kazi SL18 ( 18 STEP )",
+    "width": 1038,
+    "height": 1128
+  },
+  "SL16": {
+    "src": "/images/ladders/sl16.webp",
+    "alt": "Kazi Kazi SL16 ( 16 STEP )",
+    "width": 1026,
+    "height": 1120
+  },
+  "SL14": {
+    "src": "/images/ladders/sl14.webp",
+    "alt": "Kazi Kazi SL14 ( 14 STEP )",
+    "width": 762,
+    "height": 1122
+  },
+  "SL12": {
+    "src": "/images/ladders/sl12.webp",
+    "alt": "Kazi Kazi SL12 ( 12 STEP )",
+    "width": 1058,
+    "height": 1132
+  },
+  "SL10": {
+    "src": "/images/ladders/sl10.webp",
+    "alt": "Kazi Kazi SL10 ( 10 STEP )",
+    "width": 663,
+    "height": 1600
+  },
+  "SL6": {
+    "src": "/images/ladders/sl6.webp",
+    "alt": "Kazi Kazi SL6 ( 6 STEP )",
+    "width": 1065,
+    "height": 1600
+  },
+  "FFL27": {
+    "src": "/images/ladders/ffl27.webp",
+    "alt": "Fundi FFL27 (2 x 7 STEP)",
+    "width": 916,
+    "height": 912
+  },
+  "FFL28": {
+    "src": "/images/ladders/ffl28.webp",
+    "alt": "Fundi FFL28 (2 x 8 STEP)",
+    "width": 1224,
+    "height": 1600
+  },
+  "FFL26": {
+    "src": "/images/ladders/ffl26.webp",
+    "alt": "Fundi FFL26 (2 x 6 STEP)",
+    "width": 1397,
+    "height": 1600
+  },
+  "FFL210": {
+    "src": "/images/ladders/ffl210.webp",
+    "alt": "Fundi FFL210 (2 x 10 STEP)",
+    "width": 1275,
+    "height": 1600
+  },
+  "FFL49": {
+    "src": "/images/ladders/ffl49.webp",
+    "alt": "Fundi FFL49 (4 x 9 STEP)",
+    "width": 1089,
+    "height": 1600
+  },
+  "FFL48": {
+    "src": "/images/ladders/ffl48.webp",
+    "alt": "Fundi FFL48 (4 x 8 STEP)",
+    "width": 1089,
+    "height": 1600
+  },
+  "FFL47": {
+    "src": "/images/ladders/ffl47.webp",
+    "alt": "Fundi FFL47 (4 x 7 STEP)",
+    "width": 1089,
+    "height": 1600
+  },
+  "FFL46": {
+    "src": "/images/ladders/ffl46.webp",
+    "alt": "Fundi FFL46 (4 x 6 STEP)",
+    "width": 1065,
+    "height": 1600
+  },
+  "FFL45": {
+    "src": "/images/ladders/ffl45.webp",
+    "alt": "Fundi FFL45 (4 x 5 STEP)",
+    "width": 1065,
+    "height": 1600
+  },
+  "FFL43": {
+    "src": "/images/ladders/ffl43.webp",
+    "alt": "Fundi FFL43 (4 x 3 STEP)",
+    "width": 1393,
+    "height": 1600
+  },
+  "FFL42": {
+    "src": "/images/ladders/ffl42.webp",
+    "alt": "Fundi FFL42 (4 x 2 STEP)",
+    "width": 1310,
+    "height": 1600
+  },
+  "NSL9": {
+    "src": "/images/ladders/nsl9.webp",
+    "alt": "Nyumba NSL9 ( 9 STEP )",
+    "width": 948,
+    "height": 1600
+  },
+  "NSL8": {
+    "src": "/images/ladders/nsl8.webp",
+    "alt": "Nyumba NSL8 ( 8 STEP )",
+    "width": 1175,
+    "height": 1600
+  },
+  "NSL7": {
+    "src": "/images/ladders/nsl7.webp",
+    "alt": "Nyumba NSL7 ( 7 STEP )",
+    "width": 1238,
+    "height": 1600
+  },
+  "NSL6": {
+    "src": "/images/ladders/nsl6.webp",
+    "alt": "Nyumba NSL6 ( 6 STEP )",
+    "width": 1058,
+    "height": 1288
+  },
+  "NSL5": {
+    "src": "/images/ladders/nsl5.webp",
+    "alt": "Nyumba NSL5 ( 5 STEP )",
+    "width": 1217,
+    "height": 1600
+  },
+  "NSL4": {
+    "src": "/images/ladders/nsl4.webp",
+    "alt": "Nyumba NSL4 ( 4 STEP )",
+    "width": 1139,
+    "height": 1600
+  },
+  "NSL3": {
+    "src": "/images/ladders/nsl3.webp",
+    "alt": "Nyumba NSL3 ( 3 STEP )",
+    "width": 1217,
+    "height": 1600
+  },
+  "NSL10": {
+    "src": "/images/ladders/nsl10.webp",
+    "alt": "Nyumba NSL10 ( 10 STEP )",
+    "width": 948,
+    "height": 1600
+  }
+}

@@ -124,20 +124,20 @@ export default async function Page({ params, searchParams }: Props) {
             <p className="bm-blog-source">
               <a href={a.source} rel="noopener noreferrer" target="_blank">
                 {sw
-                  ? "Rejea ya vifaa kutoka kwa mtengenezaji"
-                  : "Manufacturer equipment reference"}{" "}
+                  ? a.service === "ladders" ? "Mwongozo wa matumizi ya ngazi" : "Rejea ya vifaa kutoka kwa mtengenezaji"
+                  : a.service === "ladders" ? "Ladder use guidance" : "Manufacturer equipment reference"}{" "}
                 ↗
               </a>
             </p>
             <nav aria-label={sw ? "Endelea kusoma" : "Continue exploring"}>
-              <a href={`/services/${a.service}?lang=${lang}`}>
-                {sw ? "Huduma na suluhisho" : "Explore the service"} ↗
+              <a href={a.service === "ladders" ? `/equipment/ladders?lang=${lang}` : `/services/${a.service}?lang=${lang}`}>
+                {a.service === "ladders" ? (sw ? "Ngazi na vifaa vya kufikia juu" : "Ladders & access equipment") : (sw ? "Huduma na suluhisho" : "Explore the service")} ↗
               </a>
               {" · "}
               <a
-                href={a.service === "power-backup" ? `/services/power-backup?lang=${lang}#equipment` : a.service === "solar-panel-systems" ? `/services/solar-panel-systems?lang=${lang}#equipment` : a.service === "generators" ? `/services/generators?lang=${lang}#equipment` : `/catalogue/${a.service === "hikvision" ? "hikvision" : "zkteco"}?lang=${lang}`}
+                href={a.service === "ladders" ? `/catalogue/ladders?lang=${lang}` : a.service === "power-backup" ? `/services/power-backup?lang=${lang}#equipment` : a.service === "solar-panel-systems" ? `/services/solar-panel-systems?lang=${lang}#equipment` : a.service === "generators" ? `/services/generators?lang=${lang}#equipment` : `/catalogue/${a.service === "hikvision" ? "hikvision" : "zkteco"}?lang=${lang}`}
               >
-                {a.service === "power-backup"
+                {a.service === "ladders" ? (sw ? "Katalogi ya ngazi" : "Ladder catalogue") : a.service === "power-backup"
                   ? sw ? "Vifaa vya UPS na backup" : "UPS & backup equipment"
                   : a.service === "solar-panel-systems"
                   ? sw ? "Vifaa vya sola na mifumo mseto" : "Solar & hybrid equipment"

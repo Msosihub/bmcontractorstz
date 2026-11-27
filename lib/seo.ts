@@ -29,6 +29,7 @@ export const publicPages: Record<
       "Fahamu huduma za BM Contractors za usalama, mitandao, nishati ya jua na umeme wa akiba Tanzania.",
     ],
   },
+  "/equipment/ladders": {en:["Professional Ladders & Access Equipment", "Explore aluminium, fibreglass and steel ladder families with BM Contractors Tanzania."],sw:["Ngazi na Vifaa vya Kufikia Juu", "Chunguza ngazi za alumini, fibreglass na chuma Tanzania."]},
   "/products": {
     en: [
       "Products & Equipment",

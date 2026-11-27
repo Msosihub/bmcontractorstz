@@ -1,0 +1,200 @@
+[
+  {
+    "slug": "folding-aluminium",
+    "brand": "Fundi",
+    "title": {
+      "en": "Folding aluminium",
+      "sw": "Ngazi za alumini za kukunja"
+    },
+    "material": "aluminium",
+    "groups": [
+      "folding"
+    ]
+  },
+  {
+    "slug": "folding-fibreglass",
+    "brand": "Fundi",
+    "title": {
+      "en": "Folding fibreglass",
+      "sw": "Ngazi za fibreglass za kukunja"
+    },
+    "material": "fibreglass",
+    "groups": [
+      "folding",
+      "fibreglass"
+    ]
+  },
+  {
+    "slug": "extension-aluminium",
+    "brand": "Marangi",
+    "title": {
+      "en": "Two-section extension aluminium",
+      "sw": "Ngazi za alumini za kurefusha, sehemu mbili"
+    },
+    "material": "aluminium",
+    "groups": [
+      "extension"
+    ]
+  },
+  {
+    "slug": "triple-extension-aluminium",
+    "brand": "Marangi",
+    "title": {
+      "en": "Three-section extension aluminium",
+      "sw": "Ngazi za alumini za kurefusha, sehemu tatu"
+    },
+    "material": "aluminium",
+    "groups": [
+      "extension"
+    ]
+  },
+  {
+    "slug": "extension-fibreglass",
+    "brand": "Marangi",
+    "title": {
+      "en": "Extension fibreglass",
+      "sw": "Ngazi za fibreglass za kurefusha"
+    },
+    "material": "fibreglass",
+    "groups": [
+      "extension",
+      "fibreglass"
+    ]
+  },
+  {
+    "slug": "dual-step-aluminium",
+    "brand": "Imara",
+    "title": {
+      "en": "Dual-step aluminium",
+      "sw": "Ngazi za alumini za kupandia pande mbili"
+    },
+    "material": "aluminium",
+    "groups": [
+      "steps"
+    ]
+  },
+  {
+    "slug": "dual-step-fibreglass",
+    "brand": "Imara",
+    "title": {
+      "en": "Dual-step fibreglass",
+      "sw": "Ngazi za fibreglass za kupandia pande mbili"
+    },
+    "material": "fibreglass",
+    "groups": [
+      "steps",
+      "fibreglass"
+    ]
+  },
+  {
+    "slug": "single-step-fibreglass",
+    "brand": "Imara",
+    "title": {
+      "en": "Single-step fibreglass",
+      "sw": "Ngazi za fibreglass za kupandia upande mmoja"
+    },
+    "material": "fibreglass",
+    "groups": [
+      "steps",
+      "fibreglass"
+    ]
+  },
+  {
+    "slug": "single-wide-aluminium",
+    "brand": "Imara",
+    "title": {
+      "en": "Single-wide aluminium",
+      "sw": "Ngazi pana za alumini"
+    },
+    "material": "aluminium",
+    "groups": [
+      "general"
+    ]
+  },
+  {
+    "slug": "nyumba-step-aluminium",
+    "brand": "Nyumba",
+    "title": {
+      "en": "Step aluminium",
+      "sw": "Ngazi za hatua za alumini"
+    },
+    "material": "aluminium",
+    "groups": [
+      "steps",
+      "general"
+    ]
+  },
+  {
+    "slug": "telescopic-single-steel",
+    "brand": "Minara",
+    "title": {
+      "en": "Telescopic single steel",
+      "sw": "Ngazi za chuma za kurefusha, upande mmoja"
+    },
+    "material": "steel",
+    "groups": [
+      "telescopic"
+    ]
+  },
+  {
+    "slug": "telescopic-double-steel",
+    "brand": "Minara",
+    "title": {
+      "en": "Telescopic double steel",
+      "sw": "Ngazi za chuma za kurefusha, pande mbili"
+    },
+    "material": "steel",
+    "groups": [
+      "telescopic"
+    ]
+  },
+  {
+    "slug": "household-steel",
+    "brand": "Minara",
+    "title": {
+      "en": "Household steel",
+      "sw": "Ngazi za chuma za nyumbani"
+    },
+    "material": "steel",
+    "groups": [
+      "general",
+      "steps"
+    ]
+  },
+  {
+    "slug": "little-ndovu-aluminium",
+    "brand": "Little Ndovu",
+    "title": {
+      "en": "Little Ndovu aluminium",
+      "sw": "Ngazi za alumini Little Ndovu"
+    },
+    "material": "aluminium",
+    "groups": [
+      "folding"
+    ]
+  },
+  {
+    "slug": "kazi-kazi-aluminium",
+    "brand": "Kazi Kazi",
+    "title": {
+      "en": "Kazi Kazi single aluminium",
+      "sw": "Ngazi za alumini Kazi Kazi"
+    },
+    "material": "aluminium",
+    "groups": [
+      "general"
+    ]
+  },
+  {
+    "slug": "stick-aluminium",
+    "brand": "Minara",
+    "title": {
+      "en": "Stick aluminium",
+      "sw": "Ngazi za alumini za kukunjwa kama fimbo"
+    },
+    "material": "aluminium",
+    "groups": [
+      "general"
+    ]
+  }
+]
