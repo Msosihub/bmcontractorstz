@@ -1,3 +1,5 @@
+> Follow-up audit: see [RENDER-AUDIT-REVIEW.md](RENDER-AUDIT-REVIEW.md). Ten renders and catalogue introductory content were subsequently corrected; the earlier review below describes checkpoint 985dc01.
+
 # Realistic ladder model renders — local review, 27 November 2026
 
 This replaces the previous 44 configuration drawings with individually generated photorealistic studio renders. All 118 authoritative records now have a visual: 74 unchanged supplier-labelled model photographs and 44 unique reference-based renders. No new model photograph has been authenticated. Product records, source status, quotations and publication status remain unchanged; supplier originals and full specifications remain outstanding.

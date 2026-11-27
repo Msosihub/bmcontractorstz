@@ -141,15 +141,16 @@
       "family": "telescopic-single-steel",
       "material": "steel",
       "configuration": "2.7m - 7 STEP",
-      "prompt": "Use case: sketch-to-render. Make a completely PHOTOREALISTIC high-resolution catalogue product image for TSL7, 2.7m - 7 STEP. Image 1 is the AUTHORITATIVE rung-count geometry jig: retain every numbered tread ONE FOR ONE at the same relative spacing, without adding or removing treads. Numbers are construction annotations and MUST NOT appear in the output. Image 2 is the real construction/material/style reference only; DO NOT copy its step count. Exactly SEVEN orange steps, one for each numbered bar in Image 1. Black nested steel tubes, orange ribs/collars/buttons, black feet. Full straight extended ladder. Replace schematic lines with real manufactured material, engineered joints, metal reflections, realistic depth and smooth grounded shadows. Premium long-lens studio photography on seamless warm off-white, complete product, all feet visible. NO drawing, vector look, outlines, cartoon, numbers, words, logos, watermarks or fake certification. Do not add horizontal bars that look like extra steps. Count the treads from the numbered structural guide before finishing.",
+      "prompt": "Use case: precise-object-edit. Edit image 1, the existing seven-step TSL7 studio render. Image 2 is the actual telescopic family construction reference. Correct ONLY the top rail geometry: shorten both long black tube projections above the seventh/top orange rung so each tube ends immediately above that rung's collar, with a small black cap, like the family photo. Retain EXACTLY SEVEN orange rectangular rungs, seven paired black sliding collars with small release buttons, graduated nested black coated STEEL round tubes, black rubber feet, straight aligned engineered connections. Do not add or delete any rung or add an eighth top bar. Preserve the existing full-product frontal studio pose, warm ivory background, excellent realistic metal finish, highlights, grounded shadow and complete uncropped feet. Make the ladder fill the vertical composition tastefully after correcting the excess top tubes. No words, numbers, brand, logo, markings or certification. This is a precise geometry correction, not a redesign.",
       "reference": [
-        "docs/commercial/ladders/render-reference-inputs/e77f55d40a84ca3d.png",
+        "docs/commercial/ladders/render-reference-inputs/70bd000763992437.png",
         "public/images/ladders/catalogue/tsl6.webp"
       ],
       "original": "docs/commercial/ladders/render-originals/tsl7.png",
       "review": {
         "accepted": true,
-        "front": 7
+        "front": 7,
+        "mechanicalReview": "Removed excess tubes above top rung; visible graduated black tubes and orange rungs retained"
       }
     },
     {
@@ -408,19 +409,16 @@
       "family": "little-ndovu-aluminium",
       "material": "aluminium",
       "configuration": "4 x 3 STEP",
-      "prompt": "Use case: product-mockup, precise product-reference adaptation. Create ONE photorealistic high-resolution studio catalogue product render of the requested ladder, using the supplied real family photograph as the visual reference for construction, hardware, rail shape, materials and finish. Change the specified rung/step count and scale the physical ladder appropriately; do not merely stretch or duplicate the reference. Premium commercial equipment photography, crisp real metal and fibreglass textures, realistic joints and feet, physically plausible perspective. One complete ladder, all feet and top visible, centered with generous clearance, portrait composition, seamless very light warm ivory studio background, soft grounded contact shadow, long-lens three-quarter product view, every specified step clearly separated and countable. No people, typography, model labels, logos, watermarks, fake certification markings, props, collage, diagram, illustration or line drawing. This is a conceptual product render, not a verified exact supplier photo. Critical: check the specified step count before finalizing.\nRequested LNL43, 4 x 3 STEP. Little Ndovu four-section articulated aluminium ladder, 4 sections with exactly 3 silver metal rungs in EACH section, 12 rungs total. Preserve the real photograph's low M-shaped accordion display: four distinct hinged ladder panels linked consecutively in a single continuous zigzag M, each panel has 3 clearly countable rungs. NOT two independent ladders. Correct metal circular locking hinges at three panel joins, black rubber feet at the two outer ends. Clean brushed aluminium, realistic joints. Three-quarter front view showing all four panels and each of their 3 rungs.",
+      "prompt": "Use case: precise-object-edit. Correct the attached compact nested aluminium A-frame ladder. It currently has FOUR horizontal climbing treads on each face, but this LNL43 model must have EXACTLY THREE visible tread rows on each face in the low nested pose. Remove the lowest/fourth tread on BOTH front and rear and shorten the lower rail/leg lengths to restore natural compact three-step proportions and even spacing. Keep only THREE horizontal treads on the front and THREE on the rear, not four, not a separate fourth top bar. Rear overlapping sections remain aligned behind those three rows. Also simplify blue adjustment hardware: remove the multiple decorative blue knobs from each rung end; keep just one small genuine-looking blue lock-pin control on each outer rail at the sliding-frame junction, four controls total, not on every rung. Retain nested silver aluminium channels, apex hinge pair, FOUR blue capped rubber feet, realistic structural rivets, all treads correctly joined to rails, studio photo realism, warm ivory and soft shadow. Whole product uncropped. No words/logos. Count exactly three front and three rear treads before completing.",
       "reference": [
-        "public/images/ladders/catalogue/lnl44.webp"
+        "docs/commercial/ladders/render-reference-inputs/ad4c9f75a9f0d93b.png"
       ],
       "original": "docs/commercial/ladders/render-originals/lnl43.png",
       "review": {
         "accepted": true,
-        "sectionCounts": [
-          3,
-          3,
-          3,
-          3
-        ]
+        "front": 3,
+        "rear": 3,
+        "pose": "Compact nested A-frame based on primary PDF examples; overlaid inner frame rows aligned/occluded, exact fittings unverified"
       }
     },
     {
@@ -429,19 +427,17 @@
       "family": "little-ndovu-aluminium",
       "material": "aluminium",
       "configuration": "4 x 4 STEP",
-      "prompt": "Use case: product-mockup, precise product-reference adaptation. Create ONE photorealistic high-resolution studio catalogue product render of the requested ladder, using the supplied real family photograph as the visual reference for construction, hardware, rail shape, materials and finish. Change the specified rung/step count and scale the physical ladder appropriately; do not merely stretch or duplicate the reference. Premium commercial equipment photography, crisp real metal and fibreglass textures, realistic joints and feet, physically plausible perspective. One complete ladder, all feet and top visible, centered with generous clearance, portrait composition, seamless very light warm ivory studio background, soft grounded contact shadow, long-lens three-quarter product view, every specified step clearly separated and countable. No people, typography, model labels, logos, watermarks, fake certification markings, props, collage, diagram, illustration or line drawing. This is a conceptual product render, not a verified exact supplier photo. Critical: check the specified step count before finalizing.\nRequested LNL44, 4 x 4 STEP. Little Ndovu four-section articulated aluminium ladder, 4 sections with exactly 4 silver metal rungs in EACH section, 16 rungs total. Preserve the real photograph's low M-shaped accordion display: four distinct hinged ladder panels linked consecutively in a single continuous zigzag M, each panel has 4 clearly countable rungs. NOT two independent ladders. Correct metal circular locking hinges at three panel joins, black rubber feet at the two outer ends. Clean brushed aluminium, realistic joints. Three-quarter front view showing all four panels and each of their 4 rungs.",
+      "prompt": "Use case: product-mockup. Make a premium photorealistic studio product render of LITTLE NDOVU LNL44, four aluminium sections with 4 rungs per section. The two small attached photos extracted from the PRIMARY supplier PDF control the shape and blue/silver finish: a single conventional compact A-FRAME articulated multipurpose ladder, NOT two separate ladders, NOT a zigzag M-shaped arrangement, NOT a central hinge resting on the floor. Show the four-section construction in its LOW compact nested A-frame position: two overlapping telescoping rung frames on the climbing face, two overlapping rung frames on the rear face; inner and outer rung rows aligned at this nested height. Exactly 4 visible horizontal tread rows on EACH face, with the second overlaid section's 4 rows directly behind rather than extra rows. Clearly show doubled/nested aluminium rails and sensible outer sliding frame guides, silver apex pivot locks, small BLUE height-lock knobs and BLUE rubber shoe accents as the PDF reference. Two complete parallel climbing faces hinged at the apex, four stable legs with all four feet on one flat studio floor, realistic riveted aluminium engineering and ribbed silver rungs. No long center-floor hinge or unsupported platform. No top platform masquerading as another step. Entire product visible, gentle front three-quarter view so both faces' rows can be counted; warm ivory seamless backdrop, soft shadows, fine brushed metal texture, believable physical joints, high-resolution real studio photographic look. Do not copy pixelation from tiny source images. No text, model labels, logo, watermark, dimensions or certifications. This is a reference-based visualisation, not a technical drawing.",
       "reference": [
-        "public/images/ladders/catalogue/lnl44.webp"
+        "docs/commercial/ladders/render-reference-inputs/pdf-032-21a070a228b1.png",
+        "docs/commercial/ladders/render-reference-inputs/pdf-034-c2de29ec3c10.png"
       ],
       "original": "docs/commercial/ladders/render-originals/lnl44.png",
       "review": {
         "accepted": true,
-        "sectionCounts": [
-          4,
-          4,
-          4,
-          4
-        ]
+        "front": 4,
+        "rear": 4,
+        "pose": "Compact nested A-frame based on primary PDF examples; overlaid inner frame rows aligned/occluded, exact fittings unverified"
       }
     },
     {
@@ -450,19 +446,17 @@
       "family": "little-ndovu-aluminium",
       "material": "aluminium",
       "configuration": "4 x 5 STEP",
-      "prompt": "Use case: product-mockup, precise product-reference adaptation. Create ONE photorealistic high-resolution studio catalogue product render of the requested ladder, using the supplied real family photograph as the visual reference for construction, hardware, rail shape, materials and finish. Change the specified rung/step count and scale the physical ladder appropriately; do not merely stretch or duplicate the reference. Premium commercial equipment photography, crisp real metal and fibreglass textures, realistic joints and feet, physically plausible perspective. One complete ladder, all feet and top visible, centered with generous clearance, portrait composition, seamless very light warm ivory studio background, soft grounded contact shadow, long-lens three-quarter product view, every specified step clearly separated and countable. No people, typography, model labels, logos, watermarks, fake certification markings, props, collage, diagram, illustration or line drawing. This is a conceptual product render, not a verified exact supplier photo. Critical: check the specified step count before finalizing.\nRequested LNL45, 4 x 5 STEP. Little Ndovu FOUR-section articulated aluminium ladder: exactly 5 silver metal rungs in EACH of FOUR consecutive hinged panels, 20 total. Realistic low M-shaped continuous zigzag display as the reference, single connected ladder, NOT two separate A-frames. Clearly visible locking joints between panels; silver aluminium stiles, ribbed rungs, black feet. Re-space and lengthen each panel to hold EXACTLY 5 rungs, not the reference's four. Show all four panels unobscured in an almost frontal three-quarter view; no extra crossbars that could be mistaken for a step.",
+      "prompt": "Use case: product-mockup. Make a premium photorealistic studio product render of LITTLE NDOVU LNL45, four aluminium sections with 5 rungs per section. The two small attached photos extracted from the PRIMARY supplier PDF control the shape and blue/silver finish: a single conventional compact A-FRAME articulated multipurpose ladder, NOT two separate ladders, NOT a zigzag M-shaped arrangement, NOT a central hinge resting on the floor. Show the four-section construction in its LOW compact nested A-frame position: two overlapping telescoping rung frames on the climbing face, two overlapping rung frames on the rear face; inner and outer rung rows aligned at this nested height. Exactly 5 visible horizontal tread rows on EACH face, with the second overlaid section's 5 rows directly behind rather than extra rows. Clearly show doubled/nested aluminium rails and sensible outer sliding frame guides, silver apex pivot locks, small BLUE height-lock knobs and BLUE rubber shoe accents as the PDF reference. Two complete parallel climbing faces hinged at the apex, four stable legs with all four feet on one flat studio floor, realistic riveted aluminium engineering and ribbed silver rungs. No long center-floor hinge or unsupported platform. No top platform masquerading as another step. Entire product visible, gentle front three-quarter view so both faces' rows can be counted; warm ivory seamless backdrop, soft shadows, fine brushed metal texture, believable physical joints, high-resolution real studio photographic look. Do not copy pixelation from tiny source images. No text, model labels, logo, watermark, dimensions or certifications. This is a reference-based visualisation, not a technical drawing.",
       "reference": [
-        "public/images/ladders/catalogue/lnl44.webp"
+        "docs/commercial/ladders/render-reference-inputs/pdf-032-21a070a228b1.png",
+        "docs/commercial/ladders/render-reference-inputs/pdf-034-c2de29ec3c10.png"
       ],
       "original": "docs/commercial/ladders/render-originals/lnl45.png",
       "review": {
         "accepted": true,
-        "sectionCounts": [
-          5,
-          5,
-          5,
-          5
-        ]
+        "front": 5,
+        "rear": 5,
+        "pose": "Compact nested A-frame based on primary PDF examples; overlaid inner frame rows aligned/occluded, exact fittings unverified"
       }
     },
     {
@@ -471,20 +465,17 @@
       "family": "little-ndovu-aluminium",
       "material": "aluminium",
       "configuration": "4 x 6 STEP",
-      "prompt": "Use case: sketch-to-render. Make a completely PHOTOREALISTIC high-resolution catalogue product image for LNL46, 4 x 6 STEP. Image 1 is the AUTHORITATIVE rung-count geometry jig: retain every numbered tread ONE FOR ONE at the same relative spacing, without adding or removing treads. Numbers are construction annotations and MUST NOT appear in the output. Image 2 is the real construction/material/style reference only; DO NOT copy its step count. FOUR connected zigzag M-shaped aluminium panels, each exactly SIX rungs. All four sets of six from Image 1 must survive one-for-one in the realistic result. Silver extrusions, real circular locking hinges at panel joins, black feet; one continuous ladder. Replace schematic lines with real manufactured material, engineered joints, metal reflections, realistic depth and smooth grounded shadows. Premium long-lens studio photography on seamless warm off-white, complete product, all feet visible. NO drawing, vector look, outlines, cartoon, numbers, words, logos, watermarks or fake certification. Do not add horizontal bars that look like extra steps. Count the treads from the numbered structural guide before finishing.",
+      "prompt": "Use case: product-mockup. Make a premium photorealistic studio product render of LITTLE NDOVU LNL46, four aluminium sections with 6 rungs per section. The two small attached photos extracted from the PRIMARY supplier PDF control the shape and blue/silver finish: a single conventional compact A-FRAME articulated multipurpose ladder, NOT two separate ladders, NOT a zigzag M-shaped arrangement, NOT a central hinge resting on the floor. Show the four-section construction in its LOW compact nested A-frame position: two overlapping telescoping rung frames on the climbing face, two overlapping rung frames on the rear face; inner and outer rung rows aligned at this nested height. Exactly 6 visible horizontal tread rows on EACH face, with the second overlaid section's 6 rows directly behind rather than extra rows. Clearly show doubled/nested aluminium rails and sensible outer sliding frame guides, silver apex pivot locks, small BLUE height-lock knobs and BLUE rubber shoe accents as the PDF reference. Two complete parallel climbing faces hinged at the apex, four stable legs with all four feet on one flat studio floor, realistic riveted aluminium engineering and ribbed silver rungs. No long center-floor hinge or unsupported platform. No top platform masquerading as another step. Entire product visible, gentle front three-quarter view so both faces' rows can be counted; warm ivory seamless backdrop, soft shadows, fine brushed metal texture, believable physical joints, high-resolution real studio photographic look. Do not copy pixelation from tiny source images. No text, model labels, logo, watermark, dimensions or certifications. This is a reference-based visualisation, not a technical drawing.",
       "reference": [
-        "docs/commercial/ladders/render-reference-inputs/9f315e9bc326c096.png",
-        "public/images/ladders/catalogue/lnl44.webp"
+        "docs/commercial/ladders/render-reference-inputs/pdf-032-21a070a228b1.png",
+        "docs/commercial/ladders/render-reference-inputs/pdf-034-c2de29ec3c10.png"
       ],
       "original": "docs/commercial/ladders/render-originals/lnl46.png",
       "review": {
         "accepted": true,
-        "sectionCounts": [
-          6,
-          6,
-          6,
-          6
-        ]
+        "front": 6,
+        "rear": 6,
+        "pose": "Compact nested A-frame based on primary PDF examples; overlaid inner frame rows aligned/occluded, exact fittings unverified"
       }
     },
     {
@@ -493,16 +484,17 @@
       "family": "extension-fibreglass",
       "material": "fibreglass",
       "configuration": "2 x 14 STEP",
-      "prompt": "Use case: sketch-to-render. Create one PHOTOREALISTIC high-resolution catalogue product render for MEL214-FRP, 2 x 14 STEP. IMPORTANT POSE CHANGE: display the two-section ladder CLOSED FLAT FOR STORAGE, viewed almost directly from the FRONT, not opened into an A-frame and not extended. Image 1 fixes the EXACT 14 visible horizontal climbing RUNG ROWS. Turn these 14 bars one-for-one into realistic ribbed metal treads. Do NOT add a horizontal top frame bar or another rung. Two sections lie neatly directly behind each other, each with the same 14-rung structure; use a tiny depth offset only, not a side-by-side pair. Image 2 supplies construction/material details, never its step count. Red fiberglass stiles, silver D-profile aluminium rungs, real extension ladder slide hooks, rope, black caps and rubber feet; two nested closed sections. Exactly 14 visible climbing rung rows from top to bottom, no collapsed telescopic bundles. Seamless warm ivory backdrop, full product centered with every endpoint visible, long-lens studio lighting, realistic clean metal/material textures and gentle shadow. No drawing/vector/outline, people, text, numbers, logo, watermark or certification labels.",
+      "prompt": "Use case: precise-object-edit. Correct image 1, MEL214-FRP two-section fiberglass extension ladder, using image 2 as actual family construction reference. Keep EXACTLY 14 evenly spaced visible silver D-shaped rung rows on the front ladder section, as image 1 already has. Keep two nested closed sections, red FIBREGLASS side rails, silver ribbed aluminum rungs, black end caps. The correction is mechanical realism: DELETE the invented central black handles and floating stacked pulley brackets. Use only ONE small simple rope pulley mounted behind the top rung of the BASE section, a yellow rope routed neatly in the REAR plane rather than running over front tread surfaces, and TWO opposed gravity rung-lock brackets near the SIDE RAILS (left/right), consistent with image 2. No arbitrary fittings in the middle of the climbing path. Show slight three-quarter depth so both nested rail planes can be distinguished, rear rung rows aligned directly behind front rows. Real pivoting metal foot shoes with dark rubber soles at the bottom, realistic bolts and rear sliding guides. Entire full-length ladder and both feet visible, premium photorealistic studio catalogue image on seamless warm ivory, grounded subtle shadow, realistic red composite texture and metal, no drawing/vector look. Do not add any front rung, do not obscure front counts with accessories, no words/logos/watermarks/certification. Preserve exact visible 14-row front count, then check all rungs connect to both rails.",
       "reference": [
-        "docs/commercial/ladders/render-reference-inputs/2a13705646290aa9.png",
+        "docs/commercial/ladders/render-reference-inputs/8590dfede8081d21.png",
         "public/images/ladders/mel212-frp.webp"
       ],
       "original": "docs/commercial/ladders/render-originals/mel214-frp.png",
       "review": {
         "accepted": true,
         "visibleRows": 14,
-        "pose": "Two extension sections nested closed; rear aligned/occluded"
+        "pose": "Two sections nested closed; rear rows aligned/occluded",
+        "mechanicalReview": "Simplified rear rope route, one top pulley, paired side rung locks, pivoting foot shoes; exact fittings unverified"
       }
     },
     {
@@ -511,16 +503,17 @@
       "family": "extension-fibreglass",
       "material": "fibreglass",
       "configuration": "2 x 16 STEP",
-      "prompt": "Use case: sketch-to-render. Build a fully realistic studio catalogue render of a CLOSED NESTED TWO-SECTION FIBERGLASS EXTENSION LADDER, model configuration 2 x 16 STEP. Image 1 is the authoritative numbered template: SIXTEEN visible rung rows. Image 2 is the identical construction style with FOURTEEN rungs. LENGTHEN the red fiberglass stiles and ADD EXACTLY TWO silver D-profile rungs to the fourteen in Image 2, for a final SIXTEEN visible horizontal climbing rungs. Both closed sections align directly behind each other; retain the real depth, sliding hooks and rope. All sixteen rung rows from the numbered geometry guide must be present one-for-one. Do not add or omit a row. Preserve red fiberglass rails, silver aluminium rungs, black caps, rubber/metal feet and realistic pulleys, but no printed labels. Frontal full-length product photo, all endpoints visible, warm ivory seamless studio, subtle contact shadow, high-quality real metal/fiberglass surfaces. No drawing, line art, numbers, words or logos.",
+      "prompt": "Use case: precise-object-edit. Correct image 1, MEL216-FRP two-section fiberglass extension ladder, using image 2 as actual family construction reference. Keep EXACTLY 16 evenly spaced visible silver D-shaped rung rows on the front ladder section, as image 1 already has. Keep two nested closed sections, red FIBREGLASS side rails, silver ribbed aluminum rungs, black end caps. The correction is mechanical realism: DELETE the invented central black handles and floating stacked pulley brackets. Use only ONE small simple rope pulley mounted behind the top rung of the BASE section, a yellow rope routed neatly in the REAR plane rather than running over front tread surfaces, and TWO opposed gravity rung-lock brackets near the SIDE RAILS (left/right), consistent with image 2. No arbitrary fittings in the middle of the climbing path. Show slight three-quarter depth so both nested rail planes can be distinguished, rear rung rows aligned directly behind front rows. Real pivoting metal foot shoes with dark rubber soles at the bottom, realistic bolts and rear sliding guides. Entire full-length ladder and both feet visible, premium photorealistic studio catalogue image on seamless warm ivory, grounded subtle shadow, realistic red composite texture and metal, no drawing/vector look. Do not add any front rung, do not obscure front counts with accessories, no words/logos/watermarks/certification. Preserve exact visible 16-row front count, then check all rungs connect to both rails.",
       "reference": [
-        "docs/commercial/ladders/render-reference-inputs/60e0e7e0743c4914.png",
-        "docs/commercial/ladders/render-reference-inputs/8590dfede8081d21.png"
+        "docs/commercial/ladders/render-reference-inputs/43179f134692bae5.png",
+        "public/images/ladders/mel212-frp.webp"
       ],
       "original": "docs/commercial/ladders/render-originals/mel216-frp.png",
       "review": {
         "accepted": true,
         "visibleRows": 16,
-        "pose": "Two extension sections nested closed; rear aligned/occluded"
+        "pose": "Two sections nested closed; rear rows aligned/occluded",
+        "mechanicalReview": "Simplified rear rope route, one top pulley, paired side rung locks, pivoting foot shoes; exact fittings unverified"
       }
     },
     {
@@ -693,14 +686,16 @@
       "family": "stick-aluminium",
       "material": "aluminium",
       "configuration": "6 STEP",
-      "prompt": "Use case: product-mockup, precise product-reference adaptation. Create ONE photorealistic high-resolution studio catalogue product render of the requested ladder, using the supplied real family photograph as the visual reference for construction, hardware, rail shape, materials and finish. Change the specified rung/step count and scale the physical ladder appropriately; do not merely stretch or duplicate the reference. Premium commercial equipment photography, crisp real metal and fibreglass textures, realistic joints and feet, physically plausible perspective. One complete ladder, all feet and top visible, centered with generous clearance, portrait composition, seamless very light warm ivory studio background, soft grounded contact shadow, long-lens three-quarter product view, every specified step clearly separated and countable. No people, typography, model labels, logos, watermarks, fake certification markings, props, collage, diagram, illustration or line drawing. This is a conceptual product render, not a verified exact supplier photo. Critical: check the specified step count before finalizing.\nRequested STL6, 6 STEP. A SINGLE straight, non-telescoping aluminium ladder with exactly 6 individual climbing rungs between two silver aluminium side rails. NOT A-frame, not a double ladder, not folding 2x6. The stick family reference gives extrusion/hinge detail only; the requested STL6 is 6 STEP single ladder. Show all 6 rungs countable in a nearly frontal full-length slightly oblique studio view. Brushed silver aluminium, black rubber caps, physically realistic rails. ",
+      "prompt": "Use case: precise-object-edit. Correct image 1's generic fixed ladder into a realistic SINGLE STICK ALUMINIUM ladder STL6 using image 2, the primary supplier PDF product photo, as the mechanism/style reference. Preserve EXACTLY 6 evenly spaced climbing rung rows. SINGLE straight ladder, not an A-frame and not a double-section extension ladder. Slim silver U-channel aluminium rails with small actual pivot-pin hinges at both ends of every ribbed aluminium folding rung so the rungs can articulate and collapse between the channels. Remove the arbitrary black square holes along the rails in image 1. Add the modest RED side locking levers shown in image 2 at the mid-height rail mechanism; do not invent extra black rungs. Keep a plausible lightweight straight open configuration, all 6 rungs genuinely attached to both rails, consistent paired mechanisms and straight parallel rails. Retain discreet black protective feet and small endcaps, full-length uncropped product, very slight lean, premium warm ivory studio background, fine realistic metal reflections and crisp machining detail. Rungs remain fully open horizontal, not partly collapsed or broken. No text, logos, watermark, arrows or technical annotations. Mechanism inspired by supplied reference, not a certification or exact-engineering claim.",
       "reference": [
-        "public/images/ladders/catalogue/stl26.webp"
+        "docs/commercial/ladders/render-reference-inputs/22da9d87f498258b.png",
+        "docs/commercial/ladders/render-reference-inputs/pdf-044-405b3ec827cb.png"
       ],
       "original": "docs/commercial/ladders/render-originals/stl6.png",
       "review": {
         "accepted": true,
-        "front": 6
+        "front": 6,
+        "mechanicalReview": "Aluminium hinged-rung channels and modest red side locks based on primary PDF; exact mechanism unverified"
       }
     },
     {
@@ -726,14 +721,16 @@
       "family": "stick-aluminium",
       "material": "aluminium",
       "configuration": "8 STEP",
-      "prompt": "Use case: product-mockup, precise product-reference adaptation. Create ONE photorealistic high-resolution studio catalogue product render of the requested ladder, using the supplied real family photograph as the visual reference for construction, hardware, rail shape, materials and finish. Change the specified rung/step count and scale the physical ladder appropriately; do not merely stretch or duplicate the reference. Premium commercial equipment photography, crisp real metal and fibreglass textures, realistic joints and feet, physically plausible perspective. One complete ladder, all feet and top visible, centered with generous clearance, portrait composition, seamless very light warm ivory studio background, soft grounded contact shadow, long-lens three-quarter product view, every specified step clearly separated and countable. No people, typography, model labels, logos, watermarks, fake certification markings, props, collage, diagram, illustration or line drawing. This is a conceptual product render, not a verified exact supplier photo. Critical: check the specified step count before finalizing.\nRequested STL8, 8 STEP. A SINGLE straight, non-telescoping aluminium ladder with exactly 8 individual climbing rungs between two silver aluminium side rails. NOT A-frame, not a double ladder, not folding 2x6. The stick family reference gives extrusion/hinge detail only; the requested STL8 is 8 STEP single ladder. Show all 8 rungs countable in a nearly frontal full-length slightly oblique studio view. Brushed silver aluminium, black rubber caps, physically realistic rails. ",
+      "prompt": "Use case: precise-object-edit. Correct image 1's generic fixed ladder into a realistic SINGLE STICK ALUMINIUM ladder STL8 using image 2, the primary supplier PDF product photo, as the mechanism/style reference. Preserve EXACTLY 8 evenly spaced climbing rung rows. SINGLE straight ladder, not an A-frame and not a double-section extension ladder. Slim silver U-channel aluminium rails with small actual pivot-pin hinges at both ends of every ribbed aluminium folding rung so the rungs can articulate and collapse between the channels. Remove the arbitrary black square holes along the rails in image 1. Add the modest RED side locking levers shown in image 2 at the mid-height rail mechanism; do not invent extra black rungs. Keep a plausible lightweight straight open configuration, all 8 rungs genuinely attached to both rails, consistent paired mechanisms and straight parallel rails. Retain discreet black protective feet and small endcaps, full-length uncropped product, very slight lean, premium warm ivory studio background, fine realistic metal reflections and crisp machining detail. Rungs remain fully open horizontal, not partly collapsed or broken. No text, logos, watermark, arrows or technical annotations. Mechanism inspired by supplied reference, not a certification or exact-engineering claim.",
       "reference": [
-        "public/images/ladders/catalogue/stl26.webp"
+        "docs/commercial/ladders/render-reference-inputs/fb90fc945a34efb8.png",
+        "docs/commercial/ladders/render-reference-inputs/pdf-044-405b3ec827cb.png"
       ],
       "original": "docs/commercial/ladders/render-originals/stl8.png",
       "review": {
         "accepted": true,
-        "front": 8
+        "front": 8,
+        "mechanicalReview": "Aluminium hinged-rung channels and modest red side locks based on primary PDF; exact mechanism unverified"
       }
     },
     {
@@ -759,14 +756,16 @@
       "family": "stick-aluminium",
       "material": "aluminium",
       "configuration": "10 STEP",
-      "prompt": "Use case: precise-object-edit. Photorealistic product catalogue correction for STL10, 10 STEP. Create a SINGLE straight non-telescoping silver ALUMINIUM ladder with EXACTLY TEN visible ribbed metal rungs between two realistic extruded stiles. No A-frame. Black rubber feet and top caps. Portrait studio photo with all ten rungs separately visible, no extra end bars. Change ONLY the specified tread count and corresponding rail length/spacing as needed. Preserve the reference's real material, lighting, warm ivory studio background, camera, metallic textures, plausible feet and hinges. This is a realistic product render, NEVER a drawing or diagram. No text/logo/labels. Check the final count carefully, independently on both sides where applicable.",
+      "prompt": "Use case: precise-object-edit. Correct image 1's generic fixed ladder into a realistic SINGLE STICK ALUMINIUM ladder STL10 using image 2, the primary supplier PDF product photo, as the mechanism/style reference. Preserve EXACTLY 10 evenly spaced climbing rung rows. SINGLE straight ladder, not an A-frame and not a double-section extension ladder. Slim silver U-channel aluminium rails with small actual pivot-pin hinges at both ends of every ribbed aluminium folding rung so the rungs can articulate and collapse between the channels. Remove the arbitrary black square holes along the rails in image 1. Add the modest RED side locking levers shown in image 2 at the mid-height rail mechanism; do not invent extra black rungs. Keep a plausible lightweight straight open configuration, all 10 rungs genuinely attached to both rails, consistent paired mechanisms and straight parallel rails. Retain discreet black protective feet and small endcaps, full-length uncropped product, very slight lean, premium warm ivory studio background, fine realistic metal reflections and crisp machining detail. Rungs remain fully open horizontal, not partly collapsed or broken. No text, logos, watermark, arrows or technical annotations. Mechanism inspired by supplied reference, not a certification or exact-engineering claim.",
       "reference": [
-        "public/images/ladders/catalogue/stl26.webp"
+        "docs/commercial/ladders/render-reference-inputs/25f92e3cd77ef52d.png",
+        "docs/commercial/ladders/render-reference-inputs/pdf-044-405b3ec827cb.png"
       ],
       "original": "docs/commercial/ladders/render-originals/stl10.png",
       "review": {
         "accepted": true,
-        "front": 10
+        "front": 10,
+        "mechanicalReview": "Aluminium hinged-rung channels and modest red side locks based on primary PDF; exact mechanism unverified"
       }
     }
   ]

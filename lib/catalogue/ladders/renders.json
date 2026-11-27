@@ -158,11 +158,12 @@
     "photoVerified": false,
     "review": {
       "accepted": true,
-      "front": 7
+      "front": 7,
+      "mechanicalReview": "Removed excess tubes above top rung; visible graduated black tubes and orange rungs retained"
     },
-    "sha256": "69d69e785b73b628d08aa9b5102062008735b7eacf13c6f6ab5bbb9fc38c61a8",
-    "smallSHA256": "b8b780d1e634e416d2d30f3a58ebf4f95aeac2e5c6a3b4e6be6dceaafe95c08b",
-    "originalSHA256": "70bd000763992437de18589650a3e5268859a387e2565af3a3ba8782d2a71a5a",
+    "sha256": "597d466bf9644532f3055d08041f71d19175f424d2eb0d32eafa5f236c6d7973",
+    "smallSHA256": "4122fdcbb183c6ea55d47ee46ea76d50640ab7bfbf6caa6155eb6a7f2460f230",
+    "originalSHA256": "c3a09863a6623e797046f527da1421da98e180c013aee5cbcd25029e5e435bd4",
     "promptSet": "docs/commercial/ladders/REALISTIC-RENDER-PROMPTS.json"
   },
   "TSL9": {
@@ -469,23 +470,20 @@
     "photoVerified": false,
     "review": {
       "accepted": true,
-      "sectionCounts": [
-        3,
-        3,
-        3,
-        3
-      ]
+      "front": 3,
+      "rear": 3,
+      "pose": "Compact nested A-frame based on primary PDF examples; overlaid inner frame rows aligned/occluded, exact fittings unverified"
     },
-    "sha256": "d0259d37a539f80353fb3f1675565ec56d345c43c13115685258e333cce49ff4",
-    "smallSHA256": "c6e074b43463db3ea398c2b5ba624ede6f8ceb0c7367f6878e3cd602f5009e81",
-    "originalSHA256": "3f36834bfecf9ba5fcd1a9a64833ab3abad8e4581879cdc5e4cea62b5957650d",
+    "sha256": "bd8b7813b2d1ef9a709f09ac0220770a8dfb5b3d1134ee00edf520bb191f2ed9",
+    "smallSHA256": "2eb861380adfc6c0b98fd13018b9c7a4708469d1e1480212c4fb1261fb12ab04",
+    "originalSHA256": "c27582e76e61ea488bc35f536232d84fa173264e5586c8ff500b11cb3c4dd26c",
     "promptSet": "docs/commercial/ladders/REALISTIC-RENDER-PROMPTS.json"
   },
   "LNL44": {
     "src": "/images/ladders/renders/lnl44.webp",
     "small": "/images/ladders/renders/lnl44-480.webp",
-    "width": 1199,
-    "height": 1312,
+    "width": 1024,
+    "height": 1536,
     "smallWidth": 480,
     "configuration": "4 x 4 STEP",
     "material": "aluminium",
@@ -493,23 +491,20 @@
     "photoVerified": false,
     "review": {
       "accepted": true,
-      "sectionCounts": [
-        4,
-        4,
-        4,
-        4
-      ]
+      "front": 4,
+      "rear": 4,
+      "pose": "Compact nested A-frame based on primary PDF examples; overlaid inner frame rows aligned/occluded, exact fittings unverified"
     },
-    "sha256": "c1b76816741a9cfc2e2829fbc3863e9b74b8dbdf43499f168d25794714d2767e",
-    "smallSHA256": "05ad14d643b7994f7f25c8541ccc02ca1754071a8cef4f622a2e9fae4143c746",
-    "originalSHA256": "d0d7a8bc2bb1615d7b4ae497c7b2589b23045b645a901f480be7293fcfbcc1f1",
+    "sha256": "22bd6b5460085ce607d884acd6df8669482bb2ef3aa1ff31ec129d3592fe44d1",
+    "smallSHA256": "86bb06b04aa5757da67b0aa6aca01adf144fed829b04605efe6ec6c23faf982f",
+    "originalSHA256": "1872f4e7daf99f7fc34dafbe020db0a949e7ef8145d990444a51aee62e7a7d34",
     "promptSet": "docs/commercial/ladders/REALISTIC-RENDER-PROMPTS.json"
   },
   "LNL45": {
     "src": "/images/ladders/renders/lnl45.webp",
     "small": "/images/ladders/renders/lnl45-480.webp",
-    "width": 1199,
-    "height": 1312,
+    "width": 1024,
+    "height": 1536,
     "smallWidth": 480,
     "configuration": "4 x 5 STEP",
     "material": "aluminium",
@@ -517,23 +512,20 @@
     "photoVerified": false,
     "review": {
       "accepted": true,
-      "sectionCounts": [
-        5,
-        5,
-        5,
-        5
-      ]
+      "front": 5,
+      "rear": 5,
+      "pose": "Compact nested A-frame based on primary PDF examples; overlaid inner frame rows aligned/occluded, exact fittings unverified"
     },
-    "sha256": "970af657532d309914557e7acefe00b1a0713733ac916f879657f53fd16585c7",
-    "smallSHA256": "9761f81883358a898fc365a090dd2ea66c4efd78b736fc6012f87784b528eede",
-    "originalSHA256": "605217cca8925eebbaac28e5dbd963ed8029c506285a0123ebfa2eba3c6c6678",
+    "sha256": "d092bff5850a7c044586c8f244d7981da79290da3afe81530713aa594bc8f253",
+    "smallSHA256": "16717ecda83470d3f7e07f0a6d703fdeeb5a78748466a2d75e71280c8d776352",
+    "originalSHA256": "5b41f10f80d6c9a5a14b0a7d93d12be7900d446c88550635e48680132265dcfc",
     "promptSet": "docs/commercial/ladders/REALISTIC-RENDER-PROMPTS.json"
   },
   "LNL46": {
     "src": "/images/ladders/renders/lnl46.webp",
     "small": "/images/ladders/renders/lnl46-480.webp",
-    "width": 1024,
-    "height": 1536,
+    "width": 1199,
+    "height": 1312,
     "smallWidth": 480,
     "configuration": "4 x 6 STEP",
     "material": "aluminium",
@@ -541,16 +533,13 @@
     "photoVerified": false,
     "review": {
       "accepted": true,
-      "sectionCounts": [
-        6,
-        6,
-        6,
-        6
-      ]
+      "front": 6,
+      "rear": 6,
+      "pose": "Compact nested A-frame based on primary PDF examples; overlaid inner frame rows aligned/occluded, exact fittings unverified"
     },
-    "sha256": "25a1c95f174439ef9040680defac09f56254ab22a50c1ad843d24fe83694bed3",
-    "smallSHA256": "039f0d1500e7ca3d32706abd40cbafac8d49d1eca29d8eccf8eb0a0e60a1b4cf",
-    "originalSHA256": "adcf4f40c2edc082cb6e50fd93cc32fe479f72a3be79211bac578dde1f90262c",
+    "sha256": "fa35f8165114d8dd68dff89a44118c44e7ee9a7435f1a64350dcfa14e2854e8d",
+    "smallSHA256": "a94446266de122a668e64bf78b9488ad8401e36adbdecbb063070f1b8726d3bb",
+    "originalSHA256": "30b42b9243bd4f880b37a1827a3640e7276be83d06ed67af96d561c5e536a527",
     "promptSet": "docs/commercial/ladders/REALISTIC-RENDER-PROMPTS.json"
   },
   "MEL214-FRP": {
@@ -566,11 +555,12 @@
     "review": {
       "accepted": true,
       "visibleRows": 14,
-      "pose": "Two extension sections nested closed; rear aligned/occluded"
+      "pose": "Two sections nested closed; rear rows aligned/occluded",
+      "mechanicalReview": "Simplified rear rope route, one top pulley, paired side rung locks, pivoting foot shoes; exact fittings unverified"
     },
-    "sha256": "2756444c6e49f93704219c78cdab7602e3c254f6db31a7f668fb32eb8cac511f",
-    "smallSHA256": "f92fd13f6fd681b2b443bd73426f4605675dc130a98ef096c8f3fe5918be8003",
-    "originalSHA256": "8590dfede8081d21f2e8886a8b2ec41f23c4110c35fb161f941aa2abe238af29",
+    "sha256": "4533cef1e7a6af5c66746a11132f01f2748d91ca6a3aac9a980f085e001ab765",
+    "smallSHA256": "1e8b9208c309b153dadba561c4b883808e2ead0cb18e6b99abfbc8ca7f149079",
+    "originalSHA256": "e6ed9bae406e329a1c8b0667ce492a2b6bea3f1a460cd6d50744409383723768",
     "promptSet": "docs/commercial/ladders/REALISTIC-RENDER-PROMPTS.json"
   },
   "MEL216-FRP": {
@@ -586,11 +576,12 @@
     "review": {
       "accepted": true,
       "visibleRows": 16,
-      "pose": "Two extension sections nested closed; rear aligned/occluded"
+      "pose": "Two sections nested closed; rear rows aligned/occluded",
+      "mechanicalReview": "Simplified rear rope route, one top pulley, paired side rung locks, pivoting foot shoes; exact fittings unverified"
     },
-    "sha256": "a8c735aa772a651a9e788af13370af4f47e815996bb5d7151627da09b3b59977",
-    "smallSHA256": "9e0002efea687214146df76a5b982a8a54e411b483d832d42c755db17604e88a",
-    "originalSHA256": "43179f134692bae554149c0cce99d9128a7be1bd184ba8323bd789e7a7db09c2",
+    "sha256": "8dbe1b8f0a3a391ecbbd93cda989eb0ec4e9f271beb534363961dbef8d0163db",
+    "smallSHA256": "2f77e249d3c59cb5962a74cc12d3865e8c8aaa290d218298ee554d25f459d0ad",
+    "originalSHA256": "fffafce15d80961aa7f2ee499efdb66ded855c98992fcbb3ff8577bb0ca11e42",
     "promptSet": "docs/commercial/ladders/REALISTIC-RENDER-PROMPTS.json"
   },
   "ISL5-FRP": {
@@ -799,11 +790,12 @@
     "photoVerified": false,
     "review": {
       "accepted": true,
-      "front": 6
+      "front": 6,
+      "mechanicalReview": "Aluminium hinged-rung channels and modest red side locks based on primary PDF; exact mechanism unverified"
     },
-    "sha256": "1f40fec658ce118d2caf36e47eb0e9ab7f36a8cb02f521eb1d53740e4aa8f50b",
-    "smallSHA256": "778c9549bc48d7346570804696fda6a8390b96b3550e3b7f7093098b5ecfb7f1",
-    "originalSHA256": "22da9d87f498258b0b8a2a7456d3cf8a3ebbb241ee9821ab0d044df9c68968fb",
+    "sha256": "443e26fc7165010208e0a1c6994199cfda94ae159bdf1906040c4f54f932b97b",
+    "smallSHA256": "74c9e7b5d8ed3408425341c1cd9fc92255442f215732bf76ce0c9c25d520a3c7",
+    "originalSHA256": "7aff3075ae246b173fc2c16e199a13c8b6544fee819b471ebb121821259238f2",
     "promptSet": "docs/commercial/ladders/REALISTIC-RENDER-PROMPTS.json"
   },
   "IDSL12-FRP": {
@@ -838,11 +830,12 @@
     "photoVerified": false,
     "review": {
       "accepted": true,
-      "front": 8
+      "front": 8,
+      "mechanicalReview": "Aluminium hinged-rung channels and modest red side locks based on primary PDF; exact mechanism unverified"
     },
-    "sha256": "4e087078201a6dd03ad25773b5cc8c865c1b1377646b208c38c33a7a74ff4efa",
-    "smallSHA256": "7e07063e9d95d1f0ee67dcb87cb497eb02833d67c7ac492ca1432d1b1b4356f8",
-    "originalSHA256": "fb90fc945a34efb85fdb7e998d1c9edc1c8640e98a326e066e6f632affde2103",
+    "sha256": "4f782aba63c6e9ae8616e5bd078e04b61aedc55efe051ca5e953c99c1b301ce2",
+    "smallSHA256": "b77daf0ca3e8e0b5446e1c9ba9aee300c14f3c4861f8b701fa816a0143c0ec82",
+    "originalSHA256": "de1380339625b68943763532c6b5cbcee142fdc6f829af3a953c118660b5492c",
     "promptSet": "docs/commercial/ladders/REALISTIC-RENDER-PROMPTS.json"
   },
   "IDSL14-FRP": {
@@ -877,11 +870,12 @@
     "photoVerified": false,
     "review": {
       "accepted": true,
-      "front": 10
+      "front": 10,
+      "mechanicalReview": "Aluminium hinged-rung channels and modest red side locks based on primary PDF; exact mechanism unverified"
     },
-    "sha256": "467316dd8c2f9421a0a1ab0472f3efceab681aa5da16604f1315ab879dffb2b1",
-    "smallSHA256": "9f6a5a10c7ba56f5a04a2d36b37a066d925c319afd04c4544e99a8515bf4ef2b",
-    "originalSHA256": "25f92e3cd77ef52d14980aabf6a44e423130477542f92326ce8dcab2ce411fb2",
+    "sha256": "6e80e1a72dae52addd135a5b08481f7dbe1bc0a1ad480be3b4e7229ec3cefad2",
+    "smallSHA256": "dc3239b69fefb5966cf74cccd7a27f08547cb6211da84dd7b8033925ee6fe191",
+    "originalSHA256": "6ccb53a03c12fcc209793a1f5e004e7b4dd1fb86b28e6b67dec639fb6eddb23f",
     "promptSet": "docs/commercial/ladders/REALISTIC-RENDER-PROMPTS.json"
   }
 }

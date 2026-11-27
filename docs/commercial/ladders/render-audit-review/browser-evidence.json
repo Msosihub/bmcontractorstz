@@ -1,0 +1,356 @@
+{
+  "decodedRenderPages": [
+    {
+      "count": "44 matching model references · Page 1 / 4",
+      "images": [
+        {
+          "loaded": true,
+          "model": "FFL46-FRP · 4 x 6 STEP · Reference-based model render",
+          "src": "http://127.0.0.1:3078/images/ladders/renders/ffl46-frp-480.webp"
+        },
+        {
+          "loaded": true,
+          "model": "FFL47-FRP · 4 x 7 STEP · Reference-based model render",
+          "src": "http://127.0.0.1:3078/images/ladders/renders/ffl47-frp-480.webp"
+        },
+        {
+          "loaded": true,
+          "model": "FFL48-FRP · 4 x 8 STEP · Reference-based model render",
+          "src": "http://127.0.0.1:3078/images/ladders/renders/ffl48-frp-480.webp"
+        },
+        {
+          "loaded": true,
+          "model": "FFL210 · 2 x 10 STEP · Reference-based model render",
+          "src": "http://127.0.0.1:3078/images/ladders/renders/ffl210-480.webp"
+        },
+        {
+          "loaded": true,
+          "model": "FFL212 · 2 x 12 STEP · Reference-based model render",
+          "src": "http://127.0.0.1:3078/images/ladders/renders/ffl212-480.webp"
+        },
+        {
+          "loaded": true,
+          "model": "FFL214 · 2 x 14 STEP · Reference-based model render",
+          "src": "http://127.0.0.1:3078/images/ladders/renders/ffl214-480.webp"
+        },
+        {
+          "loaded": true,
+          "model": "TSL6 · 2.3m - 6 STEP · Reference-based model render",
+          "src": "http://127.0.0.1:3078/images/ladders/renders/tsl6-480.webp"
+        },
+        {
+          "loaded": true,
+          "model": "TSL7 · 2.7m - 7 STEP · Reference-based model render",
+          "src": "http://127.0.0.1:3078/images/ladders/renders/tsl7-480.webp"
+        },
+        {
+          "loaded": true,
+          "model": "TSL9 · 3.5m - 9 STEP · Reference-based model render",
+          "src": "http://127.0.0.1:3078/images/ladders/renders/tsl9-480.webp"
+        },
+        {
+          "loaded": true,
+          "model": "TSL10 · 3.9m - 10 STEP · Reference-based model render",
+          "src": "http://127.0.0.1:3078/images/ladders/renders/tsl10-480.webp"
+        },
+        {
+          "loaded": true,
+          "model": "TSL11 · 4.3m - 11 STEP · Reference-based model render",
+          "src": "http://127.0.0.1:3078/images/ladders/renders/tsl11-480.webp"
+        },
+        {
+          "loaded": true,
+          "model": "IDSL6 · 6 + 6 STEP · Reference-based model render",
+          "src": "http://127.0.0.1:3078/images/ladders/renders/idsl6-480.webp"
+        }
+      ],
+      "overflow": false,
+      "url": "http://127.0.0.1:3078/catalogue/ladders?lang=en&visual=render&page=1#catalogue-models"
+    },
+    {
+      "count": "44 matching model references · Page 2 / 4",
+      "images": [
+        {
+          "loaded": true,
+          "model": "TSL12 · 4.7m - 12 STEP · Reference-based model render",
+          "src": "http://127.0.0.1:3078/images/ladders/renders/tsl12-480.webp"
+        },
+        {
+          "loaded": true,
+          "model": "IDSL7 · 7 + 7 STEP · Reference-based model render",
+          "src": "http://127.0.0.1:3078/images/ladders/renders/idsl7-480.webp"
+        },
+        {
+          "loaded": true,
+          "model": "TSL13 · 5.1m - 13 STEP · Reference-based model render",
+          "src": "http://127.0.0.1:3078/images/ladders/renders/tsl13-480.webp"
+        },
+        {
+          "loaded": true,
+          "model": "TSL14 · 5.5m - 14 STEP · Reference-based model render",
+          "src": "http://127.0.0.1:3078/images/ladders/renders/tsl14-480.webp"
+        },
+        {
+          "loaded": true,
+          "model": "TSL15 · 5.9m - 15 STEP · Reference-based model render",
+          "src": "http://127.0.0.1:3078/images/ladders/renders/tsl15-480.webp"
+        },
+        {
+          "loaded": true,
+          "model": "TDL5 · 2.1m x 2 (4.2m - 5+5 STEP) · Reference-based model render",
+          "src": "http://127.0.0.1:3078/images/ladders/renders/tdl5-480.webp"
+        },
+        {
+          "loaded": true,
+          "model": "TDL6 · 2.5m x 2 (5.0m - 6+6 STEP) · Reference-based model render",
+          "src": "http://127.0.0.1:3078/images/ladders/renders/tdl6-480.webp"
+        },
+        {
+          "loaded": true,
+          "model": "TDL7 · 2.9m x 2 (5.8m - 7+7 STEP) · Reference-based model render",
+          "src": "http://127.0.0.1:3078/images/ladders/renders/tdl7-480.webp"
+        },
+        {
+          "loaded": true,
+          "model": "TDL8 · 3.3m x 2 (6.6m - 8+8 STEP) · Reference-based model render",
+          "src": "http://127.0.0.1:3078/images/ladders/renders/tdl8-480.webp"
+        },
+        {
+          "loaded": true,
+          "model": "TDL9 · 3.7m x 2 (7.4m - 9+9 STEP) · Reference-based model render",
+          "src": "http://127.0.0.1:3078/images/ladders/renders/tdl9-480.webp"
+        },
+        {
+          "loaded": true,
+          "model": "ISWL14 · 14 STEP · Reference-based model render",
+          "src": "http://127.0.0.1:3078/images/ladders/renders/iswl14-480.webp"
+        },
+        {
+          "loaded": true,
+          "model": "LNL43 · 4 x 3 STEP · Reference-based model render",
+          "src": "http://127.0.0.1:3078/images/ladders/renders/lnl43-480.webp"
+        }
+      ],
+      "overflow": false,
+      "url": "http://127.0.0.1:3078/catalogue/ladders?lang=en&visual=render&page=2#catalogue-models"
+    },
+    {
+      "count": "44 matching model references · Page 3 / 4",
+      "images": [
+        {
+          "loaded": true,
+          "model": "LNL44 · 4 x 4 STEP · Reference-based model render",
+          "src": "http://127.0.0.1:3078/images/ladders/renders/lnl44-480.webp"
+        },
+        {
+          "loaded": true,
+          "model": "LNL45 · 4 x 5 STEP · Reference-based model render",
+          "src": "http://127.0.0.1:3078/images/ladders/renders/lnl45-480.webp"
+        },
+        {
+          "loaded": true,
+          "model": "LNL46 · 4 x 6 STEP · Reference-based model render",
+          "src": "http://127.0.0.1:3078/images/ladders/renders/lnl46-480.webp"
+        },
+        {
+          "loaded": true,
+          "model": "MEL214-FRP · 2 x 14 STEP · Reference-based model render",
+          "src": "http://127.0.0.1:3078/images/ladders/renders/mel214-frp-480.webp"
+        },
+        {
+          "loaded": true,
+          "model": "MEL216-FRP · 2 x 16 STEP · Reference-based model render",
+          "src": "http://127.0.0.1:3078/images/ladders/renders/mel216-frp-480.webp"
+        },
+        {
+          "loaded": true,
+          "model": "ISL5-FRP · 5 STEP · Reference-based model render",
+          "src": "http://127.0.0.1:3078/images/ladders/renders/isl5-frp-480.webp"
+        },
+        {
+          "loaded": true,
+          "model": "ISL6-FRP · 6 STEP · Reference-based model render",
+          "src": "http://127.0.0.1:3078/images/ladders/renders/isl6-frp-480.webp"
+        },
+        {
+          "loaded": true,
+          "model": "ISL7-FRP · 7 STEP · Reference-based model render",
+          "src": "http://127.0.0.1:3078/images/ladders/renders/isl7-frp-480.webp"
+        },
+        {
+          "loaded": true,
+          "model": "ISL8-FRP · 8 STEP · Reference-based model render",
+          "src": "http://127.0.0.1:3078/images/ladders/renders/isl8-frp-480.webp"
+        },
+        {
+          "loaded": true,
+          "model": "ISL10-FRP · 10 STEP · Reference-based model render",
+          "src": "http://127.0.0.1:3078/images/ladders/renders/isl10-frp-480.webp"
+        },
+        {
+          "loaded": true,
+          "model": "ISL12-FRP · 12 STEP · Reference-based model render",
+          "src": "http://127.0.0.1:3078/images/ladders/renders/isl12-frp-480.webp"
+        },
+        {
+          "loaded": true,
+          "model": "IDSL6-FRP · 6 + 6 STEP · Reference-based model render",
+          "src": "http://127.0.0.1:3078/images/ladders/renders/idsl6-frp-480.webp"
+        }
+      ],
+      "overflow": false,
+      "url": "http://127.0.0.1:3078/catalogue/ladders?lang=en&visual=render&page=3#catalogue-models"
+    },
+    {
+      "count": "44 matching model references · Page 4 / 4",
+      "images": [
+        {
+          "loaded": true,
+          "model": "IDSL7-FRP · 7 + 7  STEP · Reference-based model render",
+          "src": "http://127.0.0.1:3078/images/ladders/renders/idsl7-frp-480.webp"
+        },
+        {
+          "loaded": true,
+          "model": "IDSL8-FRP · 8 + 8 STEP · Reference-based model render",
+          "src": "http://127.0.0.1:3078/images/ladders/renders/idsl8-frp-480.webp"
+        },
+        {
+          "loaded": true,
+          "model": "IDSL10-FRP · 10 + 10  STEP · Reference-based model render",
+          "src": "http://127.0.0.1:3078/images/ladders/renders/idsl10-frp-480.webp"
+        },
+        {
+          "loaded": true,
+          "model": "STL6 · 6 STEP · Reference-based model render",
+          "src": "http://127.0.0.1:3078/images/ladders/renders/stl6-480.webp"
+        },
+        {
+          "loaded": true,
+          "model": "IDSL12-FRP · 12 + 12  STEP · Reference-based model render",
+          "src": "http://127.0.0.1:3078/images/ladders/renders/idsl12-frp-480.webp"
+        },
+        {
+          "loaded": true,
+          "model": "STL8 · 8 STEP · Reference-based model render",
+          "src": "http://127.0.0.1:3078/images/ladders/renders/stl8-480.webp"
+        },
+        {
+          "loaded": true,
+          "model": "IDSL14-FRP · 14 + 14  STEP · Reference-based model render",
+          "src": "http://127.0.0.1:3078/images/ladders/renders/idsl14-frp-480.webp"
+        },
+        {
+          "loaded": true,
+          "model": "STL10 · 10 STEP · Reference-based model render",
+          "src": "http://127.0.0.1:3078/images/ladders/renders/stl10-480.webp"
+        }
+      ],
+      "overflow": false,
+      "url": "http://127.0.0.1:3078/catalogue/ladders?lang=en&visual=render&page=4#catalogue-models"
+    }
+  ],
+  "responsive": [
+    {
+      "count": "118 matching model references · Page 1 / 10",
+      "householdFeature": false,
+      "intro": "Home\n/\nEquipment\n/\nLadders & access equipment\n/\nComplete ladder catalogue\n\nLADDERS FOR YOUR WORK\n\nFind your next ladder.\n\nExplore ladders by type, material and step configuration. Compare models, then ask BM for help choosing the right fit for your task.\n\nExplore by ladder type",
+      "lang": "en",
+      "overflow": false,
+      "width": 320
+    },
+    {
+      "count": "118 matching model references · Page 1 / 10",
+      "householdFeature": false,
+      "intro": "Home\n/\nEquipment\n/\nLadders & access equipment\n/\nComplete ladder catalogue\n\nLADDERS FOR YOUR WORK\n\nFind your next ladder.\n\nExplore ladders by type, material and step configuration. Compare models, then ask BM for help choosing the right fit for your task.\n\nExplore by ladder type",
+      "lang": "en",
+      "overflow": false,
+      "width": 375
+    },
+    {
+      "count": "118 matching model references · Page 1 / 10",
+      "householdFeature": false,
+      "intro": "Home\n/\nEquipment\n/\nLadders & access equipment\n/\nComplete ladder catalogue\n\nLADDERS FOR YOUR WORK\n\nFind your next ladder.\n\nExplore ladders by type, material and step configuration. Compare models, then ask BM for help choosing the right fit for your task.\n\nExplore by ladder type",
+      "lang": "en",
+      "overflow": false,
+      "width": 390
+    },
+    {
+      "count": "118 matching model references · Page 1 / 10",
+      "householdFeature": false,
+      "intro": "Home\n/\nEquipment\n/\nLadders & access equipment\n/\nComplete ladder catalogue\n\nLADDERS FOR YOUR WORK\n\nFind your next ladder.\n\nExplore ladders by type, material and step configuration. Compare models, then ask BM for help choosing the right fit for your task.\n\nExplore by ladder type",
+      "lang": "en",
+      "overflow": false,
+      "width": 820
+    },
+    {
+      "count": "118 matching model references · Page 1 / 10",
+      "householdFeature": false,
+      "intro": "Home\n/\nEquipment\n/\nLadders & access equipment\n/\nComplete ladder catalogue\n\nLADDERS FOR YOUR WORK\n\nFind your next ladder.\n\nExplore ladders by type, material and step configuration. Compare models, then ask BM for help choosing the right fit for your task.\n\nExplore by ladder type",
+      "lang": "en",
+      "overflow": false,
+      "width": 1440
+    },
+    {
+      "count": "118 matching model references · Page 1 / 10",
+      "householdFeature": false,
+      "intro": "Home\n/\nEquipment\n/\nLadders & access equipment\n/\nComplete ladder catalogue\n\nLADDERS FOR YOUR WORK\n\nFind your next ladder.\n\nExplore ladders by type, material and step configuration. Compare models, then ask BM for help choosing the right fit for your task.\n\nExplore by ladder type",
+      "lang": "en",
+      "overflow": false,
+      "width": 1920
+    },
+    {
+      "count": "118 modeli zinazolingana · Ukurasa 1 / 10",
+      "householdFeature": false,
+      "intro": "Mwanzo\n/\nVifaa\n/\nNgazi na vifaa vya kufikia juu\n/\nKatalogi kamili ya ngazi\n\nNGAZI KWA KAZI YAKO\n\nPata ngazi inayofaa.\n\nChagua ngazi kwa aina, nyenzo na mpangilio wa hatua. Linganisha modeli, kisha tuombe ushauri kulingana na kazi yako.\n\nRudi kwenye aina za ngazi",
+      "lang": "sw",
+      "overflow": false,
+      "width": 320
+    },
+    {
+      "count": "118 modeli zinazolingana · Ukurasa 1 / 10",
+      "householdFeature": false,
+      "intro": "Mwanzo\n/\nVifaa\n/\nNgazi na vifaa vya kufikia juu\n/\nKatalogi kamili ya ngazi\n\nNGAZI KWA KAZI YAKO\n\nPata ngazi inayofaa.\n\nChagua ngazi kwa aina, nyenzo na mpangilio wa hatua. Linganisha modeli, kisha tuombe ushauri kulingana na kazi yako.\n\nRudi kwenye aina za ngazi",
+      "lang": "sw",
+      "overflow": false,
+      "width": 375
+    },
+    {
+      "count": "118 modeli zinazolingana · Ukurasa 1 / 10",
+      "householdFeature": false,
+      "intro": "Mwanzo\n/\nVifaa\n/\nNgazi na vifaa vya kufikia juu\n/\nKatalogi kamili ya ngazi\n\nNGAZI KWA KAZI YAKO\n\nPata ngazi inayofaa.\n\nChagua ngazi kwa aina, nyenzo na mpangilio wa hatua. Linganisha modeli, kisha tuombe ushauri kulingana na kazi yako.\n\nRudi kwenye aina za ngazi",
+      "lang": "sw",
+      "overflow": false,
+      "width": 390
+    },
+    {
+      "count": "118 modeli zinazolingana · Ukurasa 1 / 10",
+      "householdFeature": false,
+      "intro": "Mwanzo\n/\nVifaa\n/\nNgazi na vifaa vya kufikia juu\n/\nKatalogi kamili ya ngazi\n\nNGAZI KWA KAZI YAKO\n\nPata ngazi inayofaa.\n\nChagua ngazi kwa aina, nyenzo na mpangilio wa hatua. Linganisha modeli, kisha tuombe ushauri kulingana na kazi yako.\n\nRudi kwenye aina za ngazi",
+      "lang": "sw",
+      "overflow": false,
+      "width": 820
+    },
+    {
+      "count": "118 modeli zinazolingana · Ukurasa 1 / 10",
+      "householdFeature": false,
+      "intro": "Mwanzo\n/\nVifaa\n/\nNgazi na vifaa vya kufikia juu\n/\nKatalogi kamili ya ngazi\n\nNGAZI KWA KAZI YAKO\n\nPata ngazi inayofaa.\n\nChagua ngazi kwa aina, nyenzo na mpangilio wa hatua. Linganisha modeli, kisha tuombe ushauri kulingana na kazi yako.\n\nRudi kwenye aina za ngazi",
+      "lang": "sw",
+      "overflow": false,
+      "width": 1440
+    },
+    {
+      "count": "118 modeli zinazolingana · Ukurasa 1 / 10",
+      "householdFeature": false,
+      "intro": "Mwanzo\n/\nVifaa\n/\nNgazi na vifaa vya kufikia juu\n/\nKatalogi kamili ya ngazi\n\nNGAZI KWA KAZI YAKO\n\nPata ngazi inayofaa.\n\nChagua ngazi kwa aina, nyenzo na mpangilio wa hatua. Linganisha modeli, kisha tuombe ushauri kulingana na kazi yako.\n\nRudi kwenye aina za ngazi",
+      "lang": "sw",
+      "overflow": false,
+      "width": 1920
+    }
+  ],
+  "household": {
+    "catalogueFeature": 0,
+    "models": 5,
+    "landingFeature": 1
+  },
+  "modelDetail": "MEL216-FRP SW image loaded, no overflow, equipment/model/language/multiline quotation context retained; no submission"
+}
