@@ -1,3 +1,7 @@
+# Current image completion
+
+All 118 models now have photographs. This supersedes the image-gap counts and telescopic diagram status in the historical milestone below. See [IMAGE-COMPLETION.md](IMAGE-COMPLETION.md) for current coverage, source scope and verification.
+
 # Editorial redesign validation — 27 November 2026
 
 Local story: ladder landing → six broad discovery groups / 16 specific families → filtered catalogue → one authoritative model → existing contextual quotation path.

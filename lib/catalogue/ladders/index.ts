@@ -4,7 +4,7 @@ import media from "./media.json";
 import type { CatalogueProduct, Localized } from "../types";
 import type { Language } from "@/lib/i18n/config";
 import { siteConfig } from "@/data/site";
-export type LadderProduct = CatalogueProduct & { material: string; groups: string[]; configuration: string; publicationState: "reference" | "published"; specificationStatus: string; imageStatus: string; codeStatus: string };
+export type LadderProduct = CatalogueProduct & { material: string; groups: string[]; configuration: string; publicationState: "reference" | "published"; specificationStatus: string; imageStatus: string; imageScope: "model" | "family"; imageReference: string; codeStatus: string };
 /** One authoritative record per PDF model, shared by all discovery routes. No inventory claims. */
 export const ladderProducts = records as LadderProduct[];
 export const ladderFamilies = families;
@@ -16,7 +16,7 @@ export const ladderGroups: {id:string;title:Localized;description:Localized;mode
  {id:"extension",title:{en:"Extension ladders",sw:"Ngazi za kurefusha"},description:{en:"Two & three-section aluminium; fibreglass",sw:"Alumini sehemu mbili na tatu; fibreglass"},model:"MEL39"},
  {id:"fibreglass",title:{en:"Fibreglass ladders",sw:"Ngazi za fibreglass"},description:{en:"Folding, extension, single & dual-step",sw:"Za kukunja, kurefusha, upande mmoja na pande mbili"},model:"FFL48-FRP"},
  {id:"steps",title:{en:"Step & dual-step",sw:"Ngazi za hatua"},description:{en:"Imara, Nyumba & household steel",sw:"Imara, Nyumba na chuma za nyumbani"},model:"IDSL5"},
- {id:"telescopic",title:{en:"Telescopic steel",sw:"Ngazi za chuma za kurefusha"},description:{en:"Single & double telescopic families",sw:"Familia za upande mmoja na pande mbili"},model:""},
+ {id:"telescopic",title:{en:"Telescopic steel",sw:"Ngazi za chuma za kurefusha"},description:{en:"Single & double telescopic families",sw:"Familia za upande mmoja na pande mbili"},model:"TDL5"},
  {id:"general",title:{en:"Household & general purpose",sw:"Ngazi za nyumbani na kazi za kawaida"},description:{en:"Nyumba, single-wide, Kazi Kazi, household & stick",sw:"Nyumba, pana, Kazi Kazi, chuma na za fimbo"},model:"NSL5"},
 ];
 export function ladderUrl(lang:Language, values:Record<string,string> = {}) { return ladderCataloguePath+"?"+new URLSearchParams({lang,...values}); }

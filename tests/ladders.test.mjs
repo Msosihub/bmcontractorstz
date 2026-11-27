@@ -22,7 +22,7 @@ test('all 16 family/material variants are discoverable through broad groups and 
 });
 test('public reference records contain no trade pricing, speculative dimensions or stock claims',()=>{
  for(const p of rows){assert.equal(p.price,null);assert.equal(p.publicationState,'reference');assert.equal(p.specs.length,2);assert(!/KES|KSh|20\.7|30,000|40,000|margin|in stock/i.test(JSON.stringify(p)));}
- for(const p of rows.filter(x=>x.name.startsWith('KKSL'))) {assert.equal(p.codeStatus,'supplier-code-discrepancy');assert.deepEqual(p.images,[]);}
+ for(const p of rows.filter(x=>x.name.startsWith('KKSL'))) {assert.equal(p.codeStatus,'supplier-code-discrepancy');assert.equal(p.images.length,1);}
 });
 test('quotation links use established editable brief, product and equipment-purpose fields',async()=>{
  const {ladderLinks}=await bundle('lib/catalogue/ladders/index.ts');
