@@ -5,3 +5,6 @@
 @media(prefers-reduced-motion:reduce){html:has(.ld-main){scroll-behavior:auto}.ld-main *{animation:none!important;transition:none!important}}
 
 .ld-main .ld-image-caption{font-size:.875rem;line-height:1.55;color:#566b63;background:#eeeee3;padding:10px 16px;margin:0;border-top:1px solid #d7ddd0}.ld-detail-photo{flex-direction:column}.ld-detail-photo img{flex:1;min-height:0}.ld-detail-photo .ld-image-caption{width:100%;max-width:100%;flex:none;margin-top:0}
+
+/* Individual configuration art remains visibly distinct from verified product photos. */
+.ld-illustration-label{margin:0;padding:12px 18px;background:#e7ebde;color:#354e43;font-size:.8rem;line-height:1.6;border-top:1px solid #cbd3c0}.ld-illustration-detail{margin:0;padding:20px 24px;background:#e7ebde;color:#354e43;font-size:.9rem;line-height:1.75}.ld-product-image:has(img[src$=".svg"]) img,.ld-detail-photo:has(img[src$=".svg"]) img{mix-blend-mode:normal;padding:0}

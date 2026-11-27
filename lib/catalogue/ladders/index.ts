@@ -1,6 +1,7 @@
 import records from "./products.json";
 import families from "./families.json";
 import media from "./media.json";
+import illustrations from "./illustrations.json";
 import type { CatalogueProduct, Localized } from "../types";
 import type { Language } from "@/lib/i18n/config";
 import { siteConfig } from "@/data/site";
@@ -10,6 +11,7 @@ export const ladderProducts = records as LadderProduct[];
 export const ladderFamilies = families;
 export const ladderImageCoverage = { matched: ladderProducts.filter(p => p.imageScope === "model" && p.images.length > 0).length, pending: ladderProducts.filter(p => p.imageScope === "pending").length };
 export const ladderMedia = media as Record<string, {src:string;alt:string;width:number;height:number}>;
+export const ladderIllustrations = illustrations as Record<string, {src:string;width:number;height:number;configuration:string;material:string;scope:string;photoVerified:boolean}>;
 export const ladderPath = "/equipment/ladders";
 export const ladderCataloguePath = "/catalogue/ladders";
 export const ladderGroups: {id:string;title:Localized;description:Localized;model:string}[] = [
@@ -26,9 +28,9 @@ export function ladderLinks(lang:Language, product = "") {
  const brief=sw ? "Kazi inayohitaji ngazi:\nNyenzo inayopendekezwa:\nUrefu wa kufikia unaohitajika:\nIdadi:\nEneo la kupeleka:\nNahitaji ushauri kuhusu:" : "Task requiring a ladder:\nPreferred material:\nRequired working reach:\nQuantity:\nDelivery location:\nAdvice needed:";
  return {quote:"/contact?"+new URLSearchParams({lang,purpose:"equipment",subject:sw?"Ngazi na vifaa vya kufikia juu":"Ladders & access equipment",product,brief}),brief,survey:"/request-site-survey?"+new URLSearchParams({lang,service:sw?"Tathmini ya ufikivu na uchaguzi wa ngazi":"Access assessment and ladder selection",product,brief}),whatsapp:"/whatsapp?"+new URLSearchParams({text:(sw?"Habari BM, naomba ushauri na bei ya ngazi. Modeli: ":"Hello BM, please advise and quote for a ladder. Model: ")+product+(sw?". Eneo: ":". Location: ")}),call:"tel:"+siteConfig.sales.raw};
 }
-export function filterLadders(q: {family?:string;group?:string;material?:string;q?:string;status?:string}) {
+export function filterLadders(q: {family?:string;group?:string;material?:string;q?:string;status?:string;visual?:string}) {
  const needle=(q.q||"").trim().toLowerCase().slice(0,100);
- return ladderProducts.filter(p=>(!q.family||p.category===q.family)&&(!q.group||p.groups.includes(q.group))&&(!q.material||p.material===q.material)&&(!q.status||p.publicationState===q.status)&&(!needle||`${p.brand} ${p.name} ${p.configuration} ${p.summary.en} ${p.summary.sw}`.toLowerCase().includes(needle)));
+ return ladderProducts.filter(p=>(!q.family||p.category===q.family)&&(!q.group||p.groups.includes(q.group))&&(!q.material||p.material===q.material)&&(!q.status||p.publicationState===q.status)&&(!q.visual||(q.visual==="photograph"?p.imageScope==="model":q.visual==="illustration"?p.imageScope==="pending":false))&&(!needle||`${p.brand} ${p.name} ${p.configuration} ${p.summary.en} ${p.summary.sw}`.toLowerCase().includes(needle)));
 }
 
-export function normalizeLadderQuery(input: Record<string, unknown>) { return Object.fromEntries(["lang","family","group","material","q","page","status"].map(key=>[key,typeof input[key]==="string"?(input[key] as string).slice(0,100):""])) as Record<string,string>; }
+export function normalizeLadderQuery(input: Record<string, unknown>) { return Object.fromEntries(["lang","family","group","material","q","page","status","visual"].map(key=>[key,typeof input[key]==="string"?(input[key] as string).slice(0,100):""])) as Record<string,string>; }
