@@ -1,56 +1,39 @@
-/** Native radio interaction: the explanation and controls work without JavaScript. */
+import Image from "@/components/media/ReliableLocalImage";
+import { ladderLinks, ladderUrl } from "@/lib/catalogue/ladders";
+
+/** Server-rendered selection advice with native technical disclosures. */
 export function ReachGuide({ sw }: { sw: boolean }) {
-  return (
-    <div className="la-reach-guide">
-      <fieldset>
-        <legend>{sw ? "Angalia mambo matatu" : "Look at the whole task"}</legend>
-        <input type="radio" name="ladder-planning" id="la-task" defaultChecked />
-        <label htmlFor="la-task">{sw ? "Sehemu ya kufikia" : "The reach"}</label>
-        <input type="radio" name="ladder-planning" id="la-load" />
-        <label htmlFor="la-load">{sw ? "Uzito wa jumla" : "The load"}</label>
-        <input type="radio" name="ladder-planning" id="la-ground" />
-        <label htmlFor="la-ground">{sw ? "Mahali pa kusimama" : "The setup"}</label>
-      </fieldset>
-      <div className="la-reach-layout">
-        <svg className="la-reach-scene" viewBox="0 0 760 430" aria-hidden="true">
-          <defs>
-            <linearGradient id="la-wall" x2="0" y2="1"><stop stopColor="#e8e4d5"/><stop offset="1" stopColor="#faf7ed"/></linearGradient>
-            <linearGradient id="la-metal"><stop stopColor="#b7c5c0"/><stop offset=".5" stopColor="#f9fcf6"/><stop offset="1" stopColor="#7d938a"/></linearGradient>
-          </defs>
-          <path d="M45 365V60Q45 35 70 35H680V365" fill="url(#la-wall)" stroke="#bec9bb"/>
-          <path d="M65 366H700L744 415H15Z" fill="#dbe0d4"/>
-          <path d="M540 365V130Q540 95 580 95H630V365" fill="#d0dbd0"/>
-          <path d="M580 95V365M540 220H630" fill="none" stroke="#a7b9ac"/>
-          <path d="M120 365V105H235V365M120 235H235" fill="none" stroke="#b2bfb2" strokeWidth="2"/>
-          <g className="la-reach-ladder" fill="none" stroke="url(#la-metal)" strokeWidth="12" strokeLinejoin="round">
-            <path d="M285 365 355 135 430 365M355 135 393 128 478 365"/>
-            {[175,215,255,295,335].map((y,i)=><path key={y} d={`M${344-i*12} ${y}H${367+i*13}`} strokeWidth="8"/>)}
-            <path d="M315 270 455 270" stroke="#7a9186" strokeWidth="4"/>
-          </g>
-          <path d="M277 367H294M422 367H438M470 367H486" stroke="#2c4b42" strokeWidth="9"/>
-          <g className="la-guide-reach">
-            <path d="M510 362V95M500 95H520M500 362H520" stroke="#b29461" strokeWidth="2" fill="none" strokeDasharray="5 6"/>
-            <circle cx="510" cy="95" r="16" fill="#d9bc88"/>
-            <circle cx="510" cy="95" r="5" fill="#294e43"/>
-            <path d="M526 95H650" stroke="#b29461" strokeWidth="2"/>
-          </g>
-          <g className="la-guide-load">
-            <rect x="146" y="316" width="80" height="48" rx="6" fill="#708b7b"/>
-            <path d="M171 315V305H199V315" fill="none" stroke="#3a5f4d" strokeWidth="5"/>
-            <path d="M155 340H217" stroke="#b8c8b2" strokeWidth="3"/>
-          </g>
-          <g className="la-guide-ground" fill="none" stroke="#5e8f81" strokeWidth="3">
-            <ellipse cx="384" cy="369" rx="133" ry="18"/>
-            <path d="M250 390H515" strokeDasharray="8 7"/>
-          </g>
-        </svg>
-        <div className="la-reach-copy" aria-live="polite">
-          <div className="la-panel la-panel-task"><p className="la-kicker">{sw ? "ANZA NA KAZI" : "START WITH THE TASK"}</p><h3>{sw ? "Unahitaji kufikia wapi?" : "What do you need to reach?"}</h3><p>{sw ? "Tuambie sehemu ya kufanyia kazi. Urefu wa ngazi na urefu wa kufanya kazi ni vitu tofauti; idadi ya hatua pekee haitoshi." : "Describe the point you need to access. Ladder length and working reach are different; step count alone is not enough."}</p></div>
-          <div className="la-panel la-panel-load"><p className="la-kicker">{sw ? "HESABU KILA KITU" : "COUNT EVERYTHING YOU CARRY"}</p><h3>{sw ? "Mtu, zana na vifaa." : "You. Your tools. Your materials."}</h3><p>{sw ? "Linganisha uzito wote na kiwango kilichoandikwa na mtengenezaji kwa modeli husika. Hatukadirii uwezo kwa kuangalia umbo la ngazi." : "Check the combined load against the manufacturer’s marked rating for the exact model. Appearance is not a load rating."}</p></div>
-          <div className="la-panel la-panel-ground"><p className="la-kicker">{sw ? "PANGA MAZINGIRA" : "PLAN THE POSITION"}</p><h3>{sw ? "Msingi imara. Nafasi ya kutosha." : "Firm ground. Room to work."}</h3><p>{sw ? "Hakiki sakafu, kufunga kwa viungio, nafasi, muda wa kazi na usafiri. Kazi fulani zinahitaji jukwaa au njia nyingine ya kufikia juu." : "Consider the floor, locking mechanisms, clearance, task duration and transport. Some tasks need a platform or another access method."}</p></div>
-        </div>
-      </div>
-      <p className="la-caption">{sw ? "Mfano wa kupanga uchaguzi, si maelekezo ya mpangilio au urefu salama. Fuata mwongozo wa modeli." : "A selection concept, not a setup instruction or a safe-height calculation. Follow the model’s instructions."}</p>
+  const lang = sw ? "sw" : "en";
+  const t = (en: string, ki: string) => sw ? ki : en;
+  const criteria = [
+    {
+      title: t("Match the ladder to the task", "Chagua kulingana na kazi"),
+      body: t("Consider the working position, floor, available support and time on the job. A platform or another access method may be more suitable.", "Zingatia mahali pa kufanyia kazi, sakafu, sehemu ya kuegemeza na muda wa kazi. Baadhi ya kazi zinahitaji jukwaa au njia nyingine ya kufikia juu."),
+    },
+    {
+      title: t("Specify the reach and load", "Ainisha urefu wa kufikia na uzito"),
+      body: t("Give the height of the work point and the combined weight of the user, tools and materials. Confirm the exact model’s marked load rating and permitted working position.", "Eleza urefu wa sehemu ya kufanyia kazi na uzito wa mtu, zana na vifaa kwa pamoja. Hakiki kiwango cha kubeba na nafasi ya matumizi iliyoruhusiwa kwa modeli husika."),
+    },
+    {
+      title: t("Choose for the environment", "Chagua kulingana na mazingira"),
+      body: t("Account for electrical hazards, weather, handling and storage. Check the material and manufacturer’s instructions before ordering.", "Zingatia hatari za umeme, hali ya hewa, kubeba na kuhifadhi. Hakiki nyenzo na maelekezo ya mtengenezaji kabla ya kuagiza."),
+    },
+  ];
+  return <div className="la-selection">
+    <figure className="la-selection-photo">
+      <Image src="/images/ladders/selection-maintenance.webp" width={1122} height={1402} sizes="(max-width:760px) 89vw, (max-width:1100px) 580px, 45vw" alt={t("A fully opened red fibreglass step ladder on a clear stone floor in a building-maintenance setting", "Ngazi nyekundu ya hatua ya fibreglass iliyofunguliwa kikamilifu kwenye sakafu tambarare katika mazingira ya matengenezo ya jengo")}/>
+    </figure>
+    <div className="la-selection-copy">
+      <p className="la-kicker">{t("SELECTION & SPECIFICATION", "UCHAGUZI NA VIPIMO")}</p>
+      <h2>{t("Choose the right ladder.", "Chagua ngazi inayofaa.")}<em>{t("For the work ahead.", "Kwa kazi iliyo mbele yako.")}</em></h2>
+      <p className="la-selection-lead">{t("Tell us the task, where you need access and the point you need to reach. We’ll help narrow the ladder type and confirm the model.", "Tueleze kazi, mazingira yake na sehemu unayotaka kufikia. Tutakusaidia kuchagua aina ya ngazi na kuthibitisha modeli inayofaa.")}</p>
+      <div className="la-selection-criteria">{criteria.map((item, index) => <details key={index} open={index === 0}>
+        <summary><span className="la-selection-number" aria-hidden="true">{String(index + 1).padStart(2, "0")}</span>{item.title}</summary>
+        <p>{item.body}</p>
+        {index === 0 && <nav className="la-selection-types" aria-label={t("Compare access types", "Linganisha aina za ngazi")}><a href={ladderUrl(lang, {group:"steps"})}>{t("Step ladders", "Ngazi za hatua")} ↗</a><a href={ladderUrl(lang, {group:"extension"})}>{t("Extension ladders", "Ngazi za kurefusha")} ↗</a></nav>}
+      </details>)}</div>
+      <div className="la-actions"><a className="la-button" href={ladderLinks(lang, t("Ladder selection advice", "Ushauri wa kuchagua ngazi")).quote}>{t("Get selection advice", "Pata ushauri wa kuchagua")}</a><a className="la-link" href={ladderUrl(lang)}>{t("Compare the range", "Linganisha modeli")}</a></div>
+      <p className="la-caption la-selection-note">{t("Working reach and ladder length are different measurements. Confirm the exact model before ordering.", "Urefu wa kufikia na urefu wa ngazi ni vipimo tofauti. Thibitisha modeli husika kabla ya kuagiza.")}</p>
     </div>
-  );
+  </div>;
 }

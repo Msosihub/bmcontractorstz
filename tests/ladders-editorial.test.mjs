@@ -18,11 +18,17 @@ test('all family discovery remains independent of the new editorial composition'
  const page=await read('app/equipment/ladders/page.tsx');assert(page.includes('ladderFamilies.map'));assert(page.includes('ladderGroups.slice(0,2)'));assert(page.includes('ladderGroups.slice(2)'));
  for(const f of ladderFamilies)assert(filterLadders({family:f.slug}).length);
 });
-test('native technical visual exposes all concepts without client JavaScript or continuous animation',async()=>{
- const jsx=await read('app/equipment/ladders/ReachGuide.tsx'),css=await read('app/equipment/ladders/editorial.css');
- assert(!jsx.includes('use client'));
- for(const id of ['la-task','la-load','la-ground']){assert(jsx.includes(`id="${id}"`));assert(css.includes(`#${id}:checked`));}
- assert(css.includes('prefers-reduced-motion'));assert(!css.includes('infinite'));assert(jsx.includes('manufacturer’s marked rating'));assert(jsx.includes('si maelekezo'));
+test('photographic selection advice stays bilingual and server rendered with native disclosures and contextual advice',async()=>{
+ const {renderToStaticMarkup}=await import('react-dom/server');
+ const {ReachGuide}=await bundle('app/equipment/ladders/ReachGuide.tsx',{'@/components/media/ReliableLocalImage':'import React from "react";export default function Image(p){return React.createElement("img",p)}'});
+ for(const sw of [false,true]){
+  const html=renderToStaticMarkup(ReachGuide({sw}));assert.equal((html.match(/<details/g)||[]).length,3);assert(html.includes('selection-maintenance.webp'));assert(!html.includes('<svg'));assert(!html.includes('type="radio"'));
+  assert(html.includes(sw?'Chagua ngazi inayofaa.':'Choose the right ladder.'));assert(html.includes('group=steps'));assert(html.includes('group=extension'));assert(html.includes('purpose=equipment'));assert(html.includes('lang='+(sw?'sw':'en')));
+  assert(html.includes(sw?'Urefu wa kufikia na urefu wa ngazi ni vipimo tofauti':'Working reach and ladder length are different measurements'));assert(!/MEPS|150.?kg|30.?min|in stock/.test(html));
+ }
+ const source=await read('app/equipment/ladders/ReachGuide.tsx');assert(!source.includes('use client'));assert(!/useEffect|setInterval|setTimeout/.test(source));
+ const css=await read('app/equipment/ladders/editorial.css');assert(css.includes('prefers-reduced-motion'));assert(!css.includes('infinite'));
+ const {responsiveLocalScene}=await import('../lib/local-image-policy.mjs');const scene=responsiveLocalScene('/images/ladders/selection-maintenance.webp');assert(scene.srcSet.includes('384w'));assert(scene.width>=1000);
 });
 test('art-directed hero registers desktop/mobile native responsive originals and required media guard',async()=>{
  const {responsiveLocalScene,directProductImage}=await import('../lib/local-image-policy.mjs');
