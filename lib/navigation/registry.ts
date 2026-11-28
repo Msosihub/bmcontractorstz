@@ -2,6 +2,7 @@ import relations from "@/data/service-relations.json";
 import type { Destination, NavGroup } from "./types";
 /** Navigation relationships only. Database publication remains authoritative. */
 const routeDestinations: Omit<Destination,"relatedServices">[] = [
+ {id:"hospitality",title:{en:"Hotels, lodges & hospitality",sw:"Hoteli, lodge na malazi"},href:"/industries/hospitality",parentId:"services",status:"published",serviceSlugs:[],equipmentCategories:[],visibility:"public"},
  {id:"schools",title:{en:"Schools & boarding schools",sw:"Shule na mabweni"},href:"/industries/schools",parentId:"services",status:"published",serviceSlugs:[],equipmentCategories:[],visibility:"public"},
 {"id": "catalogue-air-conditioning", "title": {"en": "Air conditioning equipment", "sw": "Vifaa vya viyoyozi"}, "href": "/catalogue/air-conditioning", "parentId": "equipment", "status": "published", "serviceSlugs": ["air-conditioners"], "equipmentCategories": ["air-conditioning"], "visibility": "public"},
 {
@@ -1241,7 +1242,7 @@ export const navigationGroups: NavGroup[] = [
             }
           },
           {
-            "destination": "hikvision",
+            "destination": "hospitality",
             "title": {
               "en": "Hotels, lodges & tourism",
               "sw": "Hoteli, lodge na utalii"

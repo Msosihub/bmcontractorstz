@@ -1,3 +1,4 @@
+import { hospitalityMeta } from "@/lib/industries/hospitality";
 import { schoolsMeta } from "@/lib/industries/schools";
 import secondaryServices from "@/data/secondary-services.json";
 import premiumServices from "@/data/premium-services.json";
@@ -11,6 +12,7 @@ export const publicPages: Record<
   { en: [string, string]; sw: [string, string] }
 > = {
   "/industries/schools": schoolsMeta,
+  "/industries/hospitality": hospitalityMeta,
   "/": {
     en: [
       "CCTV, Electric Fence & Security Systems",
