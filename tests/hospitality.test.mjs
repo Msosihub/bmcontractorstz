@@ -78,7 +78,7 @@ test("unique bilingual metadata preserves canonical languages and photographic s
     );
     assert(m.alternates.languages.en && m.alternates.languages.sw);
     assert(m.title.absolute.includes("BM Contractors"));
-    assert.equal(m.openGraph.images[0].url, "/images/hospitality/hero.webp");
+    assert.equal(m.openGraph.images[0].url, "/images/hospitality/hero-detail-v2.webp");
     assert.equal(m.twitter.images[0], m.openGraph.images[0].url);
   }
 });

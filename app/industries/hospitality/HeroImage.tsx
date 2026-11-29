@@ -1,6 +1,6 @@
 import { responsiveLocalScene } from "@/lib/local-image-policy.mjs";
 export function HospitalityHeroImage({ alt }: { alt: string }) {
-  const desktop = responsiveLocalScene("/images/hospitality/hero.webp"),
+  const desktop = responsiveLocalScene("/images/hospitality/hero-detail-v2.webp"),
     mobile = responsiveLocalScene("/images/hospitality/hero-mobile.webp");
   if (!desktop || !mobile) throw Error("Hospitality hero renditions missing");
   return (

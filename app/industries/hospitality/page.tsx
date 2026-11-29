@@ -17,6 +17,7 @@ import {
 import { networkingProducts } from "@/lib/catalogue/networking";
 import { telephonyProducts } from "@/lib/catalogue/telephony";
 import { climateProducts } from "@/lib/catalogue/air-conditioning";
+import { HeroLight } from "@/components/premium/HeroLight";
 import { HospitalityHeroImage } from "./HeroImage";
 import { PropertyExperience } from "./PropertyExperience";
 import "./hospitality.css";
@@ -27,7 +28,7 @@ export async function generateMetadata({
   const lang = (await searchParams).lang === "sw" ? "sw" : "en",
     m = pageMetadata(hospitalityPath, lang, hospitalityMeta[lang]);
   const image = {
-    url: "/images/hospitality/hero.webp",
+    url: "/images/hospitality/hero-detail-v2.webp",
     width: 1536,
     height: 1024,
     alt:
@@ -128,13 +129,14 @@ export default async function Page({ searchParams }: Props) {
             __html: JSON.stringify(schema).replace(/</g, "\\u003c"),
           }}
         />
-        <section className="ht-hero" aria-labelledby="ht-title">
+        <section className="ht-hero" aria-labelledby="ht-title" aria-describedby="ht-hero-motion-help" aria-keyshortcuts="Alt+P">
           <HospitalityHeroImage
             alt={t(
               "Guests welcomed at a contemporary Tanzanian lodge reception surrounded by landscaped gardens",
               "Wageni wakipokelewa kwenye lodge ya kisasa yenye bustani katika mazingira ya Tanzania",
             )}
           />
+          <HeroLight lang={lang} variant="hospitality" />
           <div className="ht-hero-shade" />
           <div className="ht-wrap ht-hero-copy">
             <p className="ht-kicker">
@@ -264,14 +266,14 @@ export default async function Page({ searchParams }: Props) {
           <div className="ht-wrap ht-editorial">
             <figure className="ht-image">
               <Image
-                src="/images/networking/hotel-wifi.webp"
+                src="/images/hospitality/connectivity-portrait-v2.webp"
                 alt={t(
                   "Hotel lobby with discreet ceiling-mounted Wi-Fi and a reception working area",
                   "Ukumbi wa hoteli wenye Wi-Fi ya dari na sehemu ya kazi ya mapokezi",
                 )}
-                width={1536}
-                height={1024}
-                sizes="(max-width:760px) 89vw, 47vw"
+                width={1086}
+                height={1448}
+                sizes="(min-width:1484px) 606px, (max-width:760px) 89vw, 47vw"
               />
               <figcaption>
                 {t(
@@ -450,14 +452,14 @@ export default async function Page({ searchParams }: Props) {
           </div>
           <figure className="ht-image ht-comfort-photo">
             <Image
-              src="/images/air-conditioning/hero.webp"
+              src="/images/hospitality/comfort-portrait-v2.webp"
               alt={t(
                 "A comfortable guest room with discreet wall-mounted air conditioning and natural finishes",
                 "Chumba chenye starehe, kiyoyozi cha ukutani na mapambo ya asili",
               )}
-              width={1672}
-              height={941}
-              sizes="(max-width:760px) 89vw, 47vw"
+              width={1086}
+              height={1448}
+              sizes="(min-width:1484px) 606px, (max-width:760px) 89vw, 47vw"
             />
             <figcaption>
               {t(

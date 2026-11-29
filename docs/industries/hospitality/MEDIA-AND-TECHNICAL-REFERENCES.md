@@ -20,3 +20,17 @@ Primary technical sources reviewed:
 - Exact device sources and manufacturer image provenance remain in existing networking/telephony/AC catalogue records and their approved milestone documentation; records were not changed.
 
 No new statutory fire-equipment quantities, certified-training claims, response SLAs, guaranteed uninterrupted power or specific hotel-software integration promises. Deeper guidance links to existing Fire Safety and Power Backup. Commercial audio is distinct from certified emergency voice alarms. CCTV guidance excludes guest rooms and private bathrooms. Physical-phone performance and customer project evidence are not established by these scenes or browser tests.
+
+## Owner clarity/motion refinement — 29 November 2026
+
+The original candidate remains archived at dfb100b; the refinement uses sibling v2 assets and does not overwrite any released service photography. A real-browser audit found the landscape networking and AC sources were being enlarged to fill portrait frames: about 1.45x and 1.36x at 1440px/DPR2, and ~1.2x at 1920px/DPR1. The replacements are natively portrait 1086×1448, with proper responsive variants and real fine-detail composition rather than simple upscaling. The desktop hero was faithfully re-rendered with clearer material detail and encoded at higher quality; its actual native size is 1536×1024, not the larger resolution requested from generation. No 4K or invented-resolution claim is made. The accepted mobile hero crop remains unchanged.
+
+Built-in image_gen edit references and prompts:
+
+- hero-detail-v2: original conceptual lodge reception master; preserve scene/people/architecture, improve resolved material detail without invented branding or a project claim. Generated exec-391edc01-5e51-4578-98f3-e4658b7e9079.png.
+- connectivity-portrait-v2: prior hotel-wifi scene; recompose reception staff, guest, lounge, corridor and realistically mounted AP within a true portrait frame. Generated exec-e75db49c-bfb9-4f40-8c12-93839481f513.png.
+- comfort-portrait-v2: prior AC guestroom; recompose the adult reader, wall-mounted split, garden and room inside a true portrait frame with clean natural detail. Generated exec-62540af3-5618-45ed-ab98-78458774d20d.png.
+
+Exact source dimensions, WebP hashes and edit masters are retained in outputs/hospitality-polish-20261129/media.json and masters/. No asset was enlarged beyond its native pixel dimensions.
+
+Motion reuses the existing original Champagne Current geometry/shader and low-power frame/pixel budgets. An optional Hospitality root/selector protects its actual text and CTA bounds; default callers keep the original root/selector. Page-local masking protects reception/people, with reduced-motion/static fallback, offscreen/hidden stopping and Alt+P pause/resume help. No visible pause button, animation framework, video download or new provider is introduced. No other public hero is redesigned.
