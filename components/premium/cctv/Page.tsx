@@ -1,3 +1,4 @@
+import { MaintenanceReference } from "@/components/premium/MaintenanceReference";
 import { SchoolSolutionsLink } from "@/components/premium/SchoolSolutionsLink";
 import Image from "next/image";
 import { CustomerBelt } from "./CustomerBelt";
@@ -311,6 +312,7 @@ export function CctvCommercialPage({
             ))}
           </div>
         </nav>
+      <MaintenanceReference lang={lang}/>
       </main>
       <SchoolSolutionsLink lang={lang}/><Footer lang={lang} />
       <nav

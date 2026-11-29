@@ -69,6 +69,7 @@ test("journal exposes reviewed published articles only, with bilingual copy, loc
         "networking",
         "fire-alarm-systems",
         "air-conditioners",
+        "maintenance-support",
       ].includes(a.service),
     );
     assert(!/localhost|api\/media/.test(JSON.stringify(a)));

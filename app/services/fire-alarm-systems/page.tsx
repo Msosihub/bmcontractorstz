@@ -1,3 +1,4 @@
+import { MaintenanceReference } from "@/components/premium/MaintenanceReference";
 import { SchoolSolutionsLink } from "@/components/premium/SchoolSolutionsLink";
 import { notFound } from "next/navigation";
 import Image from "@/components/media/ReliableLocalImage";
@@ -1053,6 +1054,7 @@ export default async function Page({ searchParams }: Props) {
             </nav>
           </div>
         </section>
+      <MaintenanceReference lang={lang}/>
       </main>
       <SchoolSolutionsLink lang={lang}/><Footer lang={lang} />
     </>

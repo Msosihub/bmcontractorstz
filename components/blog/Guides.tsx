@@ -5,12 +5,14 @@ import "./blog.css";
 export function GuideCards({
   lang,
   service,
+  hiddenServices = [],
 }: {
   lang: Language;
   service?: string;
+  hiddenServices?: string[];
 }) {
   const articles = blogArticles.filter(
-    (a) => !service || a.service === service,
+    (a) => (!service || a.service === service) && !hiddenServices.includes(a.service),
   );
   const Heading = service ? "h3" : "h2";
   return (

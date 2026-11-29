@@ -1,3 +1,4 @@
+import { MaintenanceReference } from "@/components/premium/MaintenanceReference";
 import { notFound } from "next/navigation";
 import Image from "@/components/media/ReliableLocalImage";
 import { Header } from "@/components/site/Header";
@@ -617,6 +618,7 @@ export default async function Page({ searchParams }: Props) {
             </div>
           </div>
         </section>
+      <MaintenanceReference lang={lang}/>
       </main>
       <Footer lang={lang} />
     </>

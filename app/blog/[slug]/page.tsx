@@ -1,3 +1,4 @@
+import { maintenanceLinks } from "@/lib/maintenance";
 import Image from "@/components/media/ReliableLocalImage";
 import { notFound } from "next/navigation";
 import { Header } from "@/components/site/Header";
@@ -16,7 +17,7 @@ export async function generateMetadata({ params, searchParams }: Props) {
   const article = getBlogArticle((await params).slug),
     lang: Language = (await searchParams).lang === "sw" ? "sw" : "en";
   if (!article) return { robots: { index: false, follow: false } };
-  if (article.service === "air-conditioners") { const {getServiceRecord} = await import("@/lib/services"); const record = await getServiceRecord("air-conditioners"); if (record && !record.isPublished) return {robots:{index:false,follow:false}}; }
+  if (["air-conditioners", "maintenance-support"].includes(article.service)) { const {getServiceRecord} = await import("@/lib/services"); const record = await getServiceRecord(article.service); if (record && !record.isPublished) return {robots:{index:false,follow:false}}; }
   const m = pageMetadata("/blog/" + article.slug, lang, [
     article.title[lang],
     article.summary[lang],
@@ -30,11 +31,11 @@ export async function generateMetadata({ params, searchParams }: Props) {
 export default async function Page({ params, searchParams }: Props) {
   const a = getBlogArticle((await params).slug);
   if (!a) notFound();
-  if (a.service === "air-conditioners") { const {getServiceRecord} = await import("@/lib/services"); const record = await getServiceRecord("air-conditioners"); if (record && !record.isPublished) notFound(); }
+  if (["air-conditioners", "maintenance-support"].includes(a.service)) { const {getServiceRecord} = await import("@/lib/services"); const record = await getServiceRecord(a.service); if (record && !record.isPublished) notFound(); }
   const lang: Language = (await searchParams).lang === "sw" ? "sw" : "en",
     sw = lang === "sw",
     url = languageUrl("/blog/" + a.slug, lang),
-    links = a.service === "air-conditioners" ? climateLinks(lang, a.title[lang]) : solutionLinks(lang, a.title[lang]);
+    links = a.service === "maintenance-support" ? maintenanceLinks(lang, a.title[lang]) : a.service === "air-conditioners" ? climateLinks(lang, a.title[lang]) : solutionLinks(lang, a.title[lang]);
   const structured = {
     "@context": "https://schema.org",
     "@graph": [
@@ -46,12 +47,12 @@ export default async function Page({ params, searchParams }: Props) {
         mainEntityOfPage: url,
         url,
         image: SITE_URL + a.image,
-        author: {
+        author: a.service === "maintenance-support" ? { "@id": SITE_URL + "/#business" } : {
           "@type": "Organization",
           name: "BM Engineering Contractors Limited",
           url: SITE_URL,
         },
-        publisher: {
+        publisher: a.service === "maintenance-support" ? { "@id": SITE_URL + "/#business" } : {
           "@type": "Organization",
           name: "BM Engineering Contractors Limited",
           url: SITE_URL,
@@ -80,7 +81,7 @@ export default async function Page({ params, searchParams }: Props) {
   return (
     <>
       <Header lang={lang} />
-      <main id="main" className="premium-main bm-blog">
+      <main id="main" tabIndex={a.service === "maintenance-support" ? -1 : undefined} className="premium-main bm-blog">
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
@@ -125,10 +126,10 @@ export default async function Page({ params, searchParams }: Props) {
               </a>
             </aside>
             <p className="bm-blog-source">
-              <a href={a.source} rel="noopener noreferrer" target="_blank">
+              <a href={a.service === "maintenance-support" ? `/services/maintenance-support?lang=${lang}` : a.source} rel="noopener noreferrer" target={a.service === "maintenance-support" ? undefined : "_blank"}>
                 {sw
-                  ? "Rejea ya vifaa kutoka kwa mtengenezaji"
-                  : "Manufacturer equipment reference"}{" "}
+                  ? a.service === "maintenance-support" ? "Wigo na tathmini ya matengenezo" : "Rejea ya vifaa kutoka kwa mtengenezaji"
+                  : a.service === "maintenance-support" ? "Maintenance scope & assessment" : "Manufacturer equipment reference"}{" "}
                 ↗
               </a>
             </p>
@@ -138,9 +139,9 @@ export default async function Page({ params, searchParams }: Props) {
               </a>
               {" · "}
               <a
-                href={a.service === "air-conditioners" ? `/catalogue/air-conditioning?lang=${lang}` : a.service === "power-backup" ? `/services/power-backup?lang=${lang}#equipment` : a.service === "solar-panel-systems" ? `/services/solar-panel-systems?lang=${lang}#equipment` : a.service === "generators" ? `/services/generators?lang=${lang}#equipment` : `/catalogue/${a.service === "hikvision" ? "hikvision" : "zkteco"}?lang=${lang}`}
+                href={a.service === "maintenance-support" ? `/services/maintenance-support?lang=${lang}#systems` : a.service === "air-conditioners" ? `/catalogue/air-conditioning?lang=${lang}` : a.service === "power-backup" ? `/services/power-backup?lang=${lang}#equipment` : a.service === "solar-panel-systems" ? `/services/solar-panel-systems?lang=${lang}#equipment` : a.service === "generators" ? `/services/generators?lang=${lang}#equipment` : `/catalogue/${a.service === "hikvision" ? "hikvision" : "zkteco"}?lang=${lang}`}
               >
-                {a.service === "air-conditioners"
+                {a.service === "maintenance-support" ? sw ? "Mifumo inayohudumiwa" : "Systems we maintain" : a.service === "air-conditioners"
                   ? sw ? "Vifaa vya viyoyozi" : "Air conditioning equipment"
                   : a.service === "power-backup"
                   ? sw ? "Vifaa vya UPS na backup" : "UPS & backup equipment"
