@@ -2,6 +2,7 @@ import relations from "@/data/service-relations.json";
 import type { Destination, NavGroup } from "./types";
 /** Navigation relationships only. Database publication remains authoritative. */
 const routeDestinations: Omit<Destination,"relatedServices">[] = [
+ {id:"trade",title:{en:"Trade supply & professional buyers",sw:"Ugavi kwa mafundi na wauzaji"},href:"/trade",parentId:"equipment",status:"published",serviceSlugs:[],equipmentCategories:[],visibility:"public"},
  {id:"hospitality",title:{en:"Hotels, lodges & hospitality",sw:"Hoteli, lodge na malazi"},href:"/industries/hospitality",parentId:"services",status:"published",serviceSlugs:[],equipmentCategories:[],visibility:"public"},
  {id:"schools",title:{en:"Schools & boarding schools",sw:"Shule na mabweni"},href:"/industries/schools",parentId:"services",status:"published",serviceSlugs:[],equipmentCategories:[],visibility:"public"},
 {"id": "catalogue-air-conditioning", "title": {"en": "Air conditioning equipment", "sw": "Vifaa vya viyoyozi"}, "href": "/catalogue/air-conditioning", "parentId": "equipment", "status": "published", "serviceSlugs": ["air-conditioners"], "equipmentCategories": ["air-conditioning"], "visibility": "public"},
@@ -1109,6 +1110,7 @@ export const navigationGroups: NavGroup[] = [
     },
     "directory": "equipment",
     "sections": [
+      {"id":"trade-buyers","title":{"en":"For professional buyers","sw":"Kwa mafundi na wanunuzi"},"items":[{"destination":"trade"}]},
       {
         "id": "brands",
         "title": {

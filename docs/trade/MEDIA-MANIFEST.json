@@ -1,0 +1,85 @@
+{
+  "generatedWith": "built-in image_gen",
+  "conceptualNotBMFacilityOrClient": true,
+  "scenes": [
+    {
+      "src": "/images/trade/counter.webp",
+      "width": 1672,
+      "height": 941,
+      "widths": [
+        384,
+        640,
+        960,
+        1280,
+        1672
+      ]
+    },
+    {
+      "src": "/images/trade/selection.webp",
+      "width": 1086,
+      "height": 1448,
+      "widths": [
+        384,
+        640,
+        960,
+        1086
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "src": "/images/trade/counter-384.webp",
+      "bytes": 15670,
+      "width": 384,
+      "sha256": "994a250214856c559a07b2dd1b4a313aaaf25637d5c85e105b5618dcc9505d3e"
+    },
+    {
+      "src": "/images/trade/counter-640.webp",
+      "bytes": 35278,
+      "width": 640,
+      "sha256": "70ce0c4bbca6f3cadecfa3c96d2062be51f00527a12c54940f5f6ef0dd935bf2"
+    },
+    {
+      "src": "/images/trade/counter-960.webp",
+      "bytes": 69482,
+      "width": 960,
+      "sha256": "cc999e00da307989ae993f87a59f3d6afacbbf7d44e0f6ef94bfa29a588f8578"
+    },
+    {
+      "src": "/images/trade/counter-1280.webp",
+      "bytes": 111056,
+      "width": 1280,
+      "sha256": "b9126ded8dba22366720a3ab3697a2e3d2a9bfca90957eb901854143bcf6d1b7"
+    },
+    {
+      "src": "/images/trade/counter.webp",
+      "bytes": 163526,
+      "width": 1672,
+      "sha256": "6e638e9ca5ca16ff2c0a49f89e43e571784b2923f8bcbde7247d348d4e7240cf"
+    },
+    {
+      "src": "/images/trade/selection-384.webp",
+      "bytes": 52916,
+      "width": 384,
+      "sha256": "671b812f46a4cd2c301241f2c9c524f5a8ea95f62268b8fe9ef65a4cf2b4e7fb"
+    },
+    {
+      "src": "/images/trade/selection-640.webp",
+      "bytes": 116408,
+      "width": 640,
+      "sha256": "c5929d40dea983bac416533f058951b2f952f12866868be519e0c757097a6ff2"
+    },
+    {
+      "src": "/images/trade/selection-960.webp",
+      "bytes": 215924,
+      "width": 960,
+      "sha256": "cbbb4c239c17698c7360f0814c28354b625036040a9dd584c546075502def37e"
+    },
+    {
+      "src": "/images/trade/selection.webp",
+      "bytes": 260254,
+      "width": 1086,
+      "sha256": "4920f3437f29a06e222158efdaae9162ba8c77f1d7afd4f8b9a29dad0e2be73e"
+    }
+  ]
+}
