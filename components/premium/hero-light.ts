@@ -59,7 +59,12 @@ void main(){
   gl_FragColor=vec4(color*satin,edge*ends*(uLayer>.5?.54:.78)*textProtection);
 }`;
 
-export function mountHeroLight(canvas: HTMLCanvasElement) {
+export function mountHeroLight(
+  canvas: HTMLCanvasElement,
+  options: { hero?: Element | null; protectedSelector?: string } = {},
+) {
+  const hero = options.hero ?? canvas.closest(".bm-hero");
+  const protectedSelector = options.protectedSelector ?? "h1,.bm-hero-description,.bm-label,.bm-actions a";
   const motion = matchMedia("(prefers-reduced-motion: reduce)");
   // Do not allocate a GPU context at all for reduced motion or data saving.
   const connection = (
@@ -174,9 +179,7 @@ export function mountHeroLight(canvas: HTMLCanvasElement) {
     gl.viewport(0, 0, canvas.width, canvas.height);
     // Protect the actual bilingual text/actions at every animation time.
     const boxes = [
-      ...(canvas
-        .closest(".bm-hero")
-        ?.querySelectorAll("h1,.bm-hero-description,.bm-label,.bm-actions a") ??
+      ...(hero?.querySelectorAll(protectedSelector) ??
         []),
     ]
       .map((element) => {
@@ -264,7 +267,7 @@ export function mountHeroLight(canvas: HTMLCanvasElement) {
   observer.observe(canvas);
   const ro = new ResizeObserver(resize);
   ro.observe(canvas);
-  const heading = canvas.closest(".bm-hero")?.querySelector("h1");
+  const heading = hero?.querySelector("h1");
   if (heading) ro.observe(heading);
   const fontsChanged = () => {
     if (!disposed) resize();

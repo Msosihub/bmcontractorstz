@@ -4,7 +4,9 @@ import { useEffect, useRef } from "react";
 import "./hero-light.css";
 
 /** Decorative only. All content, imagery and links remain server rendered. */
-export function HeroLight({ lang }: { lang: "en" | "sw" }) {
+export function HeroLight({ lang, variant = "default" }: { lang: "en" | "sw"; variant?: "default" | "hospitality" }) {
+  const heroSelector = variant === "hospitality" ? ".ht-hero" : ".bm-hero";
+  const helpId = variant === "hospitality" ? "ht-hero-motion-help" : "bm-hero-motion-help";
   const ref = useRef<HTMLCanvasElement>(null);
   useEffect(() => {
     if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
@@ -20,7 +22,10 @@ export function HeroLight({ lang }: { lang: "en" | "sw" }) {
             const { mountHeroLight } = await import("./hero-light");
             if (cancelled || !ref.current) return;
             ref.current.dataset.motionState = "initializing";
-            dispose = mountHeroLight(ref.current);
+            dispose = mountHeroLight(ref.current, variant === "hospitality" ? {
+              hero: ref.current.closest(heroSelector),
+              protectedSelector: ".ht-hero-copy h1,.ht-hero-copy > p,.ht-actions a",
+            } : undefined);
             if (paused)
               ref.current.dispatchEvent(
                 new CustomEvent("bm:hero-pause", { detail: true }),
@@ -34,7 +39,7 @@ export function HeroLight({ lang }: { lang: "en" | "sw" }) {
       );
     };
     const image = ref.current
-      ?.closest(".bm-hero")
+      ?.closest(heroSelector)
       ?.querySelector("picture img") as HTMLImageElement | undefined;
     if ("requestIdleCallback" in window) {
       if (image)
@@ -75,7 +80,7 @@ export function HeroLight({ lang }: { lang: "en" | "sw" }) {
       dispose?.();
       window.removeEventListener("keydown", pauseShortcut);
     };
-  }, []);
+  }, [variant, heroSelector]);
   return (
     <>
       <div className="bm-hero-light" aria-hidden="true">
@@ -113,7 +118,7 @@ export function HeroLight({ lang }: { lang: "en" | "sw" }) {
           data-motion-state="static"
         />
       </div>
-      <span id="bm-hero-motion-help" className="bm-hero-motion-help">
+      <span id={helpId} className="bm-hero-motion-help">
         {lang === "sw"
           ? "Bonyeza Alt+P kusitisha au kuendeleza mwendo wa mwanga."
           : "Press Alt+P to pause or resume the light animation."}
