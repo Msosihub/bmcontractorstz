@@ -10,7 +10,7 @@ import "./navigation.css";
 
 export function NavigationHeader({lang,groups,quotation,degraded=false}:{lang:Language;groups:ResolvedGroup[];degraded?:boolean;quotation:Pick<Destination,"href"|"title">}) {
   const root=useRef<HTMLElement>(null),path=usePathname(),search=useSearchParams(),sw=lang==="sw";
-  const activeGroup=path.startsWith('/catalogue')||path.startsWith('/products')?'equipment':path.startsWith('/services')?'services':path.startsWith('/industries')?'industries':path==='/'?null:'company';
+  const activeGroup=path.startsWith('/catalogue')||path.startsWith('/products')||path==='/trade'?'equipment':path.startsWith('/services')?'services':path.startsWith('/industries')?'industries':path==='/'?null:'company';
   const href=(d:ResolvedItem)=>navigationHref(d.href!,lang);
   const language=(value:Language)=>{const q=new URLSearchParams(search.toString());q.set('lang',value);return path+'?'+q.toString();};
   useEffect(()=>{

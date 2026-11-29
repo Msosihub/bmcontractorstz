@@ -1,3 +1,4 @@
+import { tradeMeta } from "@/lib/trade";
 import { hospitalityMeta } from "@/lib/industries/hospitality";
 import { schoolsMeta } from "@/lib/industries/schools";
 import secondaryServices from "@/data/secondary-services.json";
@@ -11,6 +12,7 @@ export const publicPages: Record<
   string,
   { en: [string, string]; sw: [string, string] }
 > = {
+  "/trade": tradeMeta,
   "/industries/schools": schoolsMeta,
   "/industries/hospitality": hospitalityMeta,
   "/": {
