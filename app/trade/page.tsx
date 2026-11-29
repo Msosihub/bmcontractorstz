@@ -27,7 +27,7 @@ export default async function Page({searchParams}:Props){
     [t("Receive a quotation","Pokea makadirio"),t("Confirm the detail before the order.","Hakikisha maelezo kabla ya kuagiza."),t("Review the proposed models, availability, price, accessories, lead time and delivery arrangements. Ask about alternatives before substitutions are agreed.","Pitia modeli, upatikanaji, bei, vifaa vinavyoambatana, muda wa kusubiri na mpango wa usafirishaji. Jadili mbadala kabla ya kukubaliana kubadilisha bidhaa.")],
     [t("Confirm supply","Thibitisha ugavi"),t("Agree what happens next.","Kubalianeni hatua inayofuata."),t("Confirm the final specification, payment and collection or delivery arrangements stated in your quotation. An enquiry is not an accepted order or approved trade account.","Thibitisha vipimo vya mwisho, malipo na namna ya kuchukua au kupokea vifaa kama ilivyo kwenye makadirio. Kutuma ombi si agizo lililokubaliwa wala akaunti ya jumla iliyoidhinishwa.")],
   ];
-  return <><Header lang={lang}/><main className="tr-page">
+  return <><Header lang={lang}/><main id="main" tabIndex={-1} className="tr-page">
     <section className="tr-hero" aria-labelledby="tr-title">
       <div className="tr-hero-image"><Image src="/images/trade/counter.webp" alt={t("Two technical buyers examining a security camera with recording and cabling equipment","Wanunuzi wawili wakikagua kamera pamoja na vifaa vya kurekodia na nyaya")} fill sizes="(max-width:760px) 160vw, 100vw" preload/></div>
       <div className="tr-wrap tr-hero-copy"><p className="tr-eyebrow">{t("TRADE SUPPLY · PROFESSIONAL BUYERS","UGAVI WA VIFAA · MAFUNDI NA WAUZAJI")}</p>
