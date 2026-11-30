@@ -1,0 +1,505 @@
+{
+  "scenes": [
+    {
+      "src": "/images/maintenance/hero.webp",
+      "width": 1672,
+      "height": 941,
+      "widths": [
+        384,
+        640,
+        960,
+        1280,
+        1672
+      ]
+    },
+    {
+      "src": "/images/maintenance/report.webp",
+      "width": 1086,
+      "height": 1448,
+      "widths": [
+        384,
+        640,
+        960,
+        1086
+      ]
+    },
+    {
+      "src": "/images/maintenance/building.webp",
+      "width": 1086,
+      "height": 1448,
+      "widths": [
+        384,
+        640,
+        960,
+        1086
+      ]
+    },
+    {
+      "src": "/images/maintenance/power.webp",
+      "width": 1280,
+      "height": 853,
+      "widths": [
+        384,
+        640,
+        960,
+        1280
+      ]
+    },
+    {
+      "src": "/images/maintenance/industry-schools.webp",
+      "width": 1280,
+      "height": 853,
+      "widths": [
+        384,
+        640,
+        960,
+        1280
+      ]
+    },
+    {
+      "src": "/images/maintenance/industry-hotels.webp",
+      "width": 1280,
+      "height": 853,
+      "widths": [
+        384,
+        640,
+        960,
+        1280
+      ]
+    },
+    {
+      "src": "/images/maintenance/industry-healthcare.webp",
+      "width": 1280,
+      "height": 853,
+      "widths": [
+        384,
+        640,
+        960,
+        1280
+      ]
+    },
+    {
+      "src": "/images/maintenance/industry-offices.webp",
+      "width": 1280,
+      "height": 720,
+      "widths": [
+        384,
+        640,
+        960,
+        1280
+      ]
+    },
+    {
+      "src": "/images/maintenance/industry-industry.webp",
+      "width": 1280,
+      "height": 853,
+      "widths": [
+        384,
+        640,
+        960,
+        1280
+      ]
+    },
+    {
+      "src": "/images/maintenance/industry-estates.webp",
+      "width": 1200,
+      "height": 800,
+      "widths": [
+        384,
+        640,
+        960,
+        1200
+      ]
+    },
+    {
+      "src": "/images/maintenance/industry-remote.webp",
+      "width": 1280,
+      "height": 853,
+      "widths": [
+        384,
+        640,
+        960,
+        1280
+      ]
+    },
+    {
+      "src": "/images/maintenance/industry-retail.webp",
+      "width": 1280,
+      "height": 853,
+      "widths": [
+        384,
+        640,
+        960,
+        1280
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "src": "/images/maintenance/hero-384.webp",
+      "width": 384,
+      "bytes": 15234,
+      "sha256": "7413c551d7081e0f2c4934c58910543b3e950d1b482e053d1334d5f8de540b66"
+    },
+    {
+      "src": "/images/maintenance/hero-640.webp",
+      "width": 640,
+      "bytes": 39154,
+      "sha256": "e0a4c939097062d9fbfe5e81984bd1e5d59cd70680b870487204a44537ab9efc"
+    },
+    {
+      "src": "/images/maintenance/hero-960.webp",
+      "width": 960,
+      "bytes": 80040,
+      "sha256": "7564cb9bbae7011def75a806f233777fa0e4f576f9fe93b490e1d88f365e36b4"
+    },
+    {
+      "src": "/images/maintenance/hero-1280.webp",
+      "width": 1280,
+      "bytes": 128292,
+      "sha256": "dcb3552feb9e490c81d89b693d2d654464b3d68892eb550ddb55f338eab3ae35"
+    },
+    {
+      "src": "/images/maintenance/hero.webp",
+      "width": 1672,
+      "bytes": 189764,
+      "sha256": "da42547862161df8c54753c8291ddcf2ed26da98abcde4b8796b5307bc50a9e7"
+    },
+    {
+      "source": "new-original/hero.png",
+      "sourceSHA256": "9fcf3b22b0b9492c1c1beed64ee2ae2ac624fa01bec8b69859fc2e8b00c88a9e",
+      "provenance": "Original generated maintenance rack inspection scene",
+      "conceptualNotNamedBMProject": true
+    },
+    {
+      "src": "/images/maintenance/report-384.webp",
+      "width": 384,
+      "bytes": 34130,
+      "sha256": "270583682902daa18051e157361718a83db8908c831df401d451cf7d7a3ba898"
+    },
+    {
+      "src": "/images/maintenance/report-640.webp",
+      "width": 640,
+      "bytes": 71264,
+      "sha256": "dac9562be00bf53d6a595ee94e2b4850575256c74f4c65ff1460a807beccc21c"
+    },
+    {
+      "src": "/images/maintenance/report-960.webp",
+      "width": 960,
+      "bytes": 125718,
+      "sha256": "c7bc210ec5272a2d279d0d6d065c9e0060751e3aff892040a847817a8aba5c66"
+    },
+    {
+      "src": "/images/maintenance/report.webp",
+      "width": 1086,
+      "bytes": 151854,
+      "sha256": "7ad970189b5d0c4c76c1891b1fd994b6238f222f5c388640c837a5066099fb51"
+    },
+    {
+      "source": "new-original/report.png",
+      "sourceSHA256": "dd46e9bd569fc2464f42da706be3393964fcaac825e94fb01121d62e4022f983",
+      "provenance": "Original generated maintenance checklist discussion scene",
+      "conceptualNotNamedBMProject": true
+    },
+    {
+      "src": "/images/maintenance/building-384.webp",
+      "width": 384,
+      "bytes": 39134,
+      "sha256": "c3ced8a895899dc4b27661a4b63e320fec8a2cfbae37da385fbab6dd9d28ac7c"
+    },
+    {
+      "src": "/images/maintenance/building-640.webp",
+      "width": 640,
+      "bytes": 87216,
+      "sha256": "ff0341a23178e73142eb9b127a0aa2e7d1fbbdfec48b22934291434514be53ba"
+    },
+    {
+      "src": "/images/maintenance/building-960.webp",
+      "width": 960,
+      "bytes": 150552,
+      "sha256": "d17eafa178d99b54696690ebd04b9f5cad26c258f5a0e8bd41f3a92db4bce3a0"
+    },
+    {
+      "src": "/images/maintenance/building.webp",
+      "width": 1086,
+      "bytes": 207086,
+      "sha256": "7851d85c9a1352305a7645f13359f3c1b64b0603576f984b7737c52f5999a92a"
+    },
+    {
+      "source": "public/images/air-conditioning/maintenance-portrait-v2.webp",
+      "sourceSHA256": "8043ccc8316ae5a0ef0107d25ad469cd8b600bb6993a1faa8d61175ba849ba91",
+      "provenance": "Existing accepted AC maintenance scene",
+      "conceptualNotNamedBMProject": true
+    },
+    {
+      "src": "/images/maintenance/power-384.webp",
+      "width": 384,
+      "bytes": 23770,
+      "sha256": "a4d49b7230515432f0b0f7b19fbac230b8fcaee7f6d7ddc8ba92370d2a56cac1"
+    },
+    {
+      "src": "/images/maintenance/power-640.webp",
+      "width": 640,
+      "bytes": 52314,
+      "sha256": "07f36ee1d657a4cfa213b82ab12e4a9e7e82a318cf1a84f2e97c6607a0b71a3a"
+    },
+    {
+      "src": "/images/maintenance/power-960.webp",
+      "width": 960,
+      "bytes": 95696,
+      "sha256": "2a9103ed356a91f53574c3008af621e8059f4201a4c5684587500e03f8fa5c4d"
+    },
+    {
+      "src": "/images/maintenance/power.webp",
+      "width": 1280,
+      "bytes": 137460,
+      "sha256": "7bc314c3739f8e8669b44d1dd84b136c68688ef68c2dc39968b32783c3028fef"
+    },
+    {
+      "source": "public/images/electrical-contracting/industrial-hero.webp",
+      "sourceSHA256": "2332dc812b442e2fb61f6e9ce2016a3f107f3f7e16857bd7276bc7e6647a7e97",
+      "provenance": "Existing accepted electrical distribution scene",
+      "conceptualNotNamedBMProject": true
+    },
+    {
+      "src": "/images/maintenance/industry-schools-384.webp",
+      "width": 384,
+      "bytes": 37850,
+      "sha256": "b6a9a4ccb14c0ff14b34b3f5de559177d40cd7a2886e8187335d09cfb6ff5922"
+    },
+    {
+      "src": "/images/maintenance/industry-schools-640.webp",
+      "width": 640,
+      "bytes": 97380,
+      "sha256": "14391eff71a6fe9f6f8e5ac194b2084126c8fa1e098a27336f66bbb112a701d6"
+    },
+    {
+      "src": "/images/maintenance/industry-schools-960.webp",
+      "width": 960,
+      "bytes": 202818,
+      "sha256": "d7e3e24c87bc37a8392afed6914305865ab9ed8df06d0885ac8755372525c80e"
+    },
+    {
+      "src": "/images/maintenance/industry-schools.webp",
+      "width": 1280,
+      "bytes": 320784,
+      "sha256": "fb954bcedecf05286520ba4ac2eec30feea84a0b4f61879489f90855789108db"
+    },
+    {
+      "source": "public/images/schools/campus-overview-v2.webp",
+      "sourceSHA256": "9f7e1a2b4d4336600ddb967cb185c9fc5eb47f72c4b3b67549cd3449b234e753",
+      "provenance": "Existing accepted Schools campus",
+      "conceptualNotNamedBMProject": true
+    },
+    {
+      "src": "/images/maintenance/industry-hotels-384.webp",
+      "width": 384,
+      "bytes": 40732,
+      "sha256": "854110c8eaa96824ba64c5195d00a8cc0717c87fe13ab88df9862384a2c2f26f"
+    },
+    {
+      "src": "/images/maintenance/industry-hotels-640.webp",
+      "width": 640,
+      "bytes": 107178,
+      "sha256": "34154fa4007f05be23accced717746fe56dd55312b0557d939e483c9ea83ecdc"
+    },
+    {
+      "src": "/images/maintenance/industry-hotels-960.webp",
+      "width": 960,
+      "bytes": 223692,
+      "sha256": "11067d575350ab1ff3bfdf34ca77ce6293d5fdcd6f461d3c7187760a97fb97f3"
+    },
+    {
+      "src": "/images/maintenance/industry-hotels.webp",
+      "width": 1280,
+      "bytes": 363588,
+      "sha256": "a9ea2911531254b3ef4fc6f62ea1aa23741a6bdb5909f33ee3496ff513a90c27"
+    },
+    {
+      "source": "public/images/hospitality/property.webp",
+      "sourceSHA256": "ab2e969d4f0a37c2e52e1ed21dd9d3855856e06611cccf0245f6cdc8338b8667",
+      "provenance": "Existing accepted hospitality property",
+      "conceptualNotNamedBMProject": true
+    },
+    {
+      "src": "/images/maintenance/industry-healthcare-384.webp",
+      "width": 384,
+      "bytes": 18876,
+      "sha256": "482a7ae15ee9163178a00a3cf318bb040632b56f05ac89436150647d8f3cef50"
+    },
+    {
+      "src": "/images/maintenance/industry-healthcare-640.webp",
+      "width": 640,
+      "bytes": 40834,
+      "sha256": "5a956b1a03124a2abaf6287dccebd4b501c9a09dec40527af82707e7f0f2403a"
+    },
+    {
+      "src": "/images/maintenance/industry-healthcare-960.webp",
+      "width": 960,
+      "bytes": 71990,
+      "sha256": "940a655982823a6f53b47eeec220a947109b1c89a5a782c66c09c29d6a56f86e"
+    },
+    {
+      "src": "/images/maintenance/industry-healthcare.webp",
+      "width": 1280,
+      "bytes": 105180,
+      "sha256": "b5a63856ad68a3c2c1b2f384b6b518a4204013938825723a1503c3a5d7485454"
+    },
+    {
+      "source": "public/images/fire-safety/healthcare.webp",
+      "sourceSHA256": "b0a68cb45c1452fc65249c96c9fe5d12006b11cdf7611d83a45d047a9b8caf1a",
+      "provenance": "Existing accepted healthcare building context",
+      "conceptualNotNamedBMProject": true
+    },
+    {
+      "src": "/images/maintenance/industry-offices-384.webp",
+      "width": 384,
+      "bytes": 14150,
+      "sha256": "73a9094b0874c4d5a3c458ef961939a67492605d9fb198dc54183b1a90b06d4a"
+    },
+    {
+      "src": "/images/maintenance/industry-offices-640.webp",
+      "width": 640,
+      "bytes": 31882,
+      "sha256": "a7310e4af774055917f8e9e1bae76a0c7435ac1696e6111d24bc75623f61347d"
+    },
+    {
+      "src": "/images/maintenance/industry-offices-960.webp",
+      "width": 960,
+      "bytes": 59736,
+      "sha256": "308ee6e501ff6cebb2eefe5fae62cf37abfef6fd7a1cc2f7526e91383c3cc2e2"
+    },
+    {
+      "src": "/images/maintenance/industry-offices.webp",
+      "width": 1280,
+      "bytes": 87862,
+      "sha256": "34f49bb0d5b3144bdb9d1c27779edccf7812d6b29c7a3bdf946809eac4e5de95"
+    },
+    {
+      "source": "public/images/networking/workplace.webp",
+      "sourceSHA256": "94a530350f72420d5790d0776188adf7e6f3ccffd39101bbc458f59f26d1104d",
+      "provenance": "Existing accepted office context",
+      "conceptualNotNamedBMProject": true
+    },
+    {
+      "src": "/images/maintenance/industry-industry-384.webp",
+      "width": 384,
+      "bytes": 23770,
+      "sha256": "a4d49b7230515432f0b0f7b19fbac230b8fcaee7f6d7ddc8ba92370d2a56cac1"
+    },
+    {
+      "src": "/images/maintenance/industry-industry-640.webp",
+      "width": 640,
+      "bytes": 52314,
+      "sha256": "07f36ee1d657a4cfa213b82ab12e4a9e7e82a318cf1a84f2e97c6607a0b71a3a"
+    },
+    {
+      "src": "/images/maintenance/industry-industry-960.webp",
+      "width": 960,
+      "bytes": 95696,
+      "sha256": "2a9103ed356a91f53574c3008af621e8059f4201a4c5684587500e03f8fa5c4d"
+    },
+    {
+      "src": "/images/maintenance/industry-industry.webp",
+      "width": 1280,
+      "bytes": 137460,
+      "sha256": "7bc314c3739f8e8669b44d1dd84b136c68688ef68c2dc39968b32783c3028fef"
+    },
+    {
+      "source": "public/images/electrical-contracting/industrial-hero.webp",
+      "sourceSHA256": "2332dc812b442e2fb61f6e9ce2016a3f107f3f7e16857bd7276bc7e6647a7e97",
+      "provenance": "Existing accepted industrial electrical context",
+      "conceptualNotNamedBMProject": true
+    },
+    {
+      "src": "/images/maintenance/industry-estates-384.webp",
+      "width": 384,
+      "bytes": 38964,
+      "sha256": "df0c5ae18a28fd4cec88d776e517722468ff1de3cf66e7b13d8de68dd3f38456"
+    },
+    {
+      "src": "/images/maintenance/industry-estates-640.webp",
+      "width": 640,
+      "bytes": 101190,
+      "sha256": "9cfd49071c1ae60970fc3c4127d331a848cc207feb1bfbf4e7ea72646cc8e234"
+    },
+    {
+      "src": "/images/maintenance/industry-estates-960.webp",
+      "width": 960,
+      "bytes": 198926,
+      "sha256": "51821218a317f8ea39b3f7224a73e1b804511777454fc77fd7da60476f50f266"
+    },
+    {
+      "src": "/images/maintenance/industry-estates.webp",
+      "width": 1200,
+      "bytes": 316098,
+      "sha256": "a85061cc5a5f00750c3a8142ce647d6cb8dcbcc863fad46d70e157b9c5f5a7af"
+    },
+    {
+      "source": "public/images/hikvision/courtyard.webp",
+      "sourceSHA256": "5f754c68d3eee17f60ab217a7514f0935b4986efb09ca18b751cd32f301b109c",
+      "provenance": "Existing accepted courtyard context",
+      "conceptualNotNamedBMProject": true
+    },
+    {
+      "src": "/images/maintenance/industry-remote-384.webp",
+      "width": 384,
+      "bytes": 34284,
+      "sha256": "6e602bfba0e75fa4afa0632455f78d6184817aa475ba7c081765f7c39cd310ce"
+    },
+    {
+      "src": "/images/maintenance/industry-remote-640.webp",
+      "width": 640,
+      "bytes": 85376,
+      "sha256": "f6d3f4bedec337c89553f203e30bb8af11855aea34c2c2d67000d4180126b105"
+    },
+    {
+      "src": "/images/maintenance/industry-remote-960.webp",
+      "width": 960,
+      "bytes": 173062,
+      "sha256": "db95c008f5cc304e025d9f1500430e84ee239c70bd1af1fd8546f393bc2dbfb3"
+    },
+    {
+      "src": "/images/maintenance/industry-remote.webp",
+      "width": 1280,
+      "bytes": 269528,
+      "sha256": "6ad7ffdd1e9468b85e9328c956f825e44cb05ec110cb1782a04231088f034dcc"
+    },
+    {
+      "source": "public/images/solar-engineering/campus-1600.webp",
+      "sourceSHA256": "566ae89edb1cca7d52a1ab59227d493179d197ee0a14cbe48b9ec4547be9af27",
+      "provenance": "Existing accepted remote energy installation context",
+      "conceptualNotNamedBMProject": true
+    },
+    {
+      "src": "/images/maintenance/industry-retail-384.webp",
+      "width": 384,
+      "bytes": 27148,
+      "sha256": "df7410365e4a76a8197a734e2926d26d8e30fbbc950d58a65b00e8873f6305a1"
+    },
+    {
+      "src": "/images/maintenance/industry-retail-640.webp",
+      "width": 640,
+      "bytes": 60776,
+      "sha256": "f86493b2a898bc1dd417dfaa3f938b205d53af627e009045b0164fc72b4e0e5a"
+    },
+    {
+      "src": "/images/maintenance/industry-retail-960.webp",
+      "width": 960,
+      "bytes": 109746,
+      "sha256": "357cefc36fe57c285fab0a85a15044605ed3ae4888abf3f6968e30db47df8190"
+    },
+    {
+      "src": "/images/maintenance/industry-retail.webp",
+      "width": 1280,
+      "bytes": 156762,
+      "sha256": "94be05a8c211fc529ce83e495316d44d574f1c2f8b2bd6531ab1ab8777ff3cf6"
+    },
+    {
+      "source": "public/assets/cctv-applications/shop-1440.webp",
+      "sourceSHA256": "ab63a74c4f329c448aceab0fa32bf1147c7f88a70b9b8ac9ca8fb892fd088ce9",
+      "provenance": "Existing accepted shop context",
+      "conceptualNotNamedBMProject": true
+    }
+  ]
+}

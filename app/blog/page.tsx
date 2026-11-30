@@ -1,3 +1,4 @@
+import { navigationSnapshot } from "@/lib/navigation/server";
 import { Header } from "@/components/site/Header";
 import { Footer } from "@/components/site/Footer";
 import { GuideCards } from "@/components/blog/Guides";
@@ -24,6 +25,7 @@ export async function generateMetadata({ searchParams }: Props) {
 export default async function Page({ searchParams }: Props) {
   const lang: Language = (await searchParams).lang === "sw" ? "sw" : "en",
     sw = lang === "sw";
+  const { unpublished } = await navigationSnapshot();
   return (
     <>
       <Header lang={lang} />
@@ -45,7 +47,7 @@ export default async function Page({ searchParams }: Props) {
           className="bm-blog-list"
           aria-label={sw ? "Makala" : "Articles"}
         >
-          <GuideCards lang={lang} />
+          <GuideCards lang={lang} hiddenServices={unpublished.has("maintenance-support") ? ["maintenance-support"] : []} />
         </section>
       </main>
       <Footer lang={lang} imageNotice={false} />

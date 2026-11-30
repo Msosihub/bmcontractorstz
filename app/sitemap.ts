@@ -116,7 +116,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   add("/blog", true);
   for (const article of blogArticles) {
     const linkedService = services.find(service => service.slug === article.service);
-    if (["fire-alarm-systems", "air-conditioners"].includes(article.service) && linkedService && !linkedService.isPublished) continue;
+    if (["fire-alarm-systems", "air-conditioners", "maintenance-support"].includes(article.service) && linkedService && !linkedService.isPublished) continue;
     add("/blog/" + article.slug, true);
   }
   const articleSlugs = new Set(articles.map((a) => a.slug));

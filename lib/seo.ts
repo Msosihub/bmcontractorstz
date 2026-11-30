@@ -1,3 +1,4 @@
+import { maintenanceMeta } from "@/lib/maintenance";
 import { tradeMeta } from "@/lib/trade";
 import { hospitalityMeta } from "@/lib/industries/hospitality";
 import { schoolsMeta } from "@/lib/industries/schools";
@@ -174,6 +175,7 @@ for (const s of secondaryServices) {
     sw: [s.titleSw, s.descriptionSw],
   };
 }
+publicPages["/services/maintenance-support"] = maintenanceMeta;
 export function languageUrl(path: string, lang: Language) {
   return (
     SITE_URL + (path === "/" ? "/" : path) + (lang === "sw" ? "?lang=sw" : "")

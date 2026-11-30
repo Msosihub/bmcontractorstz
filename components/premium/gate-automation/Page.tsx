@@ -1,3 +1,4 @@
+import { MaintenanceReference } from "@/components/premium/MaintenanceReference";
 import Image from "next/image";
 import { approvedRecordMedia } from "@/lib/approved-record-media";
 import type { Service } from "@prisma/client";
@@ -568,6 +569,7 @@ export function GateAutomationPage({
             </a>
           ))}
         </nav>
+      <MaintenanceReference lang={lang}/>
       </main>
       <Footer lang={lang} imageNotice={false} />
       <div className="ga-mobile-actions">

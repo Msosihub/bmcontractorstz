@@ -1,3 +1,4 @@
+import { MaintenanceReference } from "@/components/premium/MaintenanceReference";
 import type { Metadata } from "next";
 import type { Language } from "@/lib/i18n/config";
 import Image from "@/components/media/ReliableLocalImage";
@@ -740,6 +741,7 @@ export default async function Page({ searchParams }: Props) {
             </aside>
           </div>
         </section>
+      <MaintenanceReference lang={lang}/>
       </main>
       <Footer lang={lang} />
     </>

@@ -797,5 +797,74 @@
     },
     "published": true,
     "source": "https://global.gree.com/upload/files/2022/4/2022_Europe_Residential_Air_Conditioner_Catal.pdf"
+  },
+  {
+    "slug": "planning-a-maintenance-agreement",
+    "service": "maintenance-support",
+    "published": true,
+    "image": "/images/maintenance/report.webp",
+    "alt": {
+      "en": "Facilities manager and technician reviewing equipment maintenance records",
+      "sw": "Msimamizi wa jengo na fundi wakipitia kumbukumbu za matengenezo"
+    },
+    "category": {
+      "en": "MAINTENANCE & RELIABILITY",
+      "sw": "MATENGENEZO NA UTEGEMEZI"
+    },
+    "title": {
+      "en": "Before you sign a maintenance agreement, ask these four questions.",
+      "sw": "Kabla ya kusaini mkataba wa matengenezo, uliza maswali haya manne."
+    },
+    "summary": {
+      "en": "A practical guide for Tanzanian schools, hotels, businesses and property managers: agree equipment, visits, parts and follow-up before the first service.",
+      "sw": "Mwongozo kwa shule, hoteli, biashara na wasimamizi wa majengo Tanzania: kubalianeni vifaa, ziara, vipuri na ufuatiliaji kabla ya huduma ya kwanza."
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "1. Which equipment and locations are covered?",
+          "sw": "1. Ni vifaa na maeneo gani yanayohudumiwa?"
+        },
+        "text": {
+          "en": "List systems, models, approximate quantities and locations. Separate CCTV recording, gate safety, fire detection, cooling and backup requirements instead of assuming a single checklist fits them all. Existing fault history and service records help define what needs assessment.",
+          "sw": "Orodhesha mifumo, modeli, idadi na maeneo. Tofautisha kurekodia kwa CCTV, usalama wa geti, utambuzi wa moto, viyoyozi na backup badala ya kudhani orodha moja ya ukaguzi inafaa vyote. Historia ya hitilafu na huduma husaidia kutambua kinachohitaji tathmini."
+        }
+      },
+      {
+        "title": {
+          "en": "2. What happens on a planned visit?",
+          "sw": "2. Ni kazi gani hufanywa kwenye ziara ya ratiba?"
+        },
+        "text": {
+          "en": "Agree tasks, visit intervals and safe access around the actual equipment and operation. A school may need work planned around lessons and boarding facilities; a hotel may need room access and guest-sensitive working windows. Testing or isolation must be agreed, especially for life-safety and essential power systems.",
+          "sw": "Kubalianeni kazi, vipindi vya ziara na ufikiaji salama kulingana na vifaa na shughuli. Shule inaweza kuhitaji kazi ipangwe kwa kuzingatia masomo na mabweni; hoteli ihitaji ratiba ya kufikia vyumba bila kusahau wageni. Majaribio au kutenganisha mifumo lazima vikubaliwe, hasa kwa usalama wa maisha na umeme muhimu."
+        }
+      },
+      {
+        "title": {
+          "en": "3. Are parts, callouts and specialist work included?",
+          "sw": "3. Vipuri, ziara za hitilafu na kazi maalumu vinajumuishwa?"
+        },
+        "text": {
+          "en": "Ask what the fee covers, which consumables are excluded, and who approves replacements. Record how faults are reported and any agreed response arrangements. A routine condition check is not statutory certification, medical-device maintenance or specialist plant servicing. Do not assume free emergency visits or guaranteed uptime.",
+          "sw": "Uliza gharama zinajumuisha nini, vifaa gani vya matumizi havijumuishwi na nani huidhinisha vipuri. Andika utaratibu wa taarifa za hitilafu na makubaliano ya mwitikio. Ukaguzi wa hali si uthibitisho wa kisheria, matengenezo ya vifaa vya tiba au mitambo maalumu. Usidhanie ziara za dharura ni bure au mfumo umehakikishiwa kutopata hitilafu."
+        }
+      },
+      {
+        "title": {
+          "en": "4. What record and next step will you receive?",
+          "sw": "4. Utapokea kumbukumbu gani na hatua ipi inayofuata?"
+        },
+        "text": {
+          "en": "Agree documentation for equipment identity, checks, observations, work performed and recommendations. Outstanding repairs, parts approvals and the next agreed visit should be easy to find. Keep these with your own equipment records. Public enquiries should describe symptoms and models, never passwords, biometric data or private staff records.",
+          "sw": "Kubalianeni nyaraka za utambulisho wa vifaa, vipimo, yaliyoonekana, kazi na mapendekezo. Marekebisho yaliyobaki, idhini za vipuri na ziara inayofuata viwe rahisi kufuatilia. Hifadhi pamoja na kumbukumbu zako za vifaa. Maombi ya umma yaeleze dalili na modeli, si nywila, biometriki au rekodi binafsi za wafanyakazi."
+        }
+      }
+    ],
+    "cta": {
+      "en": "Tell BM Contractors about the property, installed systems and whether you need a one-time repair, preventive visits or a written annual maintenance proposal. Scope and fees are confirmed after assessment.",
+      "sw": "Tueleze eneo, mifumo iliyopo na kama unahitaji marekebisho, ziara za ratiba au pendekezo la mkataba wa mwaka. Wigo na gharama huthibitishwa baada ya tathmini."
+    },
+    "source": "/services/maintenance-support"
   }
 ]
