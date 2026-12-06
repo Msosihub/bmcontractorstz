@@ -1,8 +1,13 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFile, access } from "node:fs/promises";
-import { renderToStaticMarkup } from "react-dom/server";
+import { renderToReadableStream, renderToStaticMarkup } from "react-dom/server";
 import { bundle } from "./helpers.mjs";
+async function renderAsyncServerTree(element) {
+  const stream = await renderToReadableStream(element);
+  await stream.allReady;
+  return new Response(stream).text();
+}
 const imageMock =
   "import React from 'react';export default function Image({fill,...props}){return React.createElement('img',props)}";
 const mocks = {
@@ -12,6 +17,37 @@ const mocks = {
   "@/components/site/Footer": "export function Footer(){return null}",
   "next/image": imageMock,
 };
+const projectDetail = await bundle("app/projects/[slug]/page.tsx", {
+  ...mocks,
+  "@/lib/content/source.mjs": "export function contentSource(){return 'payload'}",
+  "@/lib/content/reader": "export function imagePath(){return '/example.webp'}; export async function projects(){return {records:[{ slug:'demo-example',isDemo:true,seoTitle:'Illustrative project',seoDescription:'Demonstration',cover:{id:1,alt:'Illustration'}},{slug:'genuine-work',isDemo:false,seoTitle:'Completed work',seoDescription:'Case study',cover:{id:2,alt:'Project photograph'}}]}}",
+  "@/lib/navigation/server": "export async function navigationSnapshot(){return {unpublished:new Set()}}",
+  "next/navigation": "export function notFound(){throw new Error('NOT_FOUND')}",
+});
+test("both languages mark demonstration detail pages noindex while genuine projects remain eligible", async () => {
+  const meta = (slug, lang) => projectDetail.generateMetadata({
+    params: Promise.resolve({ slug }), searchParams: Promise.resolve({ lang }),
+  });
+  const vercel = process.env.VERCEL_ENV, isolated = process.env.BM_ISOLATED_PREVIEW;
+  try {
+    for (const target of ["production", "preview"]) {
+      process.env.VERCEL_ENV = target;
+      process.env.BM_ISOLATED_PREVIEW = target === "preview" ? "1" : "0";
+      for (const lang of ["en", "sw"]) {
+        const demo = await meta("demo-example", lang);
+        assert.deepEqual(demo.robots, { index: false, follow: false, noimageindex: true });
+        assert.match(demo.alternates.canonical, /\/projects\/demo-example/);
+        const genuine = await meta("genuine-work", lang);
+        assert.equal(genuine.robots.index, target === "production");
+      }
+    }
+  } finally {
+    if (vercel === undefined) delete process.env.VERCEL_ENV;
+    else process.env.VERCEL_ENV = vercel;
+    if (isolated === undefined) delete process.env.BM_ISOLATED_PREVIEW;
+    else process.env.BM_ISOLATED_PREVIEW = isolated;
+  }
+});
 const { approvedRecordMedia } = await bundle("lib/approved-record-media.ts");
 const approval = {
   kind: "product",
@@ -87,7 +123,7 @@ test("directory imagery covers core and secondary services with bilingual alt an
 const about = await bundle("app/about/page.tsx", mocks);
 test("About uses truthful descriptive alt without repetitive overlays or invented staff identities", async () => {
   for (const lang of ["en", "sw"]) {
-    const html = renderToStaticMarkup(
+    const html = await renderAsyncServerTree(
       await about.default({ searchParams: Promise.resolve({ lang }) }),
     );
     assert.match(html, /team-1440.webp/);
@@ -142,11 +178,11 @@ globalThis.__bmTest = {
 };
 const projects = await bundle("app/projects/page.tsx", mocks);
 test("projects display existing category/location but not an unapproved stored image", async () => {
-  const html = renderToStaticMarkup(
+  const html = await renderAsyncServerTree(
     await projects.default({ searchParams: Promise.resolve({ lang: "en" }) }),
   );
   assert.match(html, /Synthetic category/);
-  assert.match(html, /Location: Synthetic location/);
+  assert.match(html.replaceAll("<!-- -->", ""), /Location: Synthetic location/);
   assert.doesNotMatch(html, /unverified.example/);
 });
 const products = await bundle("app/products/[slug]/page.tsx", {

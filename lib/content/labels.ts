@@ -1,0 +1,35 @@
+const labels: Record<string, [string, string]> = {
+  schools: ["Schools", "Shule"],
+  hospitality: ["Hotels & lodges", "Hoteli na malazi"],
+  healthcare: ["Healthcare", "Vituo vya afya"],
+  offices: ["Offices", "Ofisi"],
+  industrial: ["Industrial facilities", "Viwanda"],
+  residential: ["Homes & compounds", "Nyumba na makazi"],
+  agriculture: ["Agriculture", "Kilimo"],
+  retail: ["Shops & retail", "Maduka"],
+  security: ["Security systems", "Mifumo ya usalama"],
+  networking: ["Networking", "Mitandao"],
+  electrical: ["Electrical engineering", "Uhandisi wa umeme"],
+  energy: ["Energy systems", "Mifumo ya nishati"],
+  climate: ["Climate control", "Udhibiti wa hali ya hewa"],
+  integrated: ["Integrated systems", "Mifumo iliyounganishwa"],
+  cctv: ["CCTV & surveillance", "CCTV na uangalizi"],
+  "electric-fence": ["Electric fencing", "Uzio wa umeme"],
+  "gate-motors": ["Gate automation", "Milango ya kiotomatiki"],
+  "access-control": [
+    "Access & attendance",
+    "Udhibiti wa kuingia na mahudhurio",
+  ],
+  "fire-alarm-systems": ["Fire safety", "Usalama wa moto"],
+  "telephone-systems": ["Business telephony", "Simu za biashara"],
+  "electrical-contracting": ["Electrical contracting", "Kazi za umeme"],
+  "solar-panel-systems": ["Solar engineering", "Mifumo ya sola"],
+  generators: ["Generator engineering", "Mifumo ya jenereta"],
+  "power-backup": ["Power backup", "Umeme wa akiba"],
+  "air-conditioners": ["Air conditioning", "Viyoyozi"],
+  "pa-sound-systems": ["PA & sound systems", "Mifumo ya matangazo na sauti"],
+  "maintenance-support": ["Maintenance & support", "Matengenezo na msaada"],
+};
+export function contentLabel(value: string, lang: "en" | "sw") {
+  return labels[value]?.[lang === "sw" ? 1 : 0] || value;
+}

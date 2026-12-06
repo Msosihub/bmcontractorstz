@@ -1,3 +1,5 @@
+import { projectStudioURL } from "@/lib/content/source.mjs";
+import {redirect} from "next/navigation";
 import { requireAdminPage } from "@/lib/auth/admin-auth";
 /**
  * Admin Projects Page
@@ -26,6 +28,8 @@ import { toggleProjectPublished } from "./actions";
 
 export default async function AdminProjectsPage() {
   await requireAdminPage();
+  const studio = projectStudioURL();
+  if (studio) redirect(studio);
   const projects = await prisma.project.findMany({
     orderBy: {
       createdAt: "desc",

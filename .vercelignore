@@ -25,3 +25,7 @@ scripts/cleanup-enquiry-receipts.mjs
 prisma/seed.ts
 prisma/seed
 prisma/migrations
+
+# Separate local CMS and private development runtime never belong to website uploads.
+.local-cms
+platform/cms

@@ -18,6 +18,7 @@
 
 "use server";
 
+import { assertLegacyProjectWrites } from "@/lib/content/source.mjs";
 import { revalidatePath } from "next/cache";
 import { prisma } from "@/lib/prisma";
 import { requireAdmin } from "@/lib/auth/admin-auth";
@@ -37,6 +38,7 @@ function slugify(value: string) {
 
 export async function createProject(formData: FormData) {
   await requireAdmin();
+  assertLegacyProjectWrites();
   validateAdminForm(formData);
   const titleEn = String(formData.get("titleEn") || "").trim();
   const titleSw = String(formData.get("titleSw") || "").trim();
@@ -89,6 +91,7 @@ export async function createProject(formData: FormData) {
 
 export async function toggleProjectPublished(formData: FormData) {
   await requireAdmin();
+  assertLegacyProjectWrites();
   validateAdminForm(formData);
   /**
    * Publish or hide a project/gallery record without deleting it.
@@ -115,6 +118,7 @@ export async function toggleProjectPublished(formData: FormData) {
 
 export async function updateProject(formData: FormData) {
   await requireAdmin();
+  assertLegacyProjectWrites();
   validateAdminForm(formData);
   /**
    * Updates an existing project/gallery record.
