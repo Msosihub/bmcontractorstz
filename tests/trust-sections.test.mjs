@@ -102,6 +102,7 @@ test("motion CSS supplies opposite directions, hover/focus/persistent pause, key
   assert.match(source, /<ManufacturerBelts lang=\{lang\}/);
   assert.match(source, /className="bm-chapter-nav"/);
   const directory = await readFile("app/services/page.tsx", "utf8");
-  assert.ok(directory.includes('kind="sectors"'));
-  assert.ok(directory.includes('className="sd-divisions"'));
+  assert.ok(directory.includes('className="sdir-guide"'));
+  assert.ok(directory.includes('className="sdir-chapters"'));
+  assert.ok(directory.includes('<DirectorySignal />'));
 });
