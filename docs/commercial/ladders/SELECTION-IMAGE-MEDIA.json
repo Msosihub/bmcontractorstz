@@ -1,0 +1,25 @@
+{
+  "source": "docs/commercial/ladders/selection-originals/maintenance-ladder.png",
+  "width": 1122,
+  "height": 1402,
+  "originalSHA256": "eec9940aaa7d71b93d7fae47e80931700231a05286e499db8be6ba8453af68d9",
+  "variants": [
+    {
+      "src": "/images/ladders/selection-maintenance-384.webp",
+      "sha256": "57f258e978c2e514eb73330357f05530e1c442a949cde8886c87a04a063d971a"
+    },
+    {
+      "src": "/images/ladders/selection-maintenance-640.webp",
+      "sha256": "4c955f7310b5c4d8b73a99caafcd373bd4069548f4c2406c1d83b800eb4289da"
+    },
+    {
+      "src": "/images/ladders/selection-maintenance-960.webp",
+      "sha256": "09058eb47b8d0f7e5e15423ac24044ebe9a07e06524621ae4be6f1650979236a"
+    },
+    {
+      "src": "/images/ladders/selection-maintenance.webp",
+      "sha256": "b30f906e8648c61da200d6a8cea3e97de8467f73e7361f2c70b58d301be54ef7"
+    }
+  ],
+  "scope": "Conceptual architectural selection scene. No exact SKU, project or partnership identity."
+}

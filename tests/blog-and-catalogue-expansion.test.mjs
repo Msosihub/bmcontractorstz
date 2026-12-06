@@ -58,6 +58,7 @@ test("journal exposes reviewed published articles only, with bilingual copy, loc
     assert((await readFile("public" + a.image)).length > 1000);
     assert(
       [
+        "ladders",
         "access-control",
         "hikvision",
         "pa-sound-systems",

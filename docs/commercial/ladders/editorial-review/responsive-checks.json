@@ -1,0 +1,86 @@
+[
+  {
+    "kind": "responsive",
+    "hero": "http://127.0.0.1:3078/images/ladders/editorial-mobile-384.webp",
+    "lang": "en",
+    "overflow": false,
+    "width": 320
+  },
+  {
+    "kind": "responsive",
+    "hero": "http://127.0.0.1:3078/images/ladders/editorial-mobile-384.webp",
+    "lang": "en",
+    "overflow": false,
+    "width": 375
+  },
+  {
+    "kind": "responsive",
+    "hero": "http://127.0.0.1:3078/images/ladders/editorial-mobile-640.webp",
+    "lang": "en",
+    "overflow": false,
+    "width": 390
+  },
+  {
+    "kind": "responsive",
+    "hero": "http://127.0.0.1:3078/images/ladders/editorial-hero-960.webp",
+    "lang": "en",
+    "overflow": false,
+    "width": 820
+  },
+  {
+    "kind": "responsive",
+    "hero": "http://127.0.0.1:3078/images/ladders/editorial-hero.webp",
+    "lang": "en",
+    "overflow": false,
+    "width": 1440
+  },
+  {
+    "kind": "responsive",
+    "hero": "http://127.0.0.1:3078/images/ladders/editorial-hero.webp",
+    "lang": "en",
+    "overflow": false,
+    "width": 1920
+  },
+  {
+    "kind": "responsive",
+    "hero": "http://127.0.0.1:3078/images/ladders/editorial-mobile-640.webp",
+    "lang": "sw",
+    "overflow": false,
+    "width": 320
+  },
+  {
+    "kind": "responsive",
+    "hero": "http://127.0.0.1:3078/images/ladders/editorial-mobile-640.webp",
+    "lang": "sw",
+    "overflow": false,
+    "width": 375
+  },
+  {
+    "kind": "responsive",
+    "hero": "http://127.0.0.1:3078/images/ladders/editorial-mobile-640.webp",
+    "lang": "sw",
+    "overflow": false,
+    "width": 390
+  },
+  {
+    "kind": "responsive",
+    "hero": "http://127.0.0.1:3078/images/ladders/editorial-hero-960.webp",
+    "lang": "sw",
+    "overflow": false,
+    "width": 820
+  },
+  {
+    "kind": "responsive",
+    "hero": "http://127.0.0.1:3078/images/ladders/editorial-hero.webp",
+    "lang": "sw",
+    "overflow": false,
+    "width": 1440
+  },
+  {
+    "kind": "responsive",
+    "hero": "http://127.0.0.1:3078/images/ladders/editorial-hero.webp",
+    "lang": "sw",
+    "overflow": false,
+    "width": 1920
+  }
+]

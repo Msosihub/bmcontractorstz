@@ -97,6 +97,7 @@ export const directoryGroups = [
     summary: { en: "Find equipment for a single job, a trade enquiry or a formal procurement brief.", sw: "Tafuta vifaa kwa kazi moja, mahitaji ya biashara au ombi rasmi la ununuzi." },
     entries: [
       entry("institutional-procurement", ClipboardList, "Institutional Procurement", "Ununuzi wa Vifaa kwa Taasisi", "Submit an RFQ, specification or bill of quantities for review.", "Tuma ombi la bei, vipimo vya kiufundi au orodha ya vifaa (BOQ) kwa mapitio."),
+      entry("ladders", Wrench, "Ladders & Access Equipment", "Ngazi na Vifaa vya Kufikia Juu", "Compare ladder types, materials and configurations for your task.", "Linganisha aina za ngazi, nyenzo na mipangilio kulingana na kazi yako."),
       entry("equipment", PackageSearch, "Equipment Directory", "Orodha ya Vifaa", "Explore technical equipment, brands and model guides.", "Angalia vifaa vya kiufundi, chapa na miongozo ya modeli."),
       entry("trade", Truck, "Trade Supply", "Ugavi kwa Mafundi na Wauzaji", "Discuss equipment sourcing for installations, repeat orders or resale.", "Jadili upatikanaji wa vifaa kwa kazi za ufungaji, oda za mara kwa mara au kuuza tena."),
     ],

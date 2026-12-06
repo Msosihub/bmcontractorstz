@@ -36,6 +36,7 @@ export const publicPages: Record<
       "Pata huduma za BM Contractors za ulinzi, usalama wa moto, umeme, nishati, TEHAMA, viyoyozi, matengenezo na ugavi wa vifaa.",
     ],
   },
+  "/equipment/ladders": {en:["Professional Ladders & Access Equipment", "Explore aluminium, fibreglass and steel ladder families with BM Contractors Tanzania."],sw:["Ngazi na Vifaa vya Kufikia Juu", "Chunguza ngazi za alumini, fibreglass na chuma Tanzania."]},
   "/products": {
     en: [
       "Products & Equipment",

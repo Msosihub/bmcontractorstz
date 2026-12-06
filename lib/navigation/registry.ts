@@ -2,6 +2,8 @@ import relations from "@/data/service-relations.json";
 import type { Destination, NavGroup } from "./types";
 /** Navigation relationships only. Database publication remains authoritative. */
 const routeDestinations: Omit<Destination,"relatedServices">[] = [
+  {id:"ladders",title:{en:"Ladders & access equipment",sw:"Ngazi na vifaa vya kufikia juu"},href:"/equipment/ladders",parentId:"equipment",status:"published",serviceSlugs:[],equipmentCategories:["ladders"],visibility:"public"},
+  {id:"catalogue-ladders",title:{en:"Complete ladder catalogue",sw:"Katalogi kamili ya ngazi"},href:"/catalogue/ladders",parentId:"ladders",status:"published",serviceSlugs:[],equipmentCategories:["ladders"],visibility:"public"},
  {id:"trade",title:{en:"Trade supply & professional buyers",sw:"Ugavi kwa mafundi na wauzaji"},href:"/trade",parentId:"equipment",status:"published",serviceSlugs:[],equipmentCategories:[],visibility:"public"},
  {id:"hospitality",title:{en:"Hotels, lodges & hospitality",sw:"Hoteli, lodge na malazi"},href:"/industries/hospitality",parentId:"services",status:"published",serviceSlugs:[],equipmentCategories:[],visibility:"public"},
  {id:"schools",title:{en:"Schools & boarding schools",sw:"Shule na mabweni"},href:"/industries/schools",parentId:"services",status:"published",serviceSlugs:[],equipmentCategories:[],visibility:"public"},
@@ -988,7 +990,8 @@ export const navigationGroups: NavGroup[] = [
           },
           {
             "destination": "institutional-procurement"
-          }
+          },
+          {"destination":"ladders"}
         ]
       }
     ]
@@ -1162,6 +1165,11 @@ export const navigationGroups: NavGroup[] = [
           },
           {"destination":"catalogue-fire-safety"}
         ]
+      },
+      {
+        "id": "access-equipment",
+        "title": {"en":"Ladders & access", "sw":"Ngazi na vifaa vya kufikia juu"},
+        "items": [{"destination":"ladders"},{"destination":"catalogue-ladders"}]
       },
       {
         "id": "power-equipment",

@@ -26,7 +26,7 @@ test("all published canonical service routes appear once, with the flagship thre
     const ids = linked(html);
     assert.deepEqual(ids.slice(0, 3), ["cctv", "electric-fence", "gate-motors"]);
     assert.equal(new Set(ids).size, ids.length);
-    assert.deepEqual(new Set(ids), new Set([...unique.map(d => d.id), "equipment", "trade"]));
+    assert.deepEqual(new Set(ids), new Set([...unique.map(d => d.id), "ladders", "equipment", "trade"]));
     canonical.forEach(d => assert(html.includes(d.href + "?lang=" + lang), d.id));
     assert(!html.includes("/services/ladders"));
     assert.equal((html.match(/class="sdir-chapter"/g) ?? []).length, 8);
@@ -55,7 +55,7 @@ test("withdrawn destinations and empty categories disappear, including related j
 
 test("unavailable publication data preserves independent links and suppresses service-specific calls to action", async () => {
   const html = await directory("en", [], true);
-  assert.deepEqual(linked(html), ["equipment", "trade"]);
+  assert.deepEqual(linked(html), ["ladders", "equipment", "trade"]);
   assert(html.includes('role="status"'));
   assert(!html.includes('href="/services/'));
   for (const href of ["/products?lang=en", "/trade?lang=en", "/contact?lang=en", "/request-site-survey?lang=en", "/whatsapp?lang=en", "tel:+255760111880"])

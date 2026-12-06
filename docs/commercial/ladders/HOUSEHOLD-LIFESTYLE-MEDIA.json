@@ -1,0 +1,36 @@
+{
+  "original": "docs/commercial/ladders/household-originals/woman-red-steel-ladder.png",
+  "width": 1536,
+  "height": 1024,
+  "widths": [
+    384,
+    640,
+    960,
+    1280,
+    1536
+  ],
+  "originalSHA256": "1b2e411643bebfb1324f41bfb91c25aa2919935a356dbe7d0d783231841f57c6",
+  "variants": [
+    {
+      "file": "/images/ladders/household-living-384.webp",
+      "sha256": "eed4f245e9067c91c682a7bbc8647b2716657e6e7fa8204c738087bba401f5fb"
+    },
+    {
+      "file": "/images/ladders/household-living-640.webp",
+      "sha256": "0fdc22803783f270a73f95f20e9b26a1c5e445f77dd0b612e1ae61cb53f57740"
+    },
+    {
+      "file": "/images/ladders/household-living-960.webp",
+      "sha256": "d1e16ebf45105d6d0541d99e3510758940ea8275194dae5563443c9b81b6d7a6"
+    },
+    {
+      "file": "/images/ladders/household-living-1280.webp",
+      "sha256": "00e93d87968f9759f7eb085f322be54a5b6bcac12bdd3b5526bc503e45f90dd5"
+    },
+    {
+      "file": "/images/ladders/household-living.webp",
+      "sha256": "66f31c82efbce183258eabff8ecf8f3e9b335fffe9c775445514ea2cc6f02a8b"
+    }
+  ],
+  "scope": "Generated architectural household scene with adult woman; no exact model identity or BM customer/project claim."
+}
