@@ -1,288 +1,187 @@
-import Image from "@/components/media/ReliableLocalImage";
+import { ArrowDown, ArrowUpRight, MessageCircle, Phone } from "lucide-react";
 import { Breadcrumbs } from "@/components/navigation/Breadcrumbs";
-import { Header } from "@/components/site/Header";
 import { Footer } from "@/components/site/Footer";
-import { EngineeringMotion } from "@/components/premium/EngineeringMotion";
-import { TrustBelt } from "@/components/premium/TrustBelt";
+import { Header } from "@/components/site/Header";
+import { siteConfig } from "@/data/site";
+import { navigationHref } from "@/lib/navigation/href";
+import { destinationById, isVisible } from "@/lib/navigation/resolve";
 import { navigationSnapshot } from "@/lib/navigation/server";
-import legacy from "@/data/secondary-services.json";
-import services from "@/data/premium-services.json";
-import divisions from "@/data/service-divisions.json";
+import { directoryGroups, directoryJourneys } from "./directory";
 import "./directory.css";
-const divisionImages: Record<string, { src: string; en: string; sw: string }> =
-  {
-    security: {
-      src: "/images/hikvision/reception.webp",
-      en: "A contemporary reception and building entrance",
-      sw: "Mapokezi na mlango wa jengo la kisasa",
-    },
-    electrical: {
-      src: "/images/electrical-contracting/industrial-hero.webp",
-      en: "Electrical infrastructure in an industrial setting",
-      sw: "Miundombinu ya umeme katika mazingira ya kiwanda",
-    },
-    power: {
-      src: "/images/solar-engineering/campus-1600.webp",
-      en: "Solar arrays at a commercial campus",
-      sw: "Paneli za sola kwenye majengo ya biashara",
-    },
-    ict: {
-      src: "/assets/network-1440.webp",
-      en: "Organized network equipment and cabling",
-      sw: "Vifaa na nyaya za mtandao zilizopangwa",
-    },
-    "support-supply": {
-      src: "/assets/hvac-1440.webp",
-      en: "Air conditioning in a contemporary workplace",
-      sw: "Kiyoyozi katika eneo la kazi la kisasa",
-    },
+
+function directoryVisibility(unpublished: ReadonlySet<string>, degraded: boolean) {
+  return (id: string) => {
+    const destination = destinationById.get(id);
+    if (!destination || (degraded && destination.serviceSlugs.length)) return undefined;
+    // Preserve the directory’s existing CCTV dependency for the Hikvision solution.
+    if (id === "hikvision" && unpublished.has("cctv")) return undefined;
+    return isVisible(destination, unpublished) ? destination.href ?? undefined : undefined;
   };
-export default async function Page({
-  searchParams,
-}: {
-  searchParams: Promise<{ lang?: string }>;
-}) {
-  const lang = (await searchParams).lang === "sw" ? "sw" : "en",
-    sw = lang === "sw",
-    t = (en: string, ki: string) => (sw ? ki : en);
+}
+
+export default async function Page({ searchParams }: { searchParams: Promise<{ lang?: string }> }) {
+  const lang = (await searchParams).lang === "sw" ? "sw" : "en";
+  const t = (en: string, sw: string) => lang === "sw" ? sw : en;
   const { unpublished, degraded } = await navigationSnapshot();
+  const visibleHref = directoryVisibility(unpublished, degraded);
+  const groups = directoryGroups.map(group => ({
+    ...group,
+    entries: group.entries.flatMap(entry => {
+      const href = visibleHref(entry.id);
+      return href ? [{ ...entry, href: navigationHref(href, lang) }] : [];
+    }),
+  })).filter(group => group.entries.length > 0);
+  const journeys = directoryJourneys.flatMap(entry => {
+    const href = visibleHref(entry.id);
+    return href ? [{ ...entry, href: navigationHref(href, lang) }] : [];
+  });
+  const subject = t("Engineering services enquiry", "Ombi la huduma za uhandisi");
+  const brief = t(
+    "Property type:\nLocation:\nSystem or service needed:\nProject stage or timing:",
+    "Aina ya jengo au eneo:\nMahali:\nMfumo au huduma inayohitajika:\nHatua ya mradi au muda unaotarajiwa:",
+  );
+  const quote = "/contact?" + new URLSearchParams({ lang, subject, brief });
+  const survey = "/request-site-survey?" + new URLSearchParams({ lang, service: subject, brief });
+  const whatsapp = "/whatsapp?" + new URLSearchParams({
+    lang,
+    text: t("Hello BM. I’d like help choosing an engineering service for my project.", "Habari BM. Naomba msaada wa kuchagua huduma ya uhandisi kwa mradi wangu."),
+  });
+
   return (
     <>
       <Header lang={lang} />
-      <main id="main" className="premium-main services-experience">
+      <main id="main" className="premium-main bm-service-directory">
         <Breadcrumbs id="services" lang={lang} />
-        <section className="sd-intro">
-          <div>
-            <p className="eyebrow">
-              {t(
-                "FIVE DIVISIONS. ONE CONSIDERED APPROACH.",
-                "IDARA TANO. MPANGILIO MMOJA WA KAZI.",
-              )}
-            </p>
-            <h1>
-              {t("Built around", "Huduma zinazozingatia")}
-              <em>{t("your everyday.", "mahitaji yako.")}</em>
+        <section className="sdir-hero" aria-labelledby="sdir-heading">
+          <div className="sdir-hero-copy">
+            <p className="sdir-eyebrow">{t("Engineering services across Tanzania", "Huduma za uhandisi kote Tanzania")}</p>
+            <h1 id="sdir-heading">
+              {t("One engineering partner.", "Mshirika mmoja wa uhandisi.")}
+              <em>{t("Many solutions.", "Suluhisho mbalimbali.")}</em>
             </h1>
-            <p>
-              {t(
-                "Secure the entrance. Keep the power on. Connect the people inside. Find the engineering your building needs.",
-                "Linda lango. Dumisha umeme. Unganisha watu ndani ya jengo. Chagua huduma za uhandisi zinazoendana na eneo lako.",
-              )}
-            </p>
-            <a
-              className="sd-text-action"
-              href={
-                "/contact?lang=" +
-                lang +
-                "&subject=" +
-                encodeURIComponent(
-                  t(
-                    "Help choosing engineering services",
-                    "Msaada wa kuchagua huduma za uhandisi",
-                  ),
-                )
-              }
-            >
-              {t(
-                "Not sure where to begin? Talk to us",
-                "Hujui pa kuanzia? Zungumza nasi",
-              )}{" "}
-              ↗
-            </a>
-          </div>
-          <div className="sd-intro-art">
-            <Image
-              src="/images/hikvision/building.webp"
-              width={1080}
-              height={760}
-              alt={t(
-                "A modern building with distinct entrances and shared spaces",
-                "Jengo la kisasa lenye milango na maeneo ya pamoja",
-              )}
-              sizes="(max-width:850px) 100vw, 48vw"
-              preload
-            />
-            <EngineeringMotion slug="directory" lang={lang} />
-          </div>
-        </section>
-        {!degraded && (
-          <nav
-            className="sd-divisions"
-            id="division-navigation"
-            aria-label={t("Service divisions", "Idara za huduma")}
-          >
-            {divisions
-              .filter((d) => d.slugs.some((slug) => !unpublished.has(slug)))
-              .map((d, i) => (
-                <a href={"#" + d.id} key={d.id}>
-                  <span>0{i + 1}</span>
-                  {sw ? d.shortSw : d.shortEn}
-                  <b aria-hidden="true">↘</b>
-                </a>
-              ))}
-          </nav>
-        )}
-        {degraded ? (
-          <section className="sd-unavailable" role="status">
-            <h2>
-              {t(
-                "Let’s find the right starting point.",
-                "Tuanze kwa kutambua mahitaji yako.",
-              )}
-            </h2>
-            <p>
-              {t(
-                "Service availability could not be checked just now. Our equipment directory and enquiry team are still available.",
-                "Kwa sasa hatujaweza kuthibitisha orodha ya huduma. Bado unaweza kuangalia vifaa au kuwasiliana na timu yetu.",
-              )}
-            </p>
-            <div>
-              <a href={"/products?lang=" + lang}>
-                {t("Explore equipment", "Angalia vifaa")} ↗
+            <p className="sdir-intro">{t(
+              "Security, safety, electrical engineering, technology and technical support for homes, businesses and institutions across Tanzania.",
+              "Ulinzi, usalama, uhandisi wa umeme, teknolojia na msaada wa kiufundi kwa nyumba, biashara na taasisi kote Tanzania.",
+            )}</p>
+            <div className="sdir-actions">
+              <a className="sdir-button sdir-button-gold" href="#division-navigation">
+                {t("Explore our services", "Angalia huduma zetu")}
+                <ArrowDown size={17} aria-hidden="true" />
               </a>
-              <a href={"/contact?lang=" + lang}>
-                {t("Contact our team", "Wasiliana nasi")} ↗
-              </a>
-              <a href={"/request-site-survey?lang=" + lang}>
-                {t("Request a site survey", "Omba tathmini ya eneo")} ↗
+              <a className="sdir-button sdir-button-outline" href={quote}>
+                {t("Discuss your project", "Jadili mradi wako")}
+                <ArrowUpRight size={17} aria-hidden="true" />
               </a>
             </div>
-          </section>
-        ) : (
-          divisions.map((d, i) => {
-            const slugs = d.slugs.filter((slug) => !unpublished.has(slug)),
-              image = divisionImages[d.id];
-            if (!slugs.length) return null;
-            return (
-              <section
-                key={d.id}
-                className={"sd-chapter sd-chapter-" + d.id}
-                id={d.id}
-                aria-labelledby={d.id + "-title"}
-              >
-                <div className="sd-chapter-image">
-                  {image.src === "/images/solar-engineering/campus-1600.webp" ? (
-                    <picture>
-                      <source
-                        type="image/webp"
-                        srcSet="/images/solar-engineering/services-campus-384.webp 384w, /images/solar-engineering/services-campus-640.webp 640w, /images/solar-engineering/services-campus-960.webp 960w, /images/solar-engineering/services-campus-1280.webp 1280w"
-                        sizes="(max-width:850px) calc(100vw - 40px), (max-width:1400px) 40vw, 560px"
-                      />
-                      <Image
-                        src="/images/solar-engineering/services-campus-640.webp"
-                        alt={image[lang]}
-                        fill
-                        unoptimized
-                      />
-                    </picture>
-                  ) : (
-                    <Image
-                      src={image.src}
-                      alt={image[lang]}
-                      fill
-                      sizes="(max-width:850px) 100vw, 42vw"
-                    />
-                  )}
-                  <span aria-hidden="true">0{i + 1}</span>
-                </div>
-                <div className="sd-chapter-copy">
-                  <p className="eyebrow">0{i + 1} / BM ENGINEERING</p>
-                  <h2 id={d.id + "-title"}>{d[lang]}</h2>
-                  <p>{sw ? d.descriptionSw : d.descriptionEn}</p>
-                  <div className="sd-service-links">
-                    {slugs.map((slug) => {
-                      const core = services.find((s) => s.slug === slug),
-                        secondary = legacy.find((s) => s.slug === slug),
-                        name = core
-                          ? core[lang].name
-                          : sw
-                            ? secondary?.titleSw
-                            : secondary?.titleEn;
-                      return (
-                        <a
-                          key={slug}
-                          href={"/services/" + slug + "?lang=" + lang}
-                        >
-                          <span>{name}</span>
-                          <b aria-hidden="true">↗</b>
-                        </a>
-                      );
-                    })}
-                    {d.id === "security" && !unpublished.has("cctv") && (
-                      <a href={"/services/hikvision?lang=" + lang}>
-                        <span>
-                          {t(
-                            "Hikvision building security",
-                            "Hikvision kwa ulinzi wa majengo",
-                          )}
-                        </span>
-                        <b aria-hidden="true">↗</b>
-                      </a>
-                    )}
-                  </div>
-                  <div className="sd-chapter-actions">
-                    <a
-                      href={
-                        "/contact?lang=" +
-                        lang +
-                        "&subject=" +
-                        encodeURIComponent(d[lang])
-                      }
-                    >
-                      {t("Discuss this division", "Jadili mahitaji haya")} ↗
-                    </a>
-                    <a
-                      href={
-                        "/products?lang=" +
-                        lang +
-                        "&q=" +
-                        encodeURIComponent(sw ? d.shortSw : d.shortEn)
-                      }
-                    >
-                      {t("Equipment enquiries", "Ulizia vifaa")} ↗
-                    </a>
-                  </div>
-                </div>
-              </section>
-            );
-          })
-        )}
-        <section className="sd-final">
-          <div>
-            <p className="eyebrow">
-              {t(
-                "EQUIPMENT. INSTALLATION. ONGOING CARE.",
-                "VIFAA. UFUNGAJI. MATENGENEZO.",
-              )}
-            </p>
-            <h2>
-              {t(
-                "One building.\nA joined-up brief.",
-                "Jengo moja.\nMahitaji yanayoratibiwa.",
-              )}
-            </h2>
           </div>
-          <div>
-            <p>
-              {t(
-                "Share the location, how the building is used and what needs to work better. We’ll help shape the scope before a quotation.",
-                "Tueleze eneo, matumizi ya jengo na unachotaka kuboresha. Tutakusaidia kufafanua wigo kabla ya nukuu ya bei.",
-              )}
-            </p>
-            <a
-              className="button dark"
-              href={"/request-site-survey?lang=" + lang}
-            >
-              {t("Request a site assessment", "Omba tathmini ya eneo")} ↗
-            </a>
-            {!degraded && !unpublished.has("institutional-procurement") && (
-              <a href={"/services/institutional-procurement?lang=" + lang}>
-                {t("Institutional RFQs & BOQs", "RFQ na BOQ za taasisi")} ↗
-              </a>
-            )}
+          <div className="sdir-hero-image">
+            {/* Approved local renditions are served directly to keep this page independent of optimizer availability. */}
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src="/images/hikvision/building-640.webp"
+              srcSet="/images/hikvision/building-384.webp 384w, /images/hikvision/building-640.webp 640w, /images/hikvision/building-960.webp 960w, /images/hikvision/building-1280.webp 1280w"
+              sizes="(max-width: 45rem) 100vw, (max-width: 83rem) 52vw, 690px"
+              width={960}
+              height={541}
+              fetchPriority="high"
+              alt={t("A contemporary building entrance in a Tanzanian setting", "Mlango wa jengo la kisasa katika mandhari ya Tanzania")}
+            />
           </div>
         </section>
-        <TrustBelt kind="sectors" lang={lang} managedMotion />
+
+        <div className="sdir-wrap">
+          <nav id="division-navigation" className="sdir-index" aria-labelledby="sdir-index-title">
+            <div className="sdir-index-heading">
+              <h2 id="sdir-index-title">{t("Find a service", "Tafuta huduma")}</h2>
+              <p>{t("Choose a category to jump to its services.", "Chagua kundi ili ufikie huduma zake moja kwa moja.")}</p>
+            </div>
+            <ul>
+              {groups.map(({ id, icon: Icon, short }) => (
+                <li key={id}>
+                  <a href={"#" + id}><Icon size={18} aria-hidden="true" />{short[lang]}<ArrowDown className="sdir-index-arrow" size={15} aria-hidden="true" /></a>
+                </li>
+              ))}
+            </ul>
+          </nav>
+
+          {degraded && (
+            <section className="sdir-status" role="status" aria-labelledby="sdir-status-title">
+              <h2 id="sdir-status-title">{t("We can still help with your project", "Bado tunaweza kukusaidia kwa mradi wako")}</h2>
+              <p>{t(
+                "We couldn’t check the full service list just now. Browse equipment or tell our team what you need.",
+                "Kwa sasa hatujaweza kuthibitisha orodha kamili ya huduma. Angalia vifaa au eleza mahitaji yako kwa timu yetu.",
+              )}</p>
+              <a href={quote}>{t("Contact our team", "Wasiliana nasi")} <ArrowUpRight size={16} aria-hidden="true" /></a>
+            </section>
+          )}
+
+          <div className="sdir-chapters">
+            {groups.map(({ id, title, summary, tone, entries, icon: GroupIcon }) => (
+              <section id={id} className="sdir-chapter" data-tone={tone} key={id} aria-labelledby={id + "-title"}>
+                <header className="sdir-chapter-header">
+                  <GroupIcon size={30} strokeWidth={1.55} aria-hidden="true" />
+                  <div>
+                    <h2 id={id + "-title"}>{title[lang]}</h2>
+                    <p>{summary[lang]}</p>
+                  </div>
+                </header>
+                {id === "climate" && <span id="support-supply" className="sdir-legacy-anchor" />}
+                <ul className="sdir-entries">
+                  {entries.map(({ id, title, description, icon: Icon, photo, href }) => (
+                    <li key={id} className={photo ? "sdir-feature" : "sdir-service"}>
+                      <a href={href} data-service-destination={id}>
+                        {photo && (
+                          /* eslint-disable-next-line @next/next/no-img-element */
+                          <img src={"/images/services-directory/" + photo + "-400.webp"}
+                            srcSet={"/images/services-directory/" + photo + "-400.webp 400w, /images/services-directory/" + photo + "-720.webp 720w"}
+                            sizes="(max-width: 45rem) 92vw, 31vw" width={720} height={400}
+                            loading="lazy" decoding="async" alt=""
+                          />
+                        )}
+                        <div className="sdir-service-copy">
+                          <Icon className="sdir-item-icon" size={23} strokeWidth={1.65} aria-hidden="true" />
+                          <div>
+                            <h3>{title[lang]}</h3>
+                            <p>{description[lang]}</p>
+                          </div>
+                          <ArrowUpRight className="sdir-arrow" size={19} strokeWidth={1.65} aria-hidden="true" />
+                        </div>
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </section>
+            ))}
+          </div>
+
+          <section className="sdir-guide" aria-labelledby="sdir-guide-title">
+            <div className="sdir-guide-copy">
+              <h2 id="sdir-guide-title">{t("Not sure which solution you need?", "Huna uhakika ni huduma gani unahitaji?")}</h2>
+              <p>{t("Start with the type of property or work you have in mind.", "Anza na aina ya eneo au kazi unayopanga.")}</p>
+            </div>
+            <ul>
+              {journeys.map(({ id, title, description, icon: Icon, href }) => (
+                <li key={id}><a href={href}><Icon size={22} strokeWidth={1.7} aria-hidden="true" />
+                  <div><h3>{title[lang]}</h3><p>{description[lang]}</p></div>
+                  <ArrowUpRight size={18} aria-hidden="true" />
+                </a></li>
+              ))}
+            </ul>
+          </section>
+
+          <section className="sdir-enquiry" aria-labelledby="sdir-enquiry-title">
+            <div>
+              <h2 id="sdir-enquiry-title">{t("Let’s scope your project.", "Tupange mradi wako pamoja.")}</h2>
+              <p>{t("Tell us where the work is, what needs to work better and whether you need equipment, installation or support.", "Tueleze eneo la kazi, unachotaka kuboresha na kama unahitaji vifaa, ufungaji au msaada wa kiufundi.")}</p>
+            </div>
+            <div className="sdir-contact-actions">
+              <a className="sdir-button sdir-button-gold" href={quote}>{t("Request a quotation", "Omba nukuu ya bei")} <ArrowUpRight size={17} aria-hidden="true" /></a>
+              <a className="sdir-button sdir-button-outline" href={survey}>{t("Request a site survey", "Omba ukaguzi wa eneo")} <ArrowUpRight size={17} aria-hidden="true" /></a>
+              <a className="sdir-contact-link" href={"tel:" + siteConfig.sales.raw}><Phone size={17} aria-hidden="true" /> {siteConfig.sales.label}</a>
+              <a className="sdir-contact-link" href={whatsapp}><MessageCircle size={18} aria-hidden="true" /> WhatsApp</a>
+            </div>
+          </section>
+        </div>
       </main>
       <Footer lang={lang} />
     </>

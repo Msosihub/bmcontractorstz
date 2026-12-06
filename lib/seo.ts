@@ -28,12 +28,12 @@ export const publicPages: Record<
   },
   "/services": {
     en: [
-      "Security & Technical Services",
-      "Explore BM Contractors security, networking, solar and backup power services in Tanzania.",
+      "Engineering Services in Tanzania",
+      "Find BM Contractors services for security, fire safety, electrical engineering, power, ICT, air conditioning, maintenance and equipment supply.",
     ],
     sw: [
-      "Huduma za Usalama na Ufundi",
-      "Fahamu huduma za BM Contractors za usalama, mitandao, nishati ya jua na umeme wa akiba Tanzania.",
+      "Huduma za Uhandisi Tanzania",
+      "Pata huduma za BM Contractors za ulinzi, usalama wa moto, umeme, nishati, TEHAMA, viyoyozi, matengenezo na ugavi wa vifaa.",
     ],
   },
   "/products": {
