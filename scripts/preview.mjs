@@ -25,7 +25,7 @@ if(mode==="prepare" || mode==="sync"){
  try{
   const existing=await client.query("SELECT count(*) FROM information_schema.tables WHERE table_schema='public'");
   if(Number(existing.rows[0].count)!==0) throw new Error("Preview database must be freshly started in memory; no existing tables will be overwritten.");
-  for(const name of ["20260704193720_init","20261016080000_reconcile_auth_and_intake"]) await client.query(await readFile(path.join(root,"prisma/migrations",name,"migration.sql"),"utf8"));
+  for(const name of ["20260704193720_init","20261016080000_reconcile_auth_and_intake","20261207090000_website_enquiry_sync"]) await client.query(await readFile(path.join(root,"prisma/migrations",name,"migration.sql"),"utf8"));
   await client.query(`INSERT INTO "Product" ("id","slug","name","description","updatedAt") VALUES
    ('preview-camera','preview-camera','PREVIEW ONLY — Camera fixture','Test fixture only. Not an actual offer.',CURRENT_TIMESTAMP);
    INSERT INTO "CctvPackage" ("id","slug","titleEn","titleSw","cameras","descriptionEn","descriptionSw","includedItems","updatedAt") VALUES

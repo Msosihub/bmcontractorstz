@@ -26,6 +26,7 @@ const navItems = [
   { label: "Dashboard", href: "/admin" },
   { label: "Site Surveys", href: "/admin/site-surveys" },
   { label: "Messages", href: "/admin/messages" },
+  { label: "Website Enquiries", href: "/admin/enquiries" },
   { label: "Services", href: "/admin/services" },
   { label: "Products", href: "/admin/products" },
   { label: "CCTV Packages", href: "/admin/packages" },

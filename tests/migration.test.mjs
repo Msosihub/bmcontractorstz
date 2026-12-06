@@ -12,6 +12,7 @@ test("fresh migration chain reproduces Prisma columns and preserves legacy data/
   INSERT INTO "SupportArticle" ("id","slug","titleEn","contentEn","category","updatedAt") VALUES ('fixture','fixture','Fixture','Original content','Original category',CURRENT_TIMESTAMP);
   INSERT INTO "Project" ("id","titleEn","serviceType","updatedAt") VALUES ('fixture','Fixture','CCTV',CURRENT_TIMESTAMP);`);
   await db.exec(await readFile("prisma/migrations/20261016080000_reconcile_auth_and_intake/migration.sql","utf8"));
+  await db.exec(await readFile("prisma/migrations/20261207090000_website_enquiry_sync/migration.sql","utf8"));
   assert.equal((await db.query('SELECT price FROM "Product" WHERE id=\'fixture\'')).rows[0].price,12345);
   assert.equal((await db.query('SELECT cameras FROM "CctvPackage" WHERE id=\'fixture\'')).rows[0].cameras,8);
   assert.equal((await db.query('SELECT "categoryEn" FROM "SupportArticle" WHERE id=\'fixture\'')).rows[0].categoryEn,"Original category");

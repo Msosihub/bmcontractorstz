@@ -272,3 +272,29 @@ model EnquirySubmission {
   @@index([fingerprint, createdAt])
   @@index([senderHash, createdAt])
 }
+
+model WebsiteEnquiryDay {
+  day        String @id
+  lastNumber Int
+}
+
+model WebsiteEnquirySync {
+  recordId      String   @id
+  reference     String   @unique
+  kind          String
+  category      String
+  location      String?
+  organization  String?
+  requestedItem String?
+  state         String   @default("PENDING")
+  crmLeadId     String?
+  assignedStaff String?
+  attempts      Int      @default(0)
+  availableAt   DateTime @default(now())
+  lease         String?
+  failureCode   String?
+  smsState      String   @default("PENDING")
+  createdAt     DateTime @default(now())
+
+  @@index([state, availableAt])
+}

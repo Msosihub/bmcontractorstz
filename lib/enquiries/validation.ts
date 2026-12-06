@@ -74,6 +74,8 @@ export function parseEnquiry(form: FormData, kind: "contact" | "survey") {
     preferredContactMethod: field(form, "preferredContactMethod", 50),
     selectedPackage: field(form, "selectedPackage", 200),
     selectedProduct: field(form, "selectedProduct", 200),
+    organization: field(form, "organization", 120),
+    purpose,
   };
 }
 export type EnquiryInput = ReturnType<typeof parseEnquiry>;
@@ -82,6 +84,7 @@ export type EnquiryInput = ReturnType<typeof parseEnquiry>;
 export function enquiryDraft(form: FormData) {
   const limits: Record<string, number> = {
     fullName: 120,
+    organization: 120,
     phone: 30,
     email: 254,
     message: 3000,

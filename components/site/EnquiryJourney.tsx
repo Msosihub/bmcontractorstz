@@ -591,6 +591,10 @@ export function EnquiryJourney(props: Props) {
             />
           </label>
           <label>
+            <span>{t("Organization (optional)", "Jina la taasisi (si lazima)")}</span>
+            <JourneyInput name="organization" maxLength={120} autoComplete="organization" />
+          </label>
+          <label>
             <span>{t("What can we help with?", "Tukusaidie nini?")}</span>
             <JourneySelect
               name="purpose"

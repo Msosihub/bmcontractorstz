@@ -79,17 +79,18 @@ test("failed-save drafts contain bounded user fields and exclude arbitrary/actio
   for (const k of ["website", "DATABASE_URL", "$ACTION_TOKEN"])
     assert(!(k in d));
 });
-let selection, lookup, point;
+let selection, lookup, point, reference;
 globalThis.__receipt = {
   get: () => point,
   set: () => {},
   find: async (args) => ((lookup = args), selection),
+  reference: async () => reference,
 };
 const receipt = await bundle("lib/enquiries/receipt.ts", {
   "next/headers":
     "export async function cookies(){return {get:()=>globalThis.__receipt.get(),set:(...a)=>globalThis.__receipt.set(...a)}}",
   "@/lib/prisma":
-    "export const prisma={enquirySubmission:{findFirst:(a)=>globalThis.__receipt.find(a)}}",
+    "export const prisma={enquirySubmission:{findFirst:(a)=>globalThis.__receipt.find(a)},websiteEnquirySync:{findUnique:()=>globalThis.__receipt.reference()}}",
 });
 test("success requires an existing recent kind-specific receipt, never a customer record lookup", async () => {
   point = undefined;
@@ -103,6 +104,8 @@ test("success requires an existing recent kind-specific receipt, never a custome
   assert.equal(lookup.where.kind, "contact");
   assert(lookup.where.createdAt.gt instanceof Date);
   assert.equal(lookup.where.recordId, point.value);
+  reference = { reference: "BM-261207-0001" };
+  assert.equal(await receipt.confirmedEnquiryReceipt("contact"), reference.reference);
 });
 test("receipt lookup degrades only on recognized transport failure and propagates permission/identity errors", async () => {
   point = { value: "fixture_reference_123" };

@@ -113,7 +113,7 @@ let calls = 0,
 globalThis.__bmTest = {
   persist: async () => {
     calls++;
-    return { id: "fixture-id", isNew };
+    return { id: "fixture-id", reference: "BM-261207-0001", isNew };
   },
   notify: async () => {
     notifications++;
