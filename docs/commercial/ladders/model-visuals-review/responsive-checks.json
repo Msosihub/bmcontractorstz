@@ -1,0 +1,122 @@
+[
+  {
+    "illustrations": 12,
+    "lang": "en",
+    "overflow": false,
+    "pagination": [
+      "/catalogue/ladders?lang=en&page=2&visual=illustration"
+    ],
+    "selected": "illustration",
+    "width": 320
+  },
+  {
+    "illustrations": 12,
+    "lang": "en",
+    "overflow": false,
+    "pagination": [
+      "/catalogue/ladders?lang=en&page=2&visual=illustration"
+    ],
+    "selected": "illustration",
+    "width": 375
+  },
+  {
+    "illustrations": 12,
+    "lang": "en",
+    "overflow": false,
+    "pagination": [
+      "/catalogue/ladders?lang=en&page=2&visual=illustration"
+    ],
+    "selected": "illustration",
+    "width": 390
+  },
+  {
+    "illustrations": 12,
+    "lang": "en",
+    "overflow": false,
+    "pagination": [
+      "/catalogue/ladders?lang=en&page=2&visual=illustration"
+    ],
+    "selected": "illustration",
+    "width": 820
+  },
+  {
+    "illustrations": 12,
+    "lang": "en",
+    "overflow": false,
+    "pagination": [
+      "/catalogue/ladders?lang=en&page=2&visual=illustration"
+    ],
+    "selected": "illustration",
+    "width": 1440
+  },
+  {
+    "illustrations": 12,
+    "lang": "en",
+    "overflow": false,
+    "pagination": [
+      "/catalogue/ladders?lang=en&page=2&visual=illustration"
+    ],
+    "selected": "illustration",
+    "width": 1920
+  },
+  {
+    "illustrations": 12,
+    "lang": "sw",
+    "overflow": false,
+    "pagination": [
+      "/catalogue/ladders?lang=sw&page=2&visual=illustration"
+    ],
+    "selected": "illustration",
+    "width": 320
+  },
+  {
+    "illustrations": 12,
+    "lang": "sw",
+    "overflow": false,
+    "pagination": [
+      "/catalogue/ladders?lang=sw&page=2&visual=illustration"
+    ],
+    "selected": "illustration",
+    "width": 375
+  },
+  {
+    "illustrations": 12,
+    "lang": "sw",
+    "overflow": false,
+    "pagination": [
+      "/catalogue/ladders?lang=sw&page=2&visual=illustration"
+    ],
+    "selected": "illustration",
+    "width": 390
+  },
+  {
+    "illustrations": 12,
+    "lang": "sw",
+    "overflow": false,
+    "pagination": [
+      "/catalogue/ladders?lang=sw&page=2&visual=illustration"
+    ],
+    "selected": "illustration",
+    "width": 820
+  },
+  {
+    "illustrations": 12,
+    "lang": "sw",
+    "overflow": false,
+    "pagination": [
+      "/catalogue/ladders?lang=sw&page=2&visual=illustration"
+    ],
+    "selected": "illustration",
+    "width": 1440
+  },
+  {
+    "illustrations": 12,
+    "lang": "sw",
+    "overflow": false,
+    "pagination": [
+      "/catalogue/ladders?lang=sw&page=2&visual=illustration"
+    ],
+    "selected": "illustration",
+    "width": 1920
+  }
+]

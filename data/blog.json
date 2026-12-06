@@ -866,5 +866,65 @@
       "sw": "Tueleze eneo, mifumo iliyopo na kama unahitaji marekebisho, ziara za ratiba au pendekezo la mkataba wa mwaka. Wigo na gharama huthibitishwa baada ya tathmini."
     },
     "source": "/services/maintenance-support"
+  },
+  {
+    "slug": "choosing-a-ladder-in-tanzania",
+    "service": "ladders",
+    "image": "/images/ladders/ffl43.webp",
+    "alt": {
+      "en": "Fundi folding aluminium ladder, supplier reference photograph",
+      "sw": "Picha ya rejea ya msambazaji ya ngazi ya alumini Fundi"
+    },
+    "category": {
+      "en": "LADDERS & ACCESS",
+      "sw": "NGAZI NA VIFAA VYA KUFIKIA JUU"
+    },
+    "title": {
+      "en": "Choose the ladder for the task, not just the step count.",
+      "sw": "Chagua ngazi kwa kazi, si idadi ya hatua pekee."
+    },
+    "summary": {
+      "en": "A practical starting point for Tanzanian homes, facilities and procurement teams: describe the task, confirm the configuration and plan storage.",
+      "sw": "Mwongozo kwa nyumba, majengo na wanunuzi wa taasisi Tanzania: eleza kazi, thibitisha mpangilio na panga kuhifadhi."
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "Start with the place you need to reach.",
+          "sw": "Anza na sehemu unayotaka kufikia."
+        },
+        "text": {
+          "en": "Tell your supplier what you need to access and how long the work takes. Ladder length, extended length and working reach describe different things. Do not calculate safe reach from step count alone. A platform or another access method may be more appropriate for the job.",
+          "sw": "Mwambie msambazaji unachotaka kufikia na muda wa kazi. Urefu wa ngazi, urefu ikiwa imerefushwa na urefu wa kufikia ni tofauti. Usihesabu urefu salama kwa idadi ya hatua pekee. Jukwaa au njia nyingine inaweza kufaa zaidi."
+        }
+      },
+      {
+        "title": {
+          "en": "Check material, configuration and load together.",
+          "sw": "Hakiki nyenzo, mpangilio na uwezo pamoja."
+        },
+        "text": {
+          "en": "Aluminium is often convenient to carry but conducts electricity. Fibreglass does not make live electrical work safe. Follow isolation procedures and manufacturer guidance. Confirm allowed configurations, marked load capacity and the combined weight of the user, tools and materials.",
+          "sw": "Alumini mara nyingi ni rahisi kubeba lakini hupitisha umeme. Fibreglass haifanyi kazi kwenye umeme ulio hai kuwa salama. Fuata taratibu za kutenga umeme na mwongozo wa mtengenezaji. Thibitisha mipangilio inayoruhusiwa, uwezo ulioandikwa na jumla ya uzito wa mtumiaji, zana na vifaa."
+        }
+      },
+      {
+        "title": {
+          "en": "Plan inspection, storage and delivery.",
+          "sw": "Panga ukaguzi, kuhifadhi na kupeleka."
+        },
+        "text": {
+          "en": "Inspect feet, rails, steps, hinges and locks before use and follow the model instructions. Keep telescopic mechanisms clean and check that they lock correctly. Share your location, quantity, transport limits and available storage before asking for a quotation. Supplier model references are a starting point; exact dimensions and included items still need confirmation.",
+          "sw": "Kagua miguu, reli, hatua, bawaba na sehemu za kufunga kabla ya matumizi na fuata maelekezo ya modeli. Weka sehemu za telescopic safi na hakiki kufunga kwake. Eleza eneo, idadi, mipaka ya usafiri na nafasi ya kuhifadhi kabla ya kuomba nukuu. Rejea ya modeli ni mwanzo; vipimo halisi na vilivyojumuishwa vinahitaji kuthibitishwa."
+        }
+      }
+    ],
+    "cta": {
+      "en": "Send BM the task, model if known, preferred material, required reach, quantity and delivery location. We will help confirm a suitable specification before supply.",
+      "sw": "Tuma kazi, modeli ikiwa unaijua, nyenzo unayopendelea, urefu wa kufikia, idadi na eneo la kupeleka. Tutasaidia kuthibitisha vipimo kabla ya ugavi."
+    },
+    "source": "https://ladderassociation.org.uk/telescopic-ladders/",
+    "reviewed": "2026-11-27",
+    "published": true
   }
 ]

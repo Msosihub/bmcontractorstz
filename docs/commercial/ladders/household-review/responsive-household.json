@@ -1,0 +1,98 @@
+[
+  {
+    "household": true,
+    "overflow": false,
+    "photoLoaded": true,
+    "supplierVisible": false,
+    "width": 320,
+    "lang": "en"
+  },
+  {
+    "household": true,
+    "overflow": false,
+    "photoLoaded": true,
+    "supplierVisible": false,
+    "width": 375,
+    "lang": "en"
+  },
+  {
+    "household": true,
+    "overflow": false,
+    "photoLoaded": true,
+    "supplierVisible": false,
+    "width": 390,
+    "lang": "en"
+  },
+  {
+    "household": true,
+    "overflow": false,
+    "photoLoaded": true,
+    "supplierVisible": false,
+    "width": 820,
+    "lang": "en"
+  },
+  {
+    "household": true,
+    "overflow": false,
+    "photoLoaded": true,
+    "supplierVisible": false,
+    "width": 1440,
+    "lang": "en"
+  },
+  {
+    "household": true,
+    "overflow": false,
+    "photoLoaded": true,
+    "supplierVisible": false,
+    "width": 1920,
+    "lang": "en"
+  },
+  {
+    "household": true,
+    "overflow": false,
+    "photoLoaded": true,
+    "supplierVisible": false,
+    "width": 320,
+    "lang": "sw"
+  },
+  {
+    "household": true,
+    "overflow": false,
+    "photoLoaded": true,
+    "supplierVisible": false,
+    "width": 375,
+    "lang": "sw"
+  },
+  {
+    "household": true,
+    "overflow": false,
+    "photoLoaded": true,
+    "supplierVisible": false,
+    "width": 390,
+    "lang": "sw"
+  },
+  {
+    "household": true,
+    "overflow": false,
+    "photoLoaded": true,
+    "supplierVisible": false,
+    "width": 820,
+    "lang": "sw"
+  },
+  {
+    "household": true,
+    "overflow": false,
+    "photoLoaded": true,
+    "supplierVisible": false,
+    "width": 1440,
+    "lang": "sw"
+  },
+  {
+    "household": true,
+    "overflow": false,
+    "photoLoaded": true,
+    "supplierVisible": false,
+    "width": 1920,
+    "lang": "sw"
+  }
+]

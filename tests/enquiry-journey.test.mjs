@@ -142,7 +142,9 @@ test("directory omits every service link on a transient snapshot and keeps indep
       await directory.default({ searchParams: Promise.resolve({ lang }) }),
     );
     assert.doesNotMatch(html, /href="\/services\//);
-    assert.doesNotMatch(html, /id="division-navigation"/);
+    assert.match(html, /id="division-navigation"/);
+    assert.match(html, /href="#supply"/);
+    assert.doesNotMatch(html, /href="#(?:security|fire-safety|electrical|power|ict|climate|maintenance)"/);
     for (const path of [
       "/products?lang=",
       "/contact?lang=",

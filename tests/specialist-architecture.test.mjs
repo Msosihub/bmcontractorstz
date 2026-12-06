@@ -53,8 +53,8 @@ test("division directory respects withdrawn service records while exposing other
   );
   assert.doesNotMatch(html, /href="\/services\/cctv\?/);
   assert.match(html, /href="\/services\/electric-fence\?lang=sw/);
-  assert.match(html, /kibayometriki/);
-  assert.match(html, /uvamizi/);
+  assert.match(html, /href="\/services\/access-control\?lang=sw/);
+  assert.match(html, /href="\/services\/fire-alarm-systems\?lang=sw/);
   assert.match(html, /id="power"/);
 });
 test("diagnostics classify known failures without exposing messages or custom fields", () => {

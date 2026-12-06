@@ -1,0 +1,103 @@
+{
+  "responsive": [
+    {
+      "count": "118 matching models · Page 1 / 10",
+      "filters": [
+        "group",
+        "family",
+        "material"
+      ],
+      "lang": "en",
+      "overflow": false,
+      "productionWording": false,
+      "width": 320
+    },
+    {
+      "count": "118 matching models · Page 1 / 10",
+      "filters": [
+        "group",
+        "family",
+        "material"
+      ],
+      "lang": "en",
+      "overflow": false,
+      "productionWording": false,
+      "width": 390
+    },
+    {
+      "count": "118 matching models · Page 1 / 10",
+      "filters": [
+        "group",
+        "family",
+        "material"
+      ],
+      "lang": "en",
+      "overflow": false,
+      "productionWording": false,
+      "width": 820
+    },
+    {
+      "count": "118 matching models · Page 1 / 10",
+      "filters": [
+        "group",
+        "family",
+        "material"
+      ],
+      "lang": "en",
+      "overflow": false,
+      "productionWording": false,
+      "width": 1440
+    },
+    {
+      "count": "118 modeli zinazolingana · Ukurasa 1 / 10",
+      "filters": [
+        "group",
+        "family",
+        "material"
+      ],
+      "lang": "sw",
+      "overflow": false,
+      "productionWording": false,
+      "width": 320
+    },
+    {
+      "count": "118 modeli zinazolingana · Ukurasa 1 / 10",
+      "filters": [
+        "group",
+        "family",
+        "material"
+      ],
+      "lang": "sw",
+      "overflow": false,
+      "productionWording": false,
+      "width": 390
+    },
+    {
+      "count": "118 modeli zinazolingana · Ukurasa 1 / 10",
+      "filters": [
+        "group",
+        "family",
+        "material"
+      ],
+      "lang": "sw",
+      "overflow": false,
+      "productionWording": false,
+      "width": 820
+    },
+    {
+      "count": "118 modeli zinazolingana · Ukurasa 1 / 10",
+      "filters": [
+        "group",
+        "family",
+        "material"
+      ],
+      "lang": "sw",
+      "overflow": false,
+      "productionWording": false,
+      "width": 1440
+    }
+  ],
+  "model": "SW LNL43 loaded, no caption/no production wording/no overflow",
+  "nativeFilter": "SW steel query retains hidden visual=render, 14 models",
+  "landing": "SW no production wording, household feature retained"
+}

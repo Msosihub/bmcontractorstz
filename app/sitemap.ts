@@ -67,6 +67,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     } else add(path, true);
   }
   // Only the active catalogue authority contributes published entries. Preview exits above.
+  const { ladderProducts } = await import("@/lib/catalogue/ladders");
+  add("/catalogue/ladders", true);
+  for (const product of ladderProducts) add("/catalogue/ladders/" + product.slug, true);
   const { centurionProducts } = await import("@/lib/catalogue/provider");
   add("/catalogue/centurion", true);
   for (const product of await centurionProducts())
