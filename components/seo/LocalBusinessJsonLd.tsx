@@ -53,7 +53,7 @@ export function LocalBusinessJsonLd({ lang = "en" }: { lang?: Language } = {}) {
           },
           {
             "@type": "ContactPoint",
-            name: "Moshi WhatsApp",
+            name: "National sales WhatsApp",
             telephone: siteConfig.whatsapp.raw,
             contactType: "WhatsApp",
             availableLanguage: ["en", "sw"],

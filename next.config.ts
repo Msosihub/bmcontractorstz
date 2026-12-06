@@ -1,6 +1,7 @@
 import { assertPreviewEnvironment, isPreview } from "./lib/preview-safety.mjs";
 assertPreviewEnvironment();
 import type { NextConfig } from "next";
+import { businessWhatsApp } from "./data/site";
 
 /** @type {import('next').NextConfig} */
 const nextConfig: NextConfig = {
@@ -27,12 +28,22 @@ const nextConfig: NextConfig = {
         source: "/whatsapp",
         destination: isPreview()
           ? "/preview-notifications-disabled"
-          : "https://wa.me/255745778821",
-        permanent: !isPreview(),
+          : businessWhatsApp.url,
+        permanent: false,
       },
       {
         source: "/huduma",
         destination: "/services?lang=sw",
+        permanent: true,
+      },
+      {
+        source: "/products/cat6-outdoor-cable",
+        destination: "/catalogue/networking/families/cat6-cabling",
+        permanent: true,
+      },
+      {
+        source: "/products/electric-fence-energizer",
+        destination: "/services/electric-fence#equipment",
         permanent: true,
       },
     ];

@@ -334,7 +334,7 @@ export default async function Page({
               </a>
               <a href={quote("PA and sound complete installation quotation")}>
                 {sw
-                  ? "Omba nukuu ya mfumo kamili"
+                  ? "Omba bei ya mfumo kamili"
                   : "Request a complete-system quotation"}{" "}
                 ↗
               </a>

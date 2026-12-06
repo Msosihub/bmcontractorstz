@@ -203,7 +203,7 @@ export default async function Page({
                       {x.price !== null
                         ? "TZS " + x.price.toLocaleString("en-US")
                         : sw
-                          ? "Omba nukuu ya bei"
+                          ? "Omba bei"
                           : "Request a quotation"}
                     </strong>
                     <a href={"/products/" + x.slug + "?lang=" + lang}>

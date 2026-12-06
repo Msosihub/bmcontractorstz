@@ -12,6 +12,7 @@ import { PremiumService } from "@/components/premium/Service";
 import { getServiceRecord } from "@/lib/services";
 import { getPublicService } from "@/lib/services";
 import { TranslationNotice } from "@/components/site/TranslationNotice";
+import { ServiceJsonLd } from "@/components/seo/ServiceJsonLd";
 /**
  * ServiceDetailPage Component
  * ---------------------------
@@ -109,6 +110,7 @@ export async function ServiceDetailPage({
       }
       label={sw ? "HUDUMA / BM CONTRACTORS" : "SERVICES / BM CONTRACTORS"}
     >
+      {description && <ServiceJsonLd path={`/services/${slug}`} lang={lang} name={title} description={description} />}
       {sw &&
         !(service.titleSw && service.descriptionSw && service.contentSw) && (
           <TranslationNotice />
@@ -124,7 +126,7 @@ export async function ServiceDetailPage({
       </section>
       <section>
         <h2>
-          {sw ? "Tathmini kabla ya nukuu" : "Assessment before quotation"}
+          {sw ? "Tathmini kabla ya kutoa bei" : "Assessment before quotation"}
         </h2>
         <p>
           {sw

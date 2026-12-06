@@ -49,9 +49,10 @@ export default async function Page({ searchParams }: Props) {
               ? "Ugavi wa vifaa kwa wanunuzi wa rejareja, mafundi na miradi kupitia ofisi zetu za Moshi na Arusha. Linganisha modeli kwa vifaa pekee au mfumo wenye ufungaji."
               : "Equipment supply for retail customers, technicians and project buyers through our Moshi and Arusha offices. Compare models for equipment-only or installed quotations."}
           </p>
-          <p className="ac-note">
-            {siteConfig.authorizations.hikvision.description[lang]}
-          </p>
+          {new Date().toISOString().slice(0, 10) >= siteConfig.authorizations.hikvision.validFrom &&
+           new Date().toISOString().slice(0, 10) <= siteConfig.authorizations.hikvision.validThrough && (
+            <p className="ac-note">{siteConfig.authorizations.hikvision.description[lang]}</p>
+          )}
           <a
             className="hv-text-link"
             href={`/contact?lang=${lang}&subject=${encodeURIComponent("Hikvision trade and reseller supply")}`}

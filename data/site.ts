@@ -13,6 +13,12 @@
  * - Manage them from /admin/settings.
  */
 
+export const businessWhatsApp = {
+  label: "+255 760 111 880",
+  raw: "+255760111880",
+  url: "https://wa.me/255760111880",
+};
+
 export const siteConfig = {
   companyName: "BM Engineering Contractors Limited",
   description: {
@@ -30,12 +36,17 @@ export const siteConfig = {
   email: "sales@bmcontractorstz.com",
 
   whatsapp: {
-    label: "+255 745 778 821",
+    ...businessWhatsApp,
     url:
       process.env.NEXT_PUBLIC_BM_PREVIEW === "1"
         ? "/preview-notifications-disabled"
-        : "https://wa.me/255745778821",
-    raw: "+255745778821",
+        : businessWhatsApp.url,
+  },
+  whatsappSupport: {
+    label: "+255 735 111 881",
+    url: process.env.NEXT_PUBLIC_BM_PREVIEW === "1"
+      ? "/preview-notifications-disabled"
+      : "https://wa.me/255735111881",
   },
 
   sales: { label: "+255 760 111 880", raw: "+255760111880" },
@@ -98,17 +109,16 @@ export const siteConfig = {
       validFrom: "2026-01-01",
       validThrough: "2026-12-31",
       description: {
-        en: "Hikvision Authorized Dealer in Tanzania — certificate valid 1 January–31 December 2026.",
-        sw: "Muuzaji aliyeidhinishwa wa Hikvision nchini Tanzania — cheti ni halali kuanzia 1 Januari hadi 31 Desemba 2026.",
+        en: "Hikvision Authorized Dealer in Tanzania.",
+        sw: "Muuzaji aliyeidhinishwa wa Hikvision nchini Tanzania.",
       },
     },
   },
 
   social: {
+    youtube: "https://www.youtube.com/@BmContractors",
     facebook: "https://www.facebook.com/p/BM-Contractors-61558249603510/",
     instagram: "https://www.instagram.com/bm_contractorstz/",
-    linkedin: "",
-    tiktok: "",
   },
 
   businessHours: {

@@ -14,6 +14,8 @@
  * - Add search, categories, and article images.
  */
 
+import { siteConfig } from "./site";
+
 export const supportArticles = [
   {
     slug: "how-to-request-site-survey",
@@ -100,9 +102,9 @@ export const supportArticles = [
     summarySw:
       "Tumia ukurasa wa mawasiliano au fomu ya kuomba ukaguzi wa eneo.",
     contentEn:
-      "For national quotations and institutional enquiries, call +255 760 111 880 or email sales@bmcontractorstz.com. Moshi office: +255 745 778 821 (also WhatsApp), 55 Market Road, Vijana Street, Moshi, Kilimanjaro, Tanzania. Arusha office: +255 799 660 068, Mianzini, Arusha, Tanzania. Both offices handle equipment and installation enquiries. Technicians are available for scheduled surveys and project execution in Dar es Salaam and Dodoma. You can also use the contact and site survey forms.",
+      `For equipment prices, installation or institutional enquiries, call national sales on ${siteConfig.sales.label} or email ${siteConfig.email}. Call the Moshi office on ${siteConfig.offices.moshi.phone.label} or the Mianzini, Arusha office on ${siteConfig.offices.arusha.phone.label}. Use the WhatsApp links here for sales or customer support. You can also request a site survey, including scheduled visits in Dar es Salaam and Dodoma.`,
     contentSw:
-      "Kwa nukuu na maombi ya taasisi nchi nzima, piga +255 760 111 880 au tuma barua pepe sales@bmcontractorstz.com. Ofisi ya Moshi: +255 745 778 821 (pia WhatsApp), 55 Market Road, Vijana Street, Moshi, Kilimanjaro, Tanzania. Ofisi ya Arusha: +255 799 660 068, Mianzini, Arusha, Tanzania. Ofisi zote mbili hupokea maombi ya vifaa na ufungaji. Mafundi wanapatikana kwa tathmini na kazi zilizopangwa Dar es Salaam na Dodoma. Unaweza pia kutumia fomu za mawasiliano na ukaguzi wa eneo. Usitume nywila au misimbo ya kuingia.",
+      `Kwa bei za vifaa, ufungaji au mahitaji ya taasisi, piga simu kwa timu ya mauzo kupitia ${siteConfig.sales.label} au andika kwa ${siteConfig.email}. Ofisi ya Moshi inapatikana kwa ${siteConfig.offices.moshi.phone.label} na ofisi ya Mianzini, Arusha kwa ${siteConfig.offices.arusha.phone.label}. Tumia viungo vya WhatsApp hapa kwa mauzo au msaada. Unaweza pia kuomba ukaguzi wa eneo, ikiwemo ziara kwa miadi Dar es Salaam na Dodoma.`,
   },
 ];
 

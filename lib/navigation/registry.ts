@@ -132,7 +132,7 @@ const routeDestinations: Omit<Destination,"relatedServices">[] = [
     "id": "quotation",
     "title": {
       "en": "Request a quotation",
-      "sw": "Omba nukuu"
+      "sw": "Omba bei"
     },
     "href": "/contact?subject=Project%20quotation",
     "parentId": "home",

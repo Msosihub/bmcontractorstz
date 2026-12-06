@@ -18,7 +18,7 @@ const seo = {
   ],
   sw: [
     "Uhandisi na Ukandarasi wa Umeme Tanzania | BM Contractors",
-    "Ukandarasi wa umeme wa majengo na viwanda, paneli, udhibiti wa mota, transfoma, miundombinu na matengenezo Tanzania. Omba nukuu ya kiufundi.",
+    "Ukandarasi wa umeme wa majengo na viwanda, paneli, udhibiti wa mota, transfoma, miundombinu na matengenezo Tanzania. Omba makadirio ya gharama za kazi.",
   ],
 } satisfies Record<Language, [string, string]>;
 export async function generateMetadata({ searchParams }: Props) {
@@ -224,7 +224,7 @@ export default async function Page({ searchParams }: Props) {
             <p className="ee-registration">
               CRB Class V <span>·</span>{" "}
               {sw
-                ? "Tathmini na nukuu za kiufundi"
+                ? "Tathmini na makadirio ya gharama za kazi"
                 : "Technical assessment & quotations"}
             </p>
           </div>
@@ -286,7 +286,7 @@ export default async function Page({ searchParams }: Props) {
         <div className="ee-equipment-shortcut ee-wrap">
           <a href="#equipment">
             {sw
-              ? "Angalia vifaa na omba nukuu"
+              ? "Angalia vifaa na omba bei"
               : "Explore equipment & request a quotation"}{" "}
             ↓
           </a>

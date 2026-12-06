@@ -3,6 +3,7 @@ import { BusinessCoverage } from "@/components/premium/BusinessCoverage";
 import { WorkingApproach } from "@/components/premium/WorkingApproach";
 import { Photo } from "@/components/premium/Frame";
 import { PremiumArticle } from "@/components/premium/Article";
+import { companyCredentials } from "@/data/company-credentials";
 export default async function Page({
   searchParams,
 }: {
@@ -92,6 +93,18 @@ export default async function Page({
             ↗
           </a>
         </nav>
+      </section>
+      <section id="company-credentials" aria-labelledby="company-credentials-title">
+        <h2 id="company-credentials-title">{sw ? "Usajili na leseni za kampuni" : "Company registration and licensing"}</h2>
+        <dl className="company-credentials-list">
+          {companyCredentials.map((credential) => (
+            <div key={credential.shortName}>
+              <dt>{credential[lang].title}</dt>
+              <dd>{credential[lang].description}</dd>
+            </div>
+          ))}
+        </dl>
+        <p>{sw ? "Kwa zabuni au tathmini ya watoa huduma, omba nyaraka zinazohitajika kwa kazi yako." : "For tenders or supplier assessments, ask us for the documents required for your scope."}</p>
       </section>
       <BusinessCoverage lang={lang} />
       <WorkingApproach lang={lang} />

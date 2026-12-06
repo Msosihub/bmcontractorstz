@@ -91,8 +91,8 @@ test("shortcuts target SW services and the approved WhatsApp contact, with a saf
       source: "/whatsapp",
       destination: preview
         ? "/preview-notifications-disabled"
-        : "https://wa.me/255745778821",
-      permanent: !preview,
+        : "https://wa.me/255760111880",
+      permanent: false,
     });
     assert.ok(
       !redirects.some((x) => x.source === whatsapp.destination),

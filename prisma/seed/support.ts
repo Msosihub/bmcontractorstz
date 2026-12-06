@@ -14,6 +14,10 @@
  * - Add published/unpublished editing from admin.
  */
 
+import { getSupportArticleBySlug } from "../../data/support";
+
+const contactSupport = getSupportArticleBySlug("how-to-contact-bm-support")!;
+
 export const supportArticleSeeds = [
   {
     slug: "how-to-request-site-survey",
@@ -129,9 +133,7 @@ export const supportArticleSeeds = [
       "Contact BM Contractors through WhatsApp, phone, email or website forms.",
     summarySw:
       "Wasiliana na BM Contractors kupitia WhatsApp, simu, email au form za website.",
-    contentEn:
-      "You can contact BM Contractors through WhatsApp +255 735 111 881, phone 0745 77 88 21 / 0760 111 880, email sales@bmcontractorstz.com or by using the contact and site survey forms on this website.",
-    contentSw:
-      "Unaweza kuwasiliana na BM Contractors kupitia WhatsApp +255 735 111 881, simu 0745 77 88 21 / 0760 111 880, email sales@bmcontractorstz.com au kutumia contact na site survey forms kwenye website hii.",
+    contentEn: contactSupport.contentEn,
+    contentSw: contactSupport.contentSw,
   },
 ];

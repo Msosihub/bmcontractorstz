@@ -34,11 +34,14 @@ test("office and footer contacts match confirmed numbers in both languages", () 
       assert.doesNotMatch(html, /supplied separately|itatolewa baadaye/);
       assert.doesNotMatch(
         html,
-        /wa.me\/255799660068|wa.me\/255760111880|openingHours|maps.google/,
+        /wa.me\/255799660068|wa.me\/255745778821|openingHours|maps.google/,
       );
     }
     assert.match(fullFooter, /tel:\+255760111880/);
     assert.match(fullFooter, /mailto:sales@bmcontractorstz.com/);
+    assert.match(offices, /wa.me\/255760111880/);
+    for (const profile of ["YouTube", "Instagram", "Facebook"])
+      assert.ok(fullFooter.includes(`aria-label="${lang === "sw" ? "BM kwenye" : "BM on"} ${profile}"`));
     assert.match(offices, lang === "sw" ? /Ofisi ya Arusha/ : /Arusha office/);
   }
 });
@@ -70,12 +73,13 @@ test("structured data gives both physical offices equal identity and keeps field
   for (const city of ["Dar es Salaam", "Dodoma"])
     assert(company.areaServed.some((x) => x.name === city));
   assert.deepEqual(company.sameAs, [
+    "https://www.youtube.com/@BmContractors",
     "https://www.facebook.com/p/BM-Contractors-61558249603510/",
     "https://www.instagram.com/bm_contractorstz/",
   ]);
   assert.equal(
     company.contactPoint.find((x) => x.contactType === "WhatsApp").telephone,
-    "+255745778821",
+    "+255760111880",
   );
   assert.ok(company.knowsAbout.includes("CCTV installation"));
 });

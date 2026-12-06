@@ -26,7 +26,7 @@ const steps = {
     ],
     [
       "Tathmini na mpango wa kazi",
-      "Ukaguzi wa eneo na vipimo vinavyohitajika hukubaliwa kulingana na kazi. Njia za nyaya, upatikanaji wa umeme, uoanifu wa vifaa, ufikaji salama na mipaka ya kazi huainishwa kabla ya kukamilisha nukuu ya bei.",
+      "Ukaguzi wa eneo na vipimo vinavyohitajika hukubaliwa kulingana na kazi. Njia za nyaya, upatikanaji wa umeme, uoanifu wa vifaa, ufikaji salama na mipaka ya kazi huainishwa kabla ya kukamilisha makadirio ya gharama.",
     ],
     [
       "Ufungaji, majaribio na makabidhiano",

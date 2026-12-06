@@ -541,7 +541,7 @@ export function GateAutomationPage({
           </p>
           <div className="ga-actions">
             <a className="button dark" href={l.quote}>
-              {sw ? "Omba nukuu" : "Request a quotation"} ↗
+              {sw ? "Omba bei" : "Request a quotation"} ↗
             </a>
             <a className="ga-textlink" href={l.survey}>
               {sw ? "Ukaguzi wa eneo" : "Site survey"} ↗

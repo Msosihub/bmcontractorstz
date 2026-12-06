@@ -2,6 +2,7 @@ import { pageMetadata } from "@/lib/seo";
 import { PremiumArticle } from "@/components/premium/Article";
 import { getPublicSupportArticle } from "@/lib/support";
 import { notFound } from "next/navigation";
+import { siteConfig } from "@/data/site";
 import type { Metadata } from "next";
 type PageProps = {
   params: Promise<{ slug: string }>;
@@ -61,6 +62,16 @@ export default async function Page({ params, searchParams }: PageProps) {
         </p>
       </section>
       <nav className="article-links">
+        {article.slug === "how-to-contact-bm-support" && (
+          <>
+            <a href="/whatsapp">
+              {sw ? "WhatsApp ya mauzo" : "Sales WhatsApp"} · {siteConfig.whatsapp.label} ↗
+            </a>
+            <a href={siteConfig.whatsappSupport.url}>
+              {sw ? "Msaada kwa WhatsApp" : "Customer support WhatsApp"} · {siteConfig.whatsappSupport.label} ↗
+            </a>
+          </>
+        )}
         <a href={"/support?lang=" + lang}>
           {sw ? "Miongozo yote" : "All guides"} ↗
         </a>

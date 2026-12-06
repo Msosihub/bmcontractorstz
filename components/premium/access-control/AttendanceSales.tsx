@@ -487,7 +487,7 @@ export function AttendanceSales({
           </div>
           <div className="ac-actions">
             <a className="button light" href={links.quote}>
-              {copy("Request my quotation", "Omba nukuu yangu")} ↗
+              {copy("Request my quotation", "Omba makadirio ya gharama")} ↗
             </a>
             <a href={links.whatsapp}>WhatsApp ↗</a>
             <a href={links.survey}>

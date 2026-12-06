@@ -6,6 +6,7 @@ import copy from "@/data/cctv-commercial.json";
 import { getServiceRecord } from "@/lib/services";
 import { isLanguage, type Language } from "@/lib/i18n/config";
 import { pageMetadata } from "@/lib/seo";
+import { ServiceJsonLd } from "@/components/seo/ServiceJsonLd";
 type PageProps = { searchParams: Promise<{ lang?: string }> };
 export async function generateMetadata({
   searchParams,
@@ -27,10 +28,9 @@ export default async function CctvServicePage({ searchParams }: PageProps) {
   if (record && !record.isPublished) notFound();
   const customers = await getCustomerBelt();
   return (
-    <CctvCommercialPage
-      lang={lang}
-      record={record}
-      customers={customers.items}
-    />
+    <>
+      <ServiceJsonLd path="/services/cctv" lang={lang} name={copy[lang].metaTitle} description={copy[lang].metaDescription} />
+      <CctvCommercialPage lang={lang} record={record} customers={customers.items} />
+    </>
   );
 }

@@ -60,7 +60,7 @@ const copy = {
   ],
   sw: [
     "Hikvision Tanzania | Ulinzi wa Majengo | BM Contractors",
-    "Panga udhibiti wa milango, mahudhurio, intercom, CCTV na kengele za AX PRO. Angalia modeli au omba nukuu ya ufungaji.",
+    "Panga udhibiti wa milango, mahudhurio, intercom, CCTV na kengele za AX PRO. Angalia modeli au omba bei ya ufungaji.",
   ],
 } satisfies Record<string, [string, string]>;
 
@@ -282,7 +282,7 @@ export default async function Page({ searchParams }: Props) {
             </div>
             <div className="hv-actions">
               <a className="hv-button hv-primary" href={installed.quote}>
-                {sw ? "Omba nukuu ya ufungaji" : "Request an installed quote"}{" "}
+                {sw ? "Omba bei ya ufungaji" : "Request an installed quote"}{" "}
                 <span aria-hidden="true">↗</span>
               </a>
               <a className="hv-button hv-outline" href={equipment.quote}>
