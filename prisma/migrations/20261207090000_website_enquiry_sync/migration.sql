@@ -18,7 +18,7 @@ CREATE TABLE "WebsiteEnquirySync" (
   "availableAt" TIMESTAMP(3) NOT NULL DEFAULT CURRENT_TIMESTAMP,
   "lease" TEXT,
   "failureCode" TEXT,
-  "smsState" TEXT NOT NULL DEFAULT 'PENDING' CHECK ("smsState" IN ('PENDING','SENDING','ACCEPTED','FAILED','UNCERTAIN')),
+  "smsState" TEXT NOT NULL DEFAULT 'PENDING' CHECK ("smsState" IN ('PENDING','SENDING','ACCEPTED','FAILED','UNCERTAIN','SKIPPED')),
   "createdAt" TIMESTAMP(3) NOT NULL DEFAULT CURRENT_TIMESTAMP
 );
 CREATE INDEX "WebsiteEnquirySync_state_availableAt_idx" ON "WebsiteEnquirySync" ("state","availableAt");

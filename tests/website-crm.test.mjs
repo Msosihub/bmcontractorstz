@@ -110,6 +110,10 @@ test("worker records bounded CRM failures and sends only one assignee alert with
     assert.match(messages[0].text,/BM-261207-0001.*Installation.*Kilimanjaro/);
     assert.match(messages[0].text,/https:\/\/bmsounds.online\/#Lead\/view\/a123456789abcdef/);
     assert.doesNotMatch(messages[0].text,/Synthetic|example.invalid|description/);
+    row.smsState = "SKIPPED";
+    assert.equal(await worker.processNextWebsiteEnquiry(),"synced");
+    assert.equal(updates.at(-1).data.smsState,"SKIPPED");
+    assert.equal(messages.length,1,"historical reconciliation must not send another SMS");
   } finally {
     if (originalRecipient === undefined) delete process.env.BM_WEBSITE_CRM_ANNA_SMS;
     else process.env.BM_WEBSITE_CRM_ANNA_SMS = originalRecipient;

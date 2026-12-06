@@ -22,7 +22,7 @@ export default async function WebsiteEnquiriesPage({ searchParams }: { searchPar
     } }),
   ]);
   const enquiry = contact ?? survey;
-  const canRetry = tracked?.smsState === "PENDING" && (tracked.state === "FAILED" ||
+  const canRetry = tracked && ["PENDING", "SKIPPED"].includes(tracked.smsState) && (tracked.state === "FAILED" ||
     (tracked.state === "PROCESSING" && tracked.attempts >= 8 && tracked.availableAt <= new Date()));
   return <AdminShell title="Website Enquiries" subtitle="Search an enquiry reference and review its BmPlatform delivery.">
     <form action="/admin/enquiries" className="mb-5 flex flex-wrap items-end gap-3">

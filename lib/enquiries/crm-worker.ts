@@ -48,11 +48,17 @@ export async function processNextWebsiteEnquiry() {
   }
 
   // Claim the SMS once. A crash or ambiguous provider outcome must be reviewed, never replayed automatically.
+  const suppressHistoricalAlert = candidate.smsState === "SKIPPED";
+  const expectedSmsState = suppressHistoricalAlert ? "SKIPPED" : "PENDING";
   const synced = await prisma.websiteEnquirySync.updateMany({
-    where: { ...locked, smsState: "PENDING" },
-    data: { state: "SYNCED", lease: null, crmLeadId: outcome.leadId, assignedStaff: outcome.staff, failureCode: null, smsState: "SENDING" },
+    where: { ...locked, smsState: expectedSmsState },
+    data: {
+      state: "SYNCED", lease: null, crmLeadId: outcome.leadId, assignedStaff: outcome.staff,
+      failureCode: null, smsState: suppressHistoricalAlert ? "SKIPPED" : "SENDING",
+    },
   });
   if (!synced.count) return "busy";
+  if (suppressHistoricalAlert) return "synced";
   const recipient = outcome.staff === "Anna" ? process.env.BM_WEBSITE_CRM_ANNA_SMS! : process.env.BM_WEBSITE_CRM_ELIZA_SMS!;
   const category = purposeOptions.find(option => option.value === candidate.category)?.en ?? "Website enquiry";
   const location = salesRouting(candidate.location).region;

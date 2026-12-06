@@ -10,7 +10,7 @@ export async function retryWebsiteEnquiry(form: FormData) {
   if (typeof recordId !== "string" || !/^c[a-z0-9]{24}$/i.test(recordId)) return;
   const now = new Date();
   await prisma.websiteEnquirySync.updateMany({
-    where: { recordId, smsState: "PENDING", OR: [
+    where: { recordId, smsState: { in: ["PENDING", "SKIPPED"] }, OR: [
       { state: "FAILED" },
       { state: "PROCESSING", attempts: { gte: 8 }, availableAt: { lte: now } },
     ] },
