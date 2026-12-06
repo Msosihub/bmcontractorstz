@@ -151,7 +151,7 @@ test("projects display existing category/location but not an unapproved stored i
     await projects.default({ searchParams: Promise.resolve({ lang: "en" }) }),
   );
   assert.match(html, /Synthetic category/);
-  assert.match(html, /Location: Synthetic location/);
+  assert.match(html.replaceAll("<!-- -->", ""), /Location: Synthetic location/);
   assert.doesNotMatch(html, /unverified.example/);
 });
 const products = await bundle("app/products/[slug]/page.tsx", {
