@@ -1,3 +1,4 @@
+import {CompanyCredentials} from "@/components/content/Credentials";
 import { BusinessCoverage } from "@/components/premium/BusinessCoverage";
 import { WorkingApproach } from "@/components/premium/WorkingApproach";
 import { Photo } from "@/components/premium/Frame";
@@ -94,6 +95,7 @@ export default async function Page({
       </section>
       <BusinessCoverage lang={lang} />
       <WorkingApproach lang={lang} />
+      <CompanyCredentials lang={lang} />
       <nav className="article-links">
         <a href={"/services?lang=" + lang}>
           {sw ? "Huduma zetu" : "Our services"} ↗

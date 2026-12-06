@@ -1,16 +1,33 @@
-import {assertPreviewEnvironment,isPreview} from "./lib/preview-safety.mjs";
+import { assertPreviewEnvironment, isPreview } from "./lib/preview-safety.mjs";
 assertPreviewEnvironment();
 import type { NextConfig } from "next";
 
 /** @type {import('next').NextConfig} */
 const nextConfig: NextConfig = {
-  env: {NEXT_PUBLIC_BM_PREVIEW: isPreview() ? "1" : "0"},
-  async headers(){return isPreview()?[{source:"/:path*",headers:[{key:"X-Robots-Tag",value:"noindex, nofollow, noarchive"}]}]:[];},
+  distDir:
+    process.env.BM_CONTENT_SOURCE === "payload-rehearsal"
+      ? ".next-cms-preview"
+      : ".next",
+  env: { NEXT_PUBLIC_BM_PREVIEW: isPreview() ? "1" : "0" },
+  async headers() {
+    return isPreview()
+      ? [
+          {
+            source: "/:path*",
+            headers: [
+              { key: "X-Robots-Tag", value: "noindex, nofollow, noarchive" },
+            ],
+          },
+        ]
+      : [];
+  },
   async redirects() {
     return [
       {
         source: "/whatsapp",
-        destination: isPreview() ? "/preview-notifications-disabled" : "https://wa.me/255745778821",
+        destination: isPreview()
+          ? "/preview-notifications-disabled"
+          : "https://wa.me/255745778821",
         permanent: !isPreview(),
       },
       {
@@ -21,7 +38,5 @@ const nextConfig: NextConfig = {
     ];
   },
 };
-
-
 
 export default nextConfig;

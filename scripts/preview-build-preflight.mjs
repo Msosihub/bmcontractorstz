@@ -1,3 +1,5 @@
+import {contentSource} from "../lib/content/source.mjs";
+contentSource();
 import { assertEquipmentMediaPublication } from "../lib/equipment-media-policy.mjs";
 import { validateRuntimeArchive } from "../lib/runtime-archive.mjs";
 import { readdir, readFile } from "node:fs/promises";

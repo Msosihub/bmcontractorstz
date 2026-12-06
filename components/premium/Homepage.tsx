@@ -1,3 +1,5 @@
+import {CompanyCredentials} from "@/components/content/Credentials";
+import {contentSource} from "@/lib/content/source.mjs";
 import Image from "@/components/media/ReliableLocalImage";
 import {
   Camera,
@@ -768,7 +770,7 @@ export default function Homepage({ lang }: { lang: Language }) {
             {sw ? "Huduma zote" : "All services"} ↗
           </a>
         </section>
-        <section
+        {contentSource()==="payload" ? <CompanyCredentials lang={lang} /> : <section
           className="bm-credentials bm-wrap"
           aria-labelledby="bm-credentials-title"
         >
@@ -806,7 +808,7 @@ export default function Homepage({ lang }: { lang: Language }) {
             {sw ? "Zungumza na timu yetu" : "Talk to our team"}
             <span aria-hidden="true">↗</span>
           </a>
-        </section>
+        </section>}
         <section id="contact" className="bm-contact" data-bm-reveal>
           <div className="bm-wrap bm-contact-inner">
             <div>

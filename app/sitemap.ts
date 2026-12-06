@@ -1,3 +1,6 @@
+import {contentSource} from "@/lib/content/source.mjs";
+import {projects} from "@/lib/content/reader";
+import {contentSitemap} from "@/lib/content/sitemap.mjs";
 import { isPreview } from "@/lib/preview-safety.mjs";
 import type { MetadataRoute } from "next";
 import { prisma } from "@/lib/prisma";
@@ -5,7 +8,7 @@ import { getServiceBySlug } from "@/data/services";
 import premiumServices from "@/data/premium-services.json";
 import secondaryServices from "@/data/secondary-services.json";
 import { supportArticles } from "@/data/support";
-import { publicPages, languageUrl } from "@/lib/seo";
+import { SITE_URL, publicPages, languageUrl } from "@/lib/seo";
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   if (isPreview()) return [];
   const [products, packages, articles, services] = await Promise.all([
@@ -140,5 +143,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
         Boolean(a.titleSw && a.summarySw && a.contentSw),
       ),
     );
+  if(contentSource()==="payload")entries.push(...contentSitemap((await projects("en")).records,SITE_URL));
   return entries;
 }

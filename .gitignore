@@ -49,3 +49,13 @@ next-env.d.ts
 
 # Full-resolution ZKTeco/scene masters retained locally; optimized public assets are versioned.
 /design-preview/media-originals/access-control/
+
+# Permanent CMS local runtime / private data
+**/node_modules/
+/platform/cms/.next/
+/platform/cms/.runtime/
+/.local-cms/
+
+# Isolated CMS launch rehearsal build outputs
+.next-preview/
+.next-cms-preview/
