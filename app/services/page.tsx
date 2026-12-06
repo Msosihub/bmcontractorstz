@@ -6,8 +6,32 @@ import { siteConfig } from "@/data/site";
 import { navigationHref } from "@/lib/navigation/href";
 import { destinationById, isVisible } from "@/lib/navigation/resolve";
 import { navigationSnapshot } from "@/lib/navigation/server";
+import { DirectorySignal } from "./DirectorySignal";
 import { directoryGroups, directoryJourneys } from "./directory";
 import "./directory.css";
+
+const categoryPhotos: Record<string, string> = {
+  "fire-safety": "fire",
+  electrical: "electrical",
+  power: "power",
+  ict: "ict",
+  climate: "climate",
+  maintenance: "maintenance",
+  supply: "supply",
+};
+
+function CategoryPhoto({ name, panorama = false }: { name: string; panorama?: boolean }) {
+  const base = "/images/services-directory/" + name;
+  const [small, large] = panorama ? [256, 480] : [208, 400];
+  return (
+    /* eslint-disable-next-line @next/next/no-img-element */
+    <img src={base + "-" + small + ".webp"}
+      srcSet={`${base}-${small}.webp ${small}w, ${base}-${large}.webp ${large}w`}
+      sizes={panorama ? "(max-width: 45rem) 31vw, (max-width: 84rem) 31vw, 416px" : "(max-width: 45rem) 31vw, 200px"}
+      width={large} height={Math.round(large * 5 / 9)} loading="lazy" decoding="async" alt=""
+    />
+  );
+}
 
 function directoryVisibility(unpublished: ReadonlySet<string>, degraded: boolean) {
   return (id: string) => {
@@ -83,9 +107,11 @@ export default async function Page({ searchParams }: { searchParams: Promise<{ l
               sizes="(max-width: 45rem) 100vw, (max-width: 83rem) 52vw, 690px"
               width={960}
               height={541}
+              loading="eager"
               fetchPriority="high"
               alt={t("A contemporary building entrance in a Tanzanian setting", "Mlango wa jengo la kisasa katika mandhari ya Tanzania")}
             />
+            <DirectorySignal />
           </div>
         </section>
 
@@ -118,7 +144,10 @@ export default async function Page({ searchParams }: { searchParams: Promise<{ l
           <div className="sdir-chapters">
             {groups.map(({ id, title, summary, tone, entries, icon: GroupIcon }) => (
               <section id={id} className="sdir-chapter" data-tone={tone} key={id} aria-labelledby={id + "-title"}>
-                <header className="sdir-chapter-header">
+                <header className={"sdir-chapter-header" + (categoryPhotos[id] ? " sdir-chapter-illustrated" : "")}>
+                  {categoryPhotos[id] && (
+                    <div className="sdir-chapter-photo" aria-hidden="true"><CategoryPhoto name={categoryPhotos[id]} /></div>
+                  )}
                   <GroupIcon size={30} strokeWidth={1.55} aria-hidden="true" />
                   <div>
                     <h2 id={id + "-title"}>{title[lang]}</h2>
@@ -126,20 +155,17 @@ export default async function Page({ searchParams }: { searchParams: Promise<{ l
                   </div>
                 </header>
                 {id === "climate" && <span id="support-supply" className="sdir-legacy-anchor" />}
+                {id === "security" && entries.some(entry => entry.photo) && (
+                  <div className="sdir-photo-rail" aria-hidden="true">
+                    {entries.flatMap(entry => entry.photo ? [<CategoryPhoto key={entry.id} name={entry.photo} panorama />] : [])}
+                  </div>
+                )}
                 <ul className="sdir-entries">
-                  {entries.map(({ id, title, description, icon: Icon, photo, href }) => (
-                    <li key={id} className={photo ? "sdir-feature" : "sdir-service"}>
+                  {entries.map(({ id, title, description, icon: Icon, href }) => (
+                    <li key={id} className="sdir-service">
                       <a href={href} data-service-destination={id}>
-                        {photo && (
-                          /* eslint-disable-next-line @next/next/no-img-element */
-                          <img src={"/images/services-directory/" + photo + "-400.webp"}
-                            srcSet={"/images/services-directory/" + photo + "-400.webp 400w, /images/services-directory/" + photo + "-720.webp 720w"}
-                            sizes="(max-width: 45rem) 92vw, 31vw" width={720} height={400}
-                            loading="lazy" decoding="async" alt=""
-                          />
-                        )}
                         <div className="sdir-service-copy">
-                          <Icon className="sdir-item-icon" size={23} strokeWidth={1.65} aria-hidden="true" />
+                          <span className="sdir-item-icon"><Icon size={20} strokeWidth={1.65} aria-hidden="true" /></span>
                           <div>
                             <h3>{title[lang]}</h3>
                             <p>{description[lang]}</p>
