@@ -33,6 +33,7 @@ export async function generateMetadata(props: Props) {
   );
   return {
     ...meta,
+    ...(p.isDemo ? { robots: { index: false, follow: false, noimageindex: true } } : {}),
     openGraph: {
       ...meta.openGraph,
       images: [
@@ -112,17 +113,15 @@ export default async function Page(props: Props) {
           </p>
           {p.isDemo && (
             <p className="pc-demo">
-              DEMO — NOT A REAL BM PROJECT · MFANO WA MAJARIBIO
+              {sw ? "Mfano wa kuonyesha mfumo. Hakuna kazi iliyotekelezwa kwa mteja." : "Demonstration project. Illustrative scenario and photography."}
             </p>
           )}
           <h1>{p.title}</h1>
           <p className="lead">{p.summary}</p>
           <div className="pc-case-meta">
-            <span>
-              {p.location.city}, {p.location.region}, {p.location.country}
-            </span>
-            <span>{p.completionPeriod}</span>
-            {p.customerName && <span>{p.customerName}</span>}
+            <span>{p.isDemo ? p.location.country : [p.location.city, p.location.region, p.location.country].join(", ")}</span>
+            {!p.isDemo && <span>{p.completionPeriod}</span>}
+            {!p.isDemo && p.customerName && <span>{p.customerName}</span>}
           </div>
         </header>
         <div className="pc-case-photo">
@@ -135,14 +134,14 @@ export default async function Page(props: Props) {
                 ["requirements", sw ? "Mahitaji" : "The brief"],
                 ["scope", sw ? "Wigo wa kazi" : "Scope of work"],
                 ["solution", sw ? "Suluhisho" : "Engineering approach"],
-                ["equipment", sw ? "Vifaa na mifumo" : "Installed systems"],
+                ["equipment", sw ? "Vifaa na mifumo" : p.isDemo ? "Proposed systems" : "Installed systems"],
                 [
                   "commissioning",
                   sw ? "Ufungaji na majaribio" : "Installation & commissioning",
                 ],
                 [
                   "outcomes",
-                  sw ? "Matokeo yaliyothibitishwa" : "Documented outcomes",
+                  p.isDemo ? (sw ? "Matokeo yanayotarajiwa" : "Intended outcomes") : (sw ? "Matokeo yaliyothibitishwa" : "Documented outcomes"),
                 ],
                 [
                   "handover",
@@ -163,9 +162,12 @@ export default async function Page(props: Props) {
             )}
           <ProjectGallery images={p.gallery.length ? [{ ...p.cover, caption: p.cover.alt }, ...p.gallery.filter(image => image.id !== p.cover.id)] : []} lang={lang} />
           {p.videoId && /^[A-Za-z0-9_-]{11}$/.test(p.videoId) && (
-            <ProjectVideo videoId={p.videoId} lang={lang}
-              poster={<ProjectImage image={{ ...p.cover, alt: "" }} mobile={p.mobileCover} />}
-            />
+            <>
+              {p.isDemo && <p>{sw ? "Video rejea kutoka BM Contractors. Inaonyesha kazi katika eneo tofauti na mfano huu." : "Related footage from BM Contractors, filmed at a different site from this example."}</p>}
+              <ProjectVideo videoId={p.videoId} lang={lang}
+                poster={<ProjectImage image={{ ...p.cover, alt: "" }} mobile={p.mobileCover} />}
+              />
+            </>
           )}
           <section className="section">
             <h2>{sw ? "Huduma zinazohusiana" : "Related expertise"}</h2>

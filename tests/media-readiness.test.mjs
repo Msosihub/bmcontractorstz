@@ -17,6 +17,25 @@ const mocks = {
   "@/components/site/Footer": "export function Footer(){return null}",
   "next/image": imageMock,
 };
+const projectDetail = await bundle("app/projects/[slug]/page.tsx", {
+  ...mocks,
+  "@/lib/content/source.mjs": "export function contentSource(){return 'payload'}",
+  "@/lib/content/reader": "export function imagePath(){return '/example.webp'}; export async function projects(){return {records:[{ slug:'demo-example',isDemo:true,seoTitle:'Illustrative project',seoDescription:'Demonstration',cover:{id:1,alt:'Illustration'}},{slug:'genuine-work',isDemo:false,seoTitle:'Completed work',seoDescription:'Case study',cover:{id:2,alt:'Project photograph'}}]}}",
+  "@/lib/navigation/server": "export async function navigationSnapshot(){return {unpublished:new Set()}}",
+  "next/navigation": "export function notFound(){throw new Error('NOT_FOUND')}",
+});
+test("both languages mark demonstration detail pages noindex while genuine projects remain eligible", async () => {
+  const meta = (slug, lang) => projectDetail.generateMetadata({
+    params: Promise.resolve({ slug }), searchParams: Promise.resolve({ lang }),
+  });
+  for (const lang of ["en", "sw"]) {
+    const demo = await meta("demo-example", lang);
+    assert.deepEqual(demo.robots, { index: false, follow: false, noimageindex: true });
+    assert.match(demo.alternates.canonical, /\/projects\/demo-example/);
+    const genuine = await meta("genuine-work", lang);
+    assert.equal(genuine.robots.index, true);
+  }
+});
 const { approvedRecordMedia } = await bundle("lib/approved-record-media.ts");
 const approval = {
   kind: "product",

@@ -27,7 +27,7 @@ export default async function ProjectsDirectory({
           .filter((s) => !snapshot.unpublished.has(s)),
       ),
     ],
-    locations = [...new Set(records.map((p) => p.location.region))],
+    locations = [...new Set(records.filter((p) => !p.isDemo).map((p) => p.location.region))],
     shown = records.filter(
       (p) =>
         (!filters.industry || p.industry === filters.industry) &&
@@ -42,12 +42,12 @@ export default async function ProjectsDirectory({
         <div className="pc-card-photo">
           <ProjectImage image={p.cover} />
           {p.isDemo && (
-            <span className="pc-demo">DEMO — NOT A REAL BM PROJECT</span>
+            <span className="pc-demo">{sw ? "Mfano wa mradi" : "Demonstration project"}</span>
           )}
         </div>
-        <div className="pc-card-copy">
+        <div className="pc-card-copy" data-nosnippet={p.isDemo ? "" : undefined}>
           <p className="eyebrow">
-            {contentLabel(p.industry, lang)} · {p.location.region}
+            {contentLabel(p.industry, lang)} · {p.isDemo ? p.location.country : p.location.region}
           </p>
           <h3>{p.title}</h3>
           <p>{p.summary}</p>
@@ -75,8 +75,8 @@ export default async function ProjectsDirectory({
             </h1>
             <p>
               {sw
-                ? "Fahamu mahitaji, mifumo na kazi zilizotekelezwa. Kila rekodi huchapishwa baada ya kupitia ushahidi na ruhusa ya mteja."
-                : "Explore the brief, the systems and the work behind an installation. Every public record follows evidence review and customer permission."}
+                ? "Fahamu mahitaji na mifumo ya kila mradi. Tunachapisha kazi zilizotekelezwa baada ya kukagua ushahidi na kupata ruhusa ya mteja. Mifano ina alama yake."
+                : "Explore the brief and systems behind each project. Completed installations are published with reviewed evidence and customer permission. Demonstrations are clearly labelled."}
             </p>
             <a
               className="button"
