@@ -1,8 +1,13 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFile, access } from "node:fs/promises";
-import { renderToStaticMarkup } from "react-dom/server";
+import { renderToReadableStream, renderToStaticMarkup } from "react-dom/server";
 import { bundle } from "./helpers.mjs";
+async function renderAsyncServerTree(element) {
+  const stream = await renderToReadableStream(element);
+  await stream.allReady;
+  return new Response(stream).text();
+}
 const imageMock =
   "import React from 'react';export default function Image({fill,...props}){return React.createElement('img',props)}";
 const mocks = {
@@ -87,7 +92,7 @@ test("directory imagery covers core and secondary services with bilingual alt an
 const about = await bundle("app/about/page.tsx", mocks);
 test("About uses truthful descriptive alt without repetitive overlays or invented staff identities", async () => {
   for (const lang of ["en", "sw"]) {
-    const html = renderToStaticMarkup(
+    const html = await renderAsyncServerTree(
       await about.default({ searchParams: Promise.resolve({ lang }) }),
     );
     assert.match(html, /team-1440.webp/);
@@ -142,7 +147,7 @@ globalThis.__bmTest = {
 };
 const projects = await bundle("app/projects/page.tsx", mocks);
 test("projects display existing category/location but not an unapproved stored image", async () => {
-  const html = renderToStaticMarkup(
+  const html = await renderAsyncServerTree(
     await projects.default({ searchParams: Promise.resolve({ lang: "en" }) }),
   );
   assert.match(html, /Synthetic category/);
