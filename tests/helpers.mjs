@@ -5,6 +5,7 @@ import path from "node:path";
 let index = 0;
 export async function bundle(file, extra = {}) {
  const mocks = {
+  "server-only": "export {};", // Next resolves this boundary in its server compiler. Tests run directly in Node.
   "@/components/premium/MaintenanceReference": "export function MaintenanceReference(){return null}",
   "@/components/navigation/Breadcrumbs": "export function Breadcrumbs(){return null};export function ContextualNavigation(){return null}",
   "@/lib/prisma": "export const prisma = globalThis.__bmTest.prisma;",
@@ -14,8 +15,8 @@ export async function bundle(file, extra = {}) {
   "next/link": "import React from 'react'; export default function Link({children,...props}){return React.createElement('a',props,children)}",
   ...extra,
  };
- // Keep Lucide with the external React instance; bundling its CommonJS entry into ESM causes deferred require failures.
- const result = await build({entryPoints:[file],bundle:true,write:false,loader:{".css":"empty"},platform:"node",format:"esm",jsx:"automatic",external:["react","react/*","react-dom","react-dom/*","lucide-react"],plugins:[{name:"test-boundaries",setup(build){
+ // Node loads the native CommonJS boundaries used by Lucide and pg.
+ const result = await build({entryPoints:[file],bundle:true,write:false,loader:{".css":"empty"},platform:"node",format:"esm",jsx:"automatic",external:["react","react/*","react-dom","react-dom/*","lucide-react","pg"],plugins:[{name:"test-boundaries",setup(build){
   build.onResolve({filter:/.*/},args=>Object.hasOwn(mocks,args.path)?{path:args.path,namespace:"mock"}:undefined);
   build.onLoad({filter:/.*/,namespace:"mock"},args=>({contents:mocks[args.path],loader:"js"}));
  }}]});
