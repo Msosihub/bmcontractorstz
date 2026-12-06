@@ -181,7 +181,7 @@ export default async function Page({ searchParams }: { searchParams: Promise<{ l
               <p>{t("Tell us where the work is, what needs to work better and whether you need equipment, installation or support.", "Tueleze eneo la kazi, unachotaka kuboresha na kama unahitaji vifaa, ufungaji au msaada wa kiufundi.")}</p>
             </div>
             <div className="sdir-contact-actions">
-              <a className="sdir-button sdir-button-gold" href={quote}>{t("Request a quotation", "Omba nukuu ya bei")} <ArrowUpRight size={17} aria-hidden="true" /></a>
+              <a className="sdir-button sdir-button-gold" href={quote}>{t("Request a quotation", "Omba bei")} <ArrowUpRight size={17} aria-hidden="true" /></a>
               <a className="sdir-button sdir-button-outline" href={survey}>{t("Request a site survey", "Omba ukaguzi wa eneo")} <ArrowUpRight size={17} aria-hidden="true" /></a>
               <a className="sdir-contact-link" href={"tel:" + siteConfig.sales.raw}><Phone size={17} aria-hidden="true" /> {siteConfig.sales.label}</a>
               <a className="sdir-contact-link" href={whatsapp}><MessageCircle size={18} aria-hidden="true" /> WhatsApp</a>

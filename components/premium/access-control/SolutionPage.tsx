@@ -86,7 +86,7 @@ export const solutionContent = {
         ),
         t(
           "Use lawful, proportionate enrollment, inform employees and offer appropriate supported alternatives. Limit administrators, protect templates and exports, define retention/deletion and assess hosting contracts. Do not collect children’s biometrics by default. Do not email biometric templates to request a quotation.",
-          "Sajili kwa msingi halali na unaofaa, waeleze wafanyakazi na toa mbadala unaokubalika. Punguza wasimamizi, linda templates na exports, panga muda wa uhifadhi/ufutaji na tathmini masharti ya cloud. Usikusanye biometriki za watoto kwa mazoea. Usitume templates kwa barua pepe ukiomba nukuu.",
+          "Sajili kwa msingi halali na unaofaa, waeleze wafanyakazi na toa mbadala unaokubalika. Punguza wasimamizi, linda templates na exports, panga muda wa uhifadhi/ufutaji na tathmini masharti ya cloud. Usikusanye biometriki za watoto kwa mazoea. Usitume templates kwa barua pepe ukiomba bei.",
         ),
       ],
     ],
@@ -387,7 +387,7 @@ function LegacySolutionPage({
           </p>
           <div className="ac-actions">
             <a className="button light" href={links.quote}>
-              {sw ? "Omba nukuu" : "Request quotation"} ↗
+              {sw ? "Omba bei" : "Request quotation"} ↗
             </a>
             <a href={links.survey}>
               {sw ? "Ukaguzi wa eneo" : "Site survey"} ↗

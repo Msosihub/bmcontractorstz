@@ -56,7 +56,7 @@ export function TrustBelt({
               ? "Chagua kulingana na matumizi ya eneo lako. Wigo wa kazi hukubaliwa baada ya tathmini."
               : "Choose around the way your premises are used. The scope is confirmed after assessment."
             : sw
-              ? "Chaguo la vifaa na uoanifu huthibitishwa kwenye nukuu ya bei."
+              ? "Chaguo la vifaa na uoanifu huthibitishwa kwenye makadirio ya gharama."
               : "Equipment selection and compatibility are confirmed in your quotation."}
         </p>
       </div>

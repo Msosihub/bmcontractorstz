@@ -19,11 +19,11 @@ export const publicPages: Record<
   "/": {
     en: [
       "CCTV, Electric Fence & Security Systems",
-      "CCTV, electric fencing and engineering equipment supply and installation. Offices in Moshi and Arusha; scheduled field services in Dar es Salaam and Dodoma.",
+      "CCTV installation, electric fencing and engineering equipment in Tanzania. Visit our Moshi or Arusha office, or arrange a site visit in Dar es Salaam.",
     ],
     sw: [
       "CCTV, Uzio wa Umeme na Mifumo ya Usalama",
-      "Ugavi na ufungaji wa CCTV, uzio wa umeme na mifumo ya uhandisi. Ofisi Moshi na Arusha; huduma za mafundi kwa miadi Dar es Salaam na Dodoma.",
+      "Ufungaji wa kamera za CCTV, uzio wa umeme na ugavi wa vifaa vya uhandisi Tanzania. Tuna ofisi Moshi na Arusha, na tunafanya ukaguzi kwa miadi Dar es Salaam.",
     ],
   },
   "/services": {
@@ -33,7 +33,7 @@ export const publicPages: Record<
     ],
     sw: [
       "Huduma za Uhandisi Tanzania",
-      "Pata huduma za BM Contractors za ulinzi, usalama wa moto, umeme, nishati, TEHAMA, viyoyozi, matengenezo na ugavi wa vifaa.",
+      "Pata mafundi wa CCTV, uzio wa umeme, mageti, tahadhari za moto, umeme, sola, jenereta, mitandao na viyoyozi. Huduma na vifaa kote Tanzania.",
     ],
   },
   "/equipment/ladders": {en:["Professional Ladders & Access Equipment", "Explore aluminium, fibreglass and steel ladder families with BM Contractors Tanzania."],sw:["Ngazi na Vifaa vya Kufikia Juu", "Chunguza ngazi za alumini, fibreglass na chuma Tanzania."]},
@@ -201,8 +201,9 @@ export function pageMetadata(
     path.startsWith("/admin") ||
     path.endsWith("/success") ||
     path === "/appointments";
+  const pageTitle = title.replace(/\s*\|\s*BM Contractors(?: Tanzania)?$/i, "");
   return {
-    title: { absolute: title + " | BM Contractors Tanzania" },
+    title: { absolute: pageTitle === "BM Contractors" ? "BM Contractors Tanzania" : pageTitle + " | BM Contractors Tanzania" },
     description,
     alternates: {
       canonical: languageUrl(path, lang),

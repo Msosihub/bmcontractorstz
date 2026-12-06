@@ -162,7 +162,8 @@ for (const [path, name, kind] of [
 const contacts = await bundle("data/site.ts");
 test("approved WhatsApp label, raw number and destination agree", () => {
   const whatsapp = contacts.siteConfig.whatsapp;
-  assert.equal(whatsapp.label.replace(/\D/g, ""), "255745778821");
-  assert.equal(whatsapp.raw, "+255745778821");
-  assert.equal(whatsapp.url, "https://wa.me/255745778821");
+  assert.equal(whatsapp.label.replace(/\D/g, ""), "255760111880");
+  assert.equal(whatsapp.raw, "+255760111880");
+  assert.equal(whatsapp.url, "https://wa.me/255760111880");
+  assert.equal(contacts.siteConfig.whatsappSupport.url, "https://wa.me/255735111881");
 });

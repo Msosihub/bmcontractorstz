@@ -419,7 +419,7 @@ export function CompleteSolutions({ lang }: { lang: Language }) {
           <h3>{s[sw ? 1 : 0]}</h3>
           <p>{s[sw ? 3 : 2]}</p>
           <a href={solutionLinks(lang, "ZKTeco — " + s[sw ? 1 : 0]).quote}>
-            {sw ? "Omba nukuu" : "Request quotation"} ↗
+            {sw ? "Omba bei" : "Request quotation"} ↗
           </a>
         </article>
       ))}

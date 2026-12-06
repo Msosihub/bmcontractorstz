@@ -80,7 +80,7 @@ export function DoorAccessoryGuide({ lang }: { lang: Language }) {
         }
       >
         {sw
-          ? "Omba nukuu ya mlango kamili"
+          ? "Omba bei ya mfumo kamili wa mlango"
           : "Quote a complete door installation"}{" "}
         ↗
       </a>
@@ -191,7 +191,7 @@ export function AttendanceComparison({ lang }: { lang: Language }) {
       </div>
       <p className="ac-note">
         {sw
-          ? "Orodha ya Afrika Mashariki ilisasishwa 27 Agosti 2024; si uthibitisho wa kila build ya sasa. Usitume biometriki za wafanyakazi ukiomba nukuu."
+          ? "Orodha ya Afrika Mashariki ilisasishwa 27 Agosti 2024; si uthibitisho wa kila build ya sasa. Usitume biometriki za wafanyakazi ukiomba bei."
           : "The East African list was updated 27 August 2024; it is not approval for every current build. Do not send employee biometrics with a quotation request."}
       </p>
       <a href="https://www.zkteco-ea.com/wp-content/uploads/2024/10/BioTime-Supported-Device-List-EA.pdf">

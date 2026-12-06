@@ -75,8 +75,11 @@ test("electric fence route respects publication, metadata and original URL", asy
     const page = await route.default({
       searchParams: Promise.resolve({ lang }),
     });
-    assert.equal(page.props.record.id, "synthetic-service");
-    assert.equal(page.props.lang, lang);
+    const [schema, detail] = page.props.children;
+    assert.equal(schema.props.path, "/services/electric-fence");
+    assert.equal(schema.props.lang, lang);
+    assert.equal(detail.props.record.id, "synthetic-service");
+    assert.equal(detail.props.lang, lang);
   }
   delete globalThis.__fenceRecord;
 });

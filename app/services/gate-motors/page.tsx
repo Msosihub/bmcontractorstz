@@ -3,8 +3,14 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { GateAutomationPage } from "@/components/premium/gate-automation/Page";
 import { getServiceRecord } from "@/lib/services";
-import { isLanguage } from "@/lib/i18n/config";
+import { isLanguage, type Language } from "@/lib/i18n/config";
 import { pageMetadata } from "@/lib/seo";
+import { ServiceJsonLd } from "@/components/seo/ServiceJsonLd";
+const path = "/services/gate-motors";
+const copy: Record<Language, [string, string]> = {
+  en: ["CENTURION Gate Motor Installation, Equipment & Repairs", "Compare CENTURION sliding and swing gate motors. Request equipment prices, repairs or site assessment in Moshi, Arusha or elsewhere in Tanzania."],
+  sw: ["Ufungaji na Matengenezo ya Mota za Geti za CENTURION", "Linganisha mota za mageti ya kuteleza na yenye bawaba. Omba bei ya kifaa, matengenezo au ukaguzi wa eneo Moshi, Arusha na sehemu nyingine Tanzania."],
+};
 type Props = { searchParams: Promise<{ lang?: string }> };
 export async function generateMetadata({
   searchParams,
@@ -13,19 +19,7 @@ export async function generateMetadata({
     lang = isLanguage(p.lang) ? p.lang : "en",
     r = await getServiceRecord("gate-motors");
   if (r && !r.isPublished) return { robots: { index: false, follow: false } };
-  return pageMetadata(
-    "/services/gate-motors",
-    lang,
-    lang === "en"
-      ? [
-          "CENTURION Gate Motor Installation, Equipment & Repairs",
-          "Sliding and swing gate automation, garage doors and traffic barriers in Tanzania. Explore CENTURION SMΔRT+ equipment and request a site survey in Moshi or Arusha.",
-        ]
-      : [
-          "Ufungaji na Matengenezo ya Mota za Geti za CENTURION",
-          "Mota za geti za kuteleza na bawaba, gereji na vizuizi vya magari Tanzania. Chunguza SMΔRT+ na uombe ukaguzi wa eneo Moshi au Arusha.",
-        ],
-  );
+  return pageMetadata(path, lang, copy[lang]);
 }
 export default async function Page({ searchParams }: Props) {
   const p = await searchParams,
@@ -33,5 +27,8 @@ export default async function Page({ searchParams }: Props) {
     record = await getServiceRecord("gate-motors");
   if (record && !record.isPublished) notFound();
   const products = await centurionProducts();
-  return <GateAutomationPage lang={lang} record={record} products={products} />;
+  return <>
+    <ServiceJsonLd path={path} lang={lang} name={copy[lang][0]} description={copy[lang][1]} />
+    <GateAutomationPage lang={lang} record={record} products={products} />
+  </>;
 }

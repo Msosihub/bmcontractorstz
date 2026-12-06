@@ -667,7 +667,7 @@ export function AccessPage({
           </p>
           <div className="ac-actions">
             <a className="button light" href={links.quote}>
-              {sw ? "Omba nukuu" : "Request quotation"} ↗
+              {sw ? "Omba bei" : "Request quotation"} ↗
             </a>
             <a href={links.survey}>
               {sw ? "Omba ukaguzi wa eneo" : "Request a site survey"} ↗

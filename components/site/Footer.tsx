@@ -4,6 +4,12 @@ import navigation from "@/data/footer-navigation.json";
 import Image from "next/image";
 import type { Language } from "@/lib/i18n/config";
 
+const socialLinks = [
+  { name: "YouTube", href: siteConfig.social.youtube, mark: <><rect x="2" y="5" width="20" height="14" rx="4" /><path d="m10 9 5 3-5 3z" /></> },
+  { name: "Instagram", href: siteConfig.social.instagram, mark: <><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4" /><path d="M17.5 6.5h.01" /></> },
+  { name: "Facebook", href: siteConfig.social.facebook, mark: <path d="M14 21v-8h3l.5-3H14V8.3c0-1 .3-1.3 1.4-1.3H18V4.3a17 17 0 0 0-2.6-.3C12.6 4 11 5.6 11 8.5V10H8v3h3v8" /> },
+];
+
 export function Footer({
   lang,
   imageNotice = true,
@@ -42,7 +48,7 @@ export function Footer({
           </p>
         </div>
         <a className="footer-enquiry" href={"/contact?lang=" + lang}>
-          {sw ? "Omba nukuu ya bei" : "Request a quotation"}
+          {sw ? "Omba bei" : "Request a quotation"}
           <span aria-hidden="true">↗</span>
         </a>
       </div>
@@ -92,10 +98,17 @@ export function Footer({
         </a>
         <a href="#main">{sw ? "Rudi juu" : "Back to top"} ↑</a>
       </nav>
+      <nav className="footer-social" aria-label={sw ? "BM kwenye mitandao ya kijamii" : "BM social profiles"}>
+        {socialLinks.map(({ name, href, mark }) => (
+          <a key={name} href={href} aria-label={sw ? `BM kwenye ${name}` : `BM on ${name}`}>
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.65" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false">{mark}</svg>
+          </a>
+        ))}
+      </nav>
       <p className="disclosure">
         {imageNotice
           ? sw
-            ? "Modeli, bei, upatikanaji na mahitaji ya kiufundi huthibitishwa kwenye nukuu ya bei."
+            ? "Modeli, bei, upatikanaji na mahitaji ya kiufundi huthibitishwa kwenye makadirio ya gharama."
             : "Models, prices, availability and technical requirements are confirmed in the quotation."
           : sw
             ? "Modeli, bei, upatikanaji na mahitaji ya kiufundi huthibitishwa kwenye makadirio."

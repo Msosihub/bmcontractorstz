@@ -14,6 +14,7 @@ import {
 import { Header } from "@/components/site/Header";
 import { Footer } from "@/components/site/Footer";
 import { siteConfig } from "@/data/site";
+import { companyCredentials } from "@/data/company-credentials";
 import type { Language } from "@/lib/i18n/config";
 import { ExperienceMotion } from "./ExperienceMotion";
 import { HeroLight } from "./HeroLight";
@@ -783,29 +784,18 @@ export default function Homepage({ lang }: { lang: Language }) {
             </h2>
           </div>
           <ul>
-            {[
-              ["BRELA", sw ? "Imesajiliwa" : "Registered"],
-              ["CRB", sw ? "Ina leseni" : "Licensed"],
-              [
-                "TANESCO",
-                sw ? "Imepitishwa katika uhakiki wa awali" : "Prequalified",
-              ],
-              [
-                "EWURA",
-                sw ? "Imepitishwa katika uhakiki wa awali" : "Prequalified",
-              ],
-            ].map(([name, status]) => (
-              <li key={name}>
-                <strong>{name}</strong>
-                <span>{status}</span>
+            {companyCredentials.map((credential) => (
+              <li key={credential.shortName}>
+                <strong>{credential.shortName}</strong>
+                <span>{credential[lang].title}</span>
               </li>
             ))}
           </ul>
           <a
             className="bm-arrow-link"
-            href={quote("Engineering and equipment enquiry")}
+            href={local("/about") + "#company-credentials"}
           >
-            {sw ? "Zungumza na timu yetu" : "Talk to our team"}
+            {sw ? "Taarifa za usajili na leseni" : "View registration and licensing"}
             <span aria-hidden="true">↗</span>
           </a>
         </section>}
@@ -827,7 +817,7 @@ export default function Homepage({ lang }: { lang: Language }) {
                   className="bm-action bm-solid"
                   href={quote(sw ? "Mahitaji ya mradi" : "Project enquiry")}
                 >
-                  {sw ? "Omba nukuu ya bei" : "Request a quotation"}
+                  {sw ? "Omba bei" : "Request a quotation"}
                   <span aria-hidden="true">↗</span>
                 </a>
                 <a
@@ -853,7 +843,7 @@ export default function Homepage({ lang }: { lang: Language }) {
                 </li>
                 <li>
                   <span>03</span>
-                  {sw ? "Pokea nukuu ya bei" : "Receive a tailored quotation"}
+                  {sw ? "Pokea makadirio ya gharama" : "Receive a tailored quotation"}
                 </li>
               </ol>
               <a href={`tel:${siteConfig.sales.raw}`}>

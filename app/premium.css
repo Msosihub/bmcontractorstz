@@ -2494,6 +2494,35 @@ body.premium-site:has(dialog[open]) {
   min-height: 44px;
   font-size: 12px;
 }
+.premium-site .footer-social {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}
+.premium-site .footer-social a {
+  display: grid;
+  width: 44px;
+  height: 44px;
+  place-items: center;
+  border: 1px solid #a99b7e;
+  border-radius: 50%;
+  color: #f3e3c6;
+}
+.premium-site .footer-social a:hover,
+.premium-site .footer-social a:focus-visible {
+  background: #e9d2a7;
+  color: #263e3a;
+}
+.premium-site .company-credentials-list > div {
+  padding: 14px 0;
+  border-bottom: 1px solid #c9c6b7;
+}
+.premium-site .company-credentials-list dt {
+  font-weight: 700;
+}
+.premium-site .company-credentials-list dd {
+  margin: 4px 0 0;
+}
 .premium-site .premium-footer .disclosure {
   color: #cbd0c5;
   font-size: 11px;

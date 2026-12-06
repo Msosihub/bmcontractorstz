@@ -302,7 +302,7 @@ export function ReferenceEnquiry({
       </label>
       <div className="ac-actions">
         <a className="button dark" href={links.quote}>
-          {sw ? "Omba nukuu" : "Request quotation"} ↗
+          {sw ? "Omba bei" : "Request quotation"} ↗
         </a>
         <a className="ac-textlink" href={links.whatsapp}>
           WhatsApp ↗

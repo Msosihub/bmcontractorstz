@@ -22,7 +22,7 @@ export function OfficeLocations({ lang }: { lang: Language }) {
           <address>{moshi.address}</address>
           <p>
             {sw
-              ? "Ofisi ya BM kwa vifaa, nukuu za bei na mipango ya ufungaji na huduma."
+              ? "Ofisi ya BM kwa vifaa, makadirio ya gharama na mipango ya ufungaji na huduma."
               : "A BM office for equipment enquiries, quotations, installation and service planning."}
           </p>
           <a className="office-phone" href={"tel:" + moshi.phone.raw}>
@@ -36,7 +36,7 @@ export function OfficeLocations({ lang }: { lang: Language }) {
                 : siteConfig.whatsapp.url
             }
           >
-            WhatsApp · Moshi ↗
+            {sw ? "WhatsApp ya mauzo" : "Sales WhatsApp"} ↗
           </a>
         </article>
         <article id="arusha-office">
@@ -44,7 +44,7 @@ export function OfficeLocations({ lang }: { lang: Language }) {
           <address>{arusha.address}</address>
           <p>
             {sw
-              ? "Ofisi ya BM kwa vifaa, nukuu za bei na mipango ya ufungaji na huduma. Wasiliana nasi kuhusu ofisi yetu ya Mianzini."
+              ? "Ofisi ya BM kwa vifaa, makadirio ya gharama na mipango ya ufungaji na huduma. Wasiliana nasi kuhusu ofisi yetu ya Mianzini."
               : "A BM office for equipment enquiries, quotations, installation and service planning. Contact our Mianzini office."}
           </p>
           <a className="office-phone" href={"tel:" + arusha.phone.raw}>

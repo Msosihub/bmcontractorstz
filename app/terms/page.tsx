@@ -58,10 +58,10 @@ export default async function TermsPage({ searchParams }: PageProps) {
       sections: [
         {
           title: "Taarifa za tovuti",
-          text: "Taarifa zilizopo kwenye tovuti hii ni kwa ajili ya mwongozo kuhusu huduma na bidhaa za BM Contractors. Ushauri wa mwisho na nukuu ya bei hutegemea hali ya eneo na upatikanaji wa bidhaa.",
+          text: "Taarifa zilizopo kwenye tovuti hii ni kwa ajili ya mwongozo kuhusu huduma na bidhaa za BM Contractors. Ushauri wa mwisho na makadirio ya gharama hutegemea hali ya eneo na upatikanaji wa bidhaa.",
         },
         {
-          title: "Ukaguzi wa eneo na nukuu ya bei",
+          title: "Ukaguzi wa eneo na makadirio ya gharama",
           text: "Kutuma ombi la ukaguzi wa eneo hakumaanishi bei ya mwisho imethibitishwa. Bei ya mwisho inaweza kutegemea eneo, vifaa, umbali wa nyaya, bidhaa, ugumu wa ufungaji na mahitaji ya eneo.",
         },
         {

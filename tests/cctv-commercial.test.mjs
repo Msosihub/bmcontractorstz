@@ -44,7 +44,8 @@ test("CCTV localized metadata retains canonical service URL and reciprocal alter
   assert.equal(sw.alternates.canonical, en.alternates.canonical + "?lang=sw");
   assert.deepEqual(en.alternates.languages, sw.alternates.languages);
   assert.notEqual(en.description, sw.description);
-  assert.match(sw.description, /Moshi, Arusha/);
+  assert.match(sw.description, /Moshi.*Arusha/);
+  assert.match(sw.description, /bei za vifaa au ufungaji/);
 });
 test("qualified CCTV brief survives established contact, survey and safe WhatsApp routes", () => {
   for (const lang of ["en", "sw"]) {

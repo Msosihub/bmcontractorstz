@@ -62,7 +62,7 @@ export default async function PrivacyPolicyPage({ searchParams }: PageProps) {
         },
         {
           title: "Tunavyotumia taarifa zako",
-          text: "Tunatumia taarifa zako kuwasiliana nawe, kuelewa mahitaji yako ya ulinzi na usalama, kutoa ushauri, kupanga ukaguzi wa eneo na kuandaa nukuu ya bei.",
+          text: "Tunatumia taarifa zako kuwasiliana nawe, kuelewa mahitaji yako ya ulinzi na usalama, kutoa ushauri, kupanga ukaguzi wa eneo na kuandaa makadirio ya gharama.",
         },
         {
           title: "Kushirikisha taarifa",
@@ -70,7 +70,7 @@ export default async function PrivacyPolicyPage({ searchParams }: PageProps) {
         },
         {
           title: "Namna ya kuwasiliana nawe",
-          text: "Tunaweza kuwasiliana nawe kwa simu, SMS, WhatsApp au barua pepe kuhusu ombi lako, ukaguzi wa eneo, nukuu ya bei au msaada.",
+          text: "Tunaweza kuwasiliana nawe kwa simu, SMS, WhatsApp au barua pepe kuhusu ombi lako, ukaguzi wa eneo, makadirio ya gharama au msaada.",
         },
         {
           title: "Usalama wa taarifa",
