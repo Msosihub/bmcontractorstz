@@ -28,12 +28,24 @@ test("both languages mark demonstration detail pages noindex while genuine proje
   const meta = (slug, lang) => projectDetail.generateMetadata({
     params: Promise.resolve({ slug }), searchParams: Promise.resolve({ lang }),
   });
-  for (const lang of ["en", "sw"]) {
-    const demo = await meta("demo-example", lang);
-    assert.deepEqual(demo.robots, { index: false, follow: false, noimageindex: true });
-    assert.match(demo.alternates.canonical, /\/projects\/demo-example/);
-    const genuine = await meta("genuine-work", lang);
-    assert.equal(genuine.robots.index, true);
+  const vercel = process.env.VERCEL_ENV, isolated = process.env.BM_ISOLATED_PREVIEW;
+  try {
+    for (const target of ["production", "preview"]) {
+      process.env.VERCEL_ENV = target;
+      process.env.BM_ISOLATED_PREVIEW = target === "preview" ? "1" : "0";
+      for (const lang of ["en", "sw"]) {
+        const demo = await meta("demo-example", lang);
+        assert.deepEqual(demo.robots, { index: false, follow: false, noimageindex: true });
+        assert.match(demo.alternates.canonical, /\/projects\/demo-example/);
+        const genuine = await meta("genuine-work", lang);
+        assert.equal(genuine.robots.index, target === "production");
+      }
+    }
+  } finally {
+    if (vercel === undefined) delete process.env.VERCEL_ENV;
+    else process.env.VERCEL_ENV = vercel;
+    if (isolated === undefined) delete process.env.BM_ISOLATED_PREVIEW;
+    else process.env.BM_ISOLATED_PREVIEW = isolated;
   }
 });
 const { approvedRecordMedia } = await bundle("lib/approved-record-media.ts");
