@@ -11,10 +11,9 @@ type Entry = {
   title: Text;
   description: Text;
   icon: typeof Camera;
-  photo?: string;
 };
-const entry = (id: string, icon: Entry["icon"], en: string, sw: string, descriptionEn: string, descriptionSw: string, photo?: string): Entry => ({
-  id, icon, title: { en, sw }, description: { en: descriptionEn, sw: descriptionSw }, photo,
+const entry = (id: string, icon: Entry["icon"], en: string, sw: string, descriptionEn: string, descriptionSw: string): Entry => ({
+  id, icon, title: { en, sw }, description: { en: descriptionEn, sw: descriptionSw },
 });
 
 export const directoryGroups = [
@@ -24,9 +23,9 @@ export const directoryGroups = [
     short: { en: "Security", sw: "Ulinzi" },
     summary: { en: "Protect the perimeter, monitor the property and control who comes in.", sw: "Linda mipaka, fuatilia eneo na dhibiti wanaoingia." },
     entries: [
-      entry("cctv", Camera, "CCTV & Surveillance", "CCTV na Ufuatiliaji", "Camera placement, recording and viewing for homes, shops and larger sites.", "Mpangilio wa kamera, uhifadhi wa video na ufuatiliaji kwa nyumba, maduka na maeneo makubwa.", "cctv"),
-      entry("electric-fence", Fence, "Electric Fencing", "Uzio wa Umeme", "Perimeter protection for compounds, farms and commercial sites.", "Ulinzi wa mipaka ya makazi, mashamba na maeneo ya biashara.", "fence"),
-      entry("gate-motors", DoorOpen, "Gate Automation", "Mageti ya Kiotomatiki", "Sliding and swing gate motors, access controls and servicing.", "Motors za mageti ya kuteleza au kufunguka kwa bawaba, vifaa vya udhibiti na matengenezo.", "gate"),
+      entry("cctv", Camera, "CCTV & Surveillance", "CCTV na Ufuatiliaji", "Camera placement, recording and viewing for homes, shops and larger sites.", "Mpangilio wa kamera, uhifadhi wa video na ufuatiliaji kwa nyumba, maduka na maeneo makubwa."),
+      entry("electric-fence", Fence, "Electric Fencing", "Uzio wa Umeme", "Perimeter protection for compounds, farms and commercial sites.", "Ulinzi wa mipaka ya makazi, mashamba na maeneo ya biashara."),
+      entry("gate-motors", DoorOpen, "Gate Automation", "Mageti ya Kiotomatiki", "Sliding and swing gate motors, access controls and servicing.", "Motors za mageti ya kuteleza au kufunguka kwa bawaba, vifaa vya udhibiti na matengenezo."),
       entry("access-control", KeyRound, "Access Control & Attendance", "Udhibiti wa Kuingia na Mahudhurio", "Manage doors, staff attendance and smart locks.", "Dhibiti milango, rekodi mahudhurio ya wafanyakazi na tumia kufuli janja."),
       entry("video-intercom", Radio, "Video Intercom", "Intercom ya Video", "See and speak to visitors at gates, doors and reception points.", "Waone na uzungumze na wageni kwenye mageti, milango na mapokezi."),
       entry("hikvision", PanelsTopLeft, "Hikvision Building Security", "Ulinzi wa Majengo wa Hikvision", "Plan CCTV, access control and intercom together for your building.", "Panga CCTV, udhibiti wa kuingia na intercom kwa pamoja kulingana na jengo lako."),

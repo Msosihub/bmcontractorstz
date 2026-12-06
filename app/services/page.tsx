@@ -10,25 +10,15 @@ import { DirectorySignal } from "./DirectorySignal";
 import { directoryGroups, directoryJourneys } from "./directory";
 import "./directory.css";
 
-const categoryPhotos: Record<string, string> = {
-  "fire-safety": "fire",
-  electrical: "electrical",
-  power: "power",
-  ict: "ict",
-  climate: "climate",
-  maintenance: "maintenance",
-  supply: "supply",
-};
-
-function CategoryPhoto({ name, panorama = false }: { name: string; panorama?: boolean }) {
-  const base = "/images/services-directory/" + name;
-  const [small, large] = panorama ? [256, 480] : [208, 400];
+function ServicePhoto({ id }: { id: string }) {
+  const base = "/images/services-directory/" + id;
   return (
     /* eslint-disable-next-line @next/next/no-img-element */
-    <img src={base + "-" + small + ".webp"}
-      srcSet={`${base}-${small}.webp ${small}w, ${base}-${large}.webp ${large}w`}
-      sizes={panorama ? "(max-width: 45rem) 31vw, (max-width: 84rem) 31vw, 416px" : "(max-width: 45rem) 31vw, 200px"}
-      width={large} height={Math.round(large * 5 / 9)} loading="lazy" decoding="async" alt=""
+    <img className="sdir-service-photo"
+      src={`${base}-112.webp`}
+      srcSet={`${base}-112.webp 112w, ${base}-224.webp 224w`}
+      sizes="(max-width: 45rem) clamp(70px, 21vw, 92px), (max-width: 65rem) 88px, 108px"
+      width={224} height={168} loading="lazy" decoding="async" alt=""
     />
   );
 }
@@ -144,10 +134,7 @@ export default async function Page({ searchParams }: { searchParams: Promise<{ l
           <div className="sdir-chapters">
             {groups.map(({ id, title, summary, tone, entries, icon: GroupIcon }) => (
               <section id={id} className="sdir-chapter" data-tone={tone} key={id} aria-labelledby={id + "-title"}>
-                <header className={"sdir-chapter-header" + (categoryPhotos[id] ? " sdir-chapter-illustrated" : "")}>
-                  {categoryPhotos[id] && (
-                    <div className="sdir-chapter-photo" aria-hidden="true"><CategoryPhoto name={categoryPhotos[id]} /></div>
-                  )}
+                <header className="sdir-chapter-header">
                   <GroupIcon size={30} strokeWidth={1.55} aria-hidden="true" />
                   <div>
                     <h2 id={id + "-title"}>{title[lang]}</h2>
@@ -155,23 +142,16 @@ export default async function Page({ searchParams }: { searchParams: Promise<{ l
                   </div>
                 </header>
                 {id === "climate" && <span id="support-supply" className="sdir-legacy-anchor" />}
-                {id === "security" && entries.some(entry => entry.photo) && (
-                  <div className="sdir-photo-rail" aria-hidden="true">
-                    {entries.flatMap(entry => entry.photo ? [<CategoryPhoto key={entry.id} name={entry.photo} panorama />] : [])}
-                  </div>
-                )}
                 <ul className="sdir-entries">
                   {entries.map(({ id, title, description, icon: Icon, href }) => (
                     <li key={id} className="sdir-service">
                       <a href={href} data-service-destination={id}>
+                        <ServicePhoto id={id} />
                         <div className="sdir-service-copy">
-                          <span className="sdir-item-icon"><Icon size={20} strokeWidth={1.65} aria-hidden="true" /></span>
-                          <div>
-                            <h3>{title[lang]}</h3>
-                            <p>{description[lang]}</p>
-                          </div>
-                          <ArrowUpRight className="sdir-arrow" size={19} strokeWidth={1.65} aria-hidden="true" />
+                          <h3><Icon className="sdir-item-icon" size={15} strokeWidth={1.65} aria-hidden="true" />{title[lang]}</h3>
+                          <p>{description[lang]}</p>
                         </div>
+                        <ArrowUpRight className="sdir-arrow" size={18} strokeWidth={1.65} aria-hidden="true" />
                       </a>
                     </li>
                   ))}

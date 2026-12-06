@@ -1,4 +1,5 @@
 import assert from "node:assert/strict";
+import { access } from "node:fs/promises";
 import { test } from "node:test";
 import { renderToStaticMarkup } from "react-dom/server";
 import { bundle } from "./helpers.mjs";
@@ -29,6 +30,18 @@ test("all published canonical service routes appear once, with the flagship thre
     canonical.forEach(d => assert(html.includes(d.href + "?lang=" + lang), d.id));
     assert(!html.includes("/services/ladders"));
     assert.equal((html.match(/class="sdir-chapter"/g) ?? []).length, 8);
+    const rows = [...html.matchAll(/data-service-destination="([^"]+)">([\s\S]*?)<\/a>/g)];
+    assert.deepEqual(rows.map(([, id]) => id), ids);
+    assert.equal((html.match(/class="sdir-service-photo"/g) ?? []).length, ids.length);
+    for (const [, id, row] of rows) {
+      assert.equal((row.match(/<img\b/g) ?? []).length, 1);
+      assert.match(row, /loading="lazy"/);
+      for (const width of [112, 224]) {
+        const path = `/images/services-directory/${id}-${width}.webp`;
+        assert(row.includes(path), id);
+        await access(new URL(`../public${path}`, import.meta.url));
+      }
+    }
   }
 });
 
