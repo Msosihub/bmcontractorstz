@@ -2,7 +2,7 @@ import { randomUUID } from "node:crypto";
 import { prisma } from "@/lib/prisma";
 import { sendSms } from "@/lib/africasTalking";
 import { purposeOptions } from "./journey";
-import { commissioningSmsRecipient, crmLeadLink, salesRouting } from "./crm-contract";
+import { crmLeadLink, salesRouting } from "./crm-contract";
 import { CrmDeliveryError, crmLiveConfigured, deliverWebsiteLead } from "./crm-client";
 
 const maxAttempts = 8;
@@ -26,7 +26,6 @@ export async function processNextWebsiteEnquiry() {
   const locked = { recordId: candidate.recordId, lease };
   // Keep provider calls outside database transactions. A retry always looks up the exact CRM id first.
   let outcome;
-  let testRecipient;
   try {
     const select = { fullName: true, phone: true, email: true, message: true, createdAt: true };
     const customer = candidate.kind === "contact"
@@ -34,7 +33,6 @@ export async function processNextWebsiteEnquiry() {
       : await prisma.siteSurveyRequest.findUnique({ where: { id: candidate.recordId }, select });
     if (!customer) throw new CrmDeliveryError("ENQUIRY_MISSING", false);
     outcome = await deliverWebsiteLead(candidate, customer, process.env.BM_WEBSITE_CRM_API_KEY!);
-    testRecipient = commissioningSmsRecipient(candidate, customer, process.env.BM_WEBSITE_CRM_TEST_SMS);
   } catch (error) {
     const attempts = candidate.attempts + 1;
     const retry = (error instanceof CrmDeliveryError ? error.retryable : true) && attempts < maxAttempts;
@@ -61,21 +59,17 @@ export async function processNextWebsiteEnquiry() {
   });
   if (!synced.count) return "busy";
   if (suppressHistoricalAlert) return "synced";
-  const staffRecipient = outcome.staff === "Anna" ? process.env.BM_WEBSITE_CRM_ANNA_SMS! : process.env.BM_WEBSITE_CRM_ELIZA_SMS!;
-  const recipient = testRecipient === undefined ? staffRecipient : testRecipient;
+  const recipient = outcome.staff === "Anna" ? process.env.BM_WEBSITE_CRM_ANNA_SMS! : process.env.BM_WEBSITE_CRM_ELIZA_SMS!;
   const category = purposeOptions.find(option => option.value === candidate.category)?.en ?? "Website enquiry";
   const location = salesRouting(candidate.location).region;
   const text = `${candidate.reference} | ${category}${location ? " | " + location : ""}\n${crmLeadLink(outcome.leadId)}`;
-  let smsState = "FAILED";
-  if (recipient) {
-    smsState = "UNCERTAIN";
-    try {
-      const response = await sendSms(recipient, text);
-      const messages = (response.data as { SMSMessageData?: { Recipients?: { statusCode?: number }[] } })?.SMSMessageData?.Recipients;
-      if (messages?.length === 1) smsState = messages[0].statusCode === 101 ? "ACCEPTED" : "FAILED";
-    } catch {
-      // The provider request may have reached the gateway. Keep the uncertainty visible.
-    }
+  let smsState = "UNCERTAIN";
+  try {
+    const response = await sendSms(recipient, text);
+    const messages = (response.data as { SMSMessageData?: { Recipients?: { statusCode?: number }[] } })?.SMSMessageData?.Recipients;
+    if (messages?.length === 1) smsState = messages[0].statusCode === 101 ? "ACCEPTED" : "FAILED";
+  } catch {
+    // The provider request may have reached the gateway. Keep the uncertainty visible.
   }
   await prisma.websiteEnquirySync.updateMany({
     where: { recordId: candidate.recordId, smsState: "SENDING" }, data: { smsState },
