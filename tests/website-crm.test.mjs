@@ -32,6 +32,19 @@ test("staff routing follows the approved region rules without guessing an ambigu
     assert.equal(domain.salesRouting(place).staff, name);
 });
 
+test("a commissioning SMS targets only its exact reserved contact without customer details", () => {
+  const validFixture = {...enquiry, reference:"BM-000101-91510828564"};
+  const safeCustomer = {...customer, fullName:"BM Synthetic Commissioning", email:null};
+  const setting = enquiry.recordId+":+255679700590";
+  assert.equal(domain.commissioningSmsRecipient(validFixture,safeCustomer,setting),"+255679700590");
+  assert.equal(domain.commissioningSmsRecipient({...validFixture,recordId:"c"+"2".repeat(24)},safeCustomer,setting),undefined);
+  assert.equal(domain.commissioningSmsRecipient(enquiry,safeCustomer,setting),null);
+  assert.equal(domain.commissioningSmsRecipient({...validFixture,kind:"survey"},safeCustomer,setting),null);
+  assert.equal(domain.commissioningSmsRecipient(validFixture,customer,setting),null);
+  assert.equal(domain.commissioningSmsRecipient(validFixture,{...safeCustomer,phone:"+255700000001"},setting),null);
+  assert.equal(domain.commissioningSmsRecipient(validFixture,safeCustomer,enquiry.recordId+":+19000000000"),null);
+});
+
 test("CRM retries reconcile the original id after an ambiguous create without creating again", async () => {
   let saved, posts = 0;
   const api = async (url, options) => {

@@ -40,3 +40,16 @@ export function crmLeadLink(id: string) {
   if (!/^[a-zA-Z0-9]{12,40}$/.test(id)) throw new Error("Invalid CRM lead identity");
   return CRM_ORIGIN + "/#Lead/view/" + id;
 }
+
+/** An override can only target one preverified test row. A malformed matching row sends nothing. */
+export function commissioningSmsRecipient(
+  enquiry: Pick<WebsiteEnquiry, "recordId" | "reference" | "kind">,
+  customer: { fullName: string; phone: string | null; email: string | null },
+  setting?: string,
+) {
+  if (!setting || setting.split(":")[0] !== enquiry.recordId) return undefined;
+  const recipient = /^c[a-f0-9]{24}:(\+255[67]\d{8})$/.exec(setting)?.[1];
+  if (!recipient || enquiry.kind !== "contact" || !/^BM-000101-9\d{1,12}$/.test(enquiry.reference) ||
+      customer.fullName !== "BM Synthetic Commissioning" || customer.phone || customer.email) return null;
+  return recipient;
+}
