@@ -4,7 +4,7 @@ root=pathlib.Path.cwd();out=pathlib.Path(sys.argv[1]).resolve();out.mkdir(parent
 assert not subprocess.check_output(['git','status','--porcelain'],text=True).strip(),'Dirty candidate'
 sha=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip();stamp=int(subprocess.check_output(['git','show','-s','--format=%ct',sha],text=True))
 files=subprocess.check_output(['git','ls-tree','-r','--name-only',sha],text=True).splitlines()
-roots={'package.json','package-lock.json','next.config.ts','tsconfig.json','postcss.config.mjs','eslint.config.mjs','proxy.ts','prisma.config.ts','.vercelignore','instrumentation.ts'}
+roots={'package.json','package-lock.json','next.config.ts','tsconfig.json','postcss.config.mjs','eslint.config.mjs','proxy.ts','prisma.config.ts','.vercelignore','instrumentation.ts','vercel.json'}
 def included(p):return ((p.split('/')[0] in {'app','components','data','lib','public'} and not p.startswith('public/images/luxury-concepts/originals/')) or p in roots or p in {'prisma/schema.prisma','scripts/preview-build-preflight.mjs','scripts/validate-runtime-archive.mjs'})
 inc=[p for p in files if included(p)];required=json.loads(subprocess.check_output([os.environ.get('BM_NODE','node'),'scripts/validate-runtime-archive.mjs','--list'],text=True));assert set(required).issubset(inc),'Missing required runtime entrypoint';exc=[p for p in files if not included(p)];target=os.environ.get('BM_RELEASE_TARGET','preview');assert target in {'preview','production'},'Unsupported release target';archive=out/('bm-'+target+'-'+sha[:12]+'.tar.gz');rows=[]
 with archive.open('wb') as raw,gzip.GzipFile(filename='',mode='wb',fileobj=raw,mtime=0) as zipped,tarfile.open(fileobj=zipped,mode='w',format=tarfile.PAX_FORMAT) as tar:

@@ -7,7 +7,9 @@ test('expiry removes only old receipts and preserves recent dedupe and enquiry r
   assert.equal(args.take,500);assert.ok(args.where.createdAt.lt<Date.now()-10*60*1000);
   return [{id:'expired-receipt'}];
  },deleteMany:async args=>{deleted=args;},create:async()=>{}};
- const tx={enquirySubmission:receipt,$queryRaw:async()=>[],contactMessage:{create:async()=>({id:'new-enquiry'})}};
+ const tx={enquirySubmission:receipt,$queryRaw:async sql=>sql.join('').includes('WebsiteEnquiryDay')?[{lastNumber:1}]:[],
+  contactMessage:{create:async()=>({id:'new-enquiry',createdAt:new Date('2026-12-07T12:00:00Z')})},
+  websiteEnquirySync:{create:async ({data})=>{assert.equal(data.recordId,'new-enquiry');assert.equal(data.reference,'BM-261207-0001');}}};
  globalThis.__bmTest={prisma:{$transaction:async fn=>fn(tx)}};
  const {persistEnquiry}=await bundle('lib/enquiries/store.ts');
  const result=await persistEnquiry('contact',{fullName:'Fixture',phone:'0700000001',email:'',message:'Fixture',subject:''});

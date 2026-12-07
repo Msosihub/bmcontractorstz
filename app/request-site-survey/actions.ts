@@ -2,7 +2,7 @@
 import { reportPreviewDatabaseFailure } from "@/lib/database-diagnostics.mjs";
 import { setEnquiryReceipt } from "@/lib/enquiries/receipt";
 import { redirect } from "next/navigation";
-import { notifyBmOffice } from "@/lib/africasTalking";
+import { notifyWebsiteEnquiry } from "@/lib/enquiries/office-alert";
 import {
   parseEnquiry,
   enquiryDraft,
@@ -15,14 +15,12 @@ export async function createSiteSurveyRequest(
   form: FormData,
 ): Promise<EnquiryState> {
   const lang = form.get("lang") === "sw" ? "sw" : "en";
-  let id: string;
   try {
     const input = parseEnquiry(form, "survey");
     const result = await persistEnquiry("survey", input);
-    id = result.id;
     await setEnquiryReceipt("survey", result.id);
     if (result.isNew)
-      await notifyBmOffice("BM SITE SURVEY REQUEST\nRef: " + id).catch(
+      await notifyWebsiteEnquiry("survey", result.reference, input).catch(
         () => {},
       );
   } catch (error) {

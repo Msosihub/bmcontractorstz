@@ -29,7 +29,11 @@ export async function confirmedEnquiryReceipt(kind: "contact" | "survey") {
       },
       select: { recordId: true },
     });
-    return receipt?.recordId;
+    if (!receipt) return undefined;
+    const tracked = await prisma.websiteEnquirySync.findUnique({
+      where: { recordId: receipt.recordId }, select: { reference: true },
+    });
+    return tracked?.reference ?? receipt.recordId;
   } catch (error) {
     if (isPublicationTransportFailure(error)) return undefined;
     throw error;

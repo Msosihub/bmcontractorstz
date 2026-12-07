@@ -2,7 +2,7 @@
 import { reportPreviewDatabaseFailure } from "@/lib/database-diagnostics.mjs";
 import { setEnquiryReceipt } from "@/lib/enquiries/receipt";
 import { redirect } from "next/navigation";
-import { notifyBmOffice } from "@/lib/africasTalking";
+import { notifyWebsiteEnquiry } from "@/lib/enquiries/office-alert";
 import {
   parseEnquiry,
   enquiryDraft,
@@ -21,7 +21,7 @@ export async function createContactMessage(
     await setEnquiryReceipt("contact", result.id);
     if (result.isNew) {
       // At most one attempt per accepted submission. Failure does not undo a saved enquiry.
-      await notifyBmOffice("BM WEBSITE MESSAGE\nRef: " + result.id).catch(
+      await notifyWebsiteEnquiry("contact", result.reference, input).catch(
         () => {},
       );
     }

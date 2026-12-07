@@ -10,7 +10,7 @@ const adapter=new PrismaPg({connectionString:"postgresql://postgres:postgres@127
 const prisma=new PrismaClient({adapter});
 globalThis.__bmTest={prisma};
 const store=await bundle("lib/enquiries/store.ts");
-const input={fullName:"PREVIEW TEST",phone:"07"+String(Date.now()).slice(-8),email:"",message:"Fixture enquiry",subject:"",location:"Fixture",serviceType:"",propertyType:"",budgetRange:"",urgency:"",preferredContactMethod:"",selectedPackage:"",selectedProduct:""};
+const input={fullName:"PREVIEW TEST",phone:"07"+String(Date.now()).slice(-8),email:"",message:"Fixture enquiry",subject:"",location:"Fixture",serviceType:"",propertyType:"",budgetRange:"",urgency:"",preferredContactMethod:"",selectedPackage:"",selectedProduct:"",organization:"",purpose:""};
 test("database-backed intake deduplicates simultaneous retries and enforces rate limit",async()=>{
  try{
   const oldId='expired-'+Date.now(),recentId='retained-'+Date.now();
@@ -22,6 +22,8 @@ test("database-backed intake deduplicates simultaneous retries and enforces rate
   assert.equal(await prisma.enquirySubmission.count({where:{id:oldId}}),0);
   assert.equal(await prisma.enquirySubmission.count({where:{id:recentId}}),1);
   assert.equal(results.filter(result=>result.isNew).length,1);assert.equal(results[0].id,results[1].id);
+  assert.match(results[0].reference,/^BM-\d{6}-\d{4,}$/);
+  assert.equal(results[0].reference,results[1].reference);
   assert.equal(await prisma.contactMessage.count({where:{phone:input.phone}}),1);
   await store.persistEnquiry("contact",{...input,message:"Second fixture"});
   await store.persistEnquiry("survey",{...input,message:"Third fixture"});
