@@ -71,6 +71,7 @@ test("worker records bounded CRM failures and sends only one assignee alert with
   const updates = [], messages = [];
   const originalTest = globalThis.__bmTest;
   const originalRecipient = process.env.BM_WEBSITE_CRM_ANNA_SMS;
+  let providerReply = [{statusCode:101}];
   process.env.BM_WEBSITE_CRM_ANNA_SMS = "+255700000001";
   try {
     globalThis.__bmTest = {
@@ -84,7 +85,8 @@ test("worker records bounded CRM failures and sends only one assignee alert with
       },
       sms: async (to, text) => {
         messages.push({to,text});
-        return {data:{SMSMessageData:{Recipients:[{statusCode:101}]}}};
+        if (providerReply instanceof Error) throw providerReply;
+        return {data:{SMSMessageData:{Recipients:providerReply}}};
       },
     };
     const worker = await bundle("lib/enquiries/crm-worker.ts", {
@@ -110,10 +112,30 @@ test("worker records bounded CRM failures and sends only one assignee alert with
     assert.match(messages[0].text,/BM-261207-0001.*Installation.*Kilimanjaro/);
     assert.match(messages[0].text,/https:\/\/bmsounds.online\/#Lead\/view\/a123456789abcdef/);
     assert.doesNotMatch(messages[0].text,/Synthetic|example.invalid|description/);
+    const accepted = {smsState:"ACCEPTED", failureCode:null};
+    const uncertain = {smsState:"UNCERTAIN", failureCode:"SMS_PROVIDER_UNCERTAIN"};
+    for (const [reply, expected] of [
+      [[{statusCode:100}], accepted],
+      [[{statusCode:"102"}], accepted],
+      [[{statusCode:402}], {smsState:"FAILED", failureCode:"SMS_PROVIDER_402"}],
+      [[{statusCode:502}], {smsState:"FAILED", failureCode:"SMS_PROVIDER_502"}],
+      [[{statusCode:"unrecognized"}], uncertain],
+      [[], uncertain],
+      [[{statusCode:101},{statusCode:101}], uncertain],
+      [new Error("Simulated provider timeout"), uncertain],
+    ]) {
+      providerReply = reply;
+      const before = messages.length;
+      assert.equal(await worker.processNextWebsiteEnquiry(),"synced");
+      assert.deepEqual(updates.at(-1).data, expected);
+      assert.equal(updates.at(-2).data.state, "SYNCED", "provider status must not return the CRM lead to the due queue");
+      assert.equal(messages.length, before+1, "each provider outcome gets a single attempt");
+    }
+    const beforeHistory = messages.length;
     row.smsState = "SKIPPED";
     assert.equal(await worker.processNextWebsiteEnquiry(),"synced");
     assert.equal(updates.at(-1).data.smsState,"SKIPPED");
-    assert.equal(messages.length,1,"historical reconciliation must not send another SMS");
+    assert.equal(messages.length,beforeHistory,"historical reconciliation must not send another SMS");
   } finally {
     if (originalRecipient === undefined) delete process.env.BM_WEBSITE_CRM_ANNA_SMS;
     else process.env.BM_WEBSITE_CRM_ANNA_SMS = originalRecipient;
