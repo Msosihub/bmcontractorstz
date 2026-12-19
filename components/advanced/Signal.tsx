@@ -14,7 +14,7 @@ export function Signal() {
     const observer = new IntersectionObserver(([entry]) => {
       visible = entry.isIntersecting;
       sync();
-    }, { threshold: 0.28 });
+    });
     observer.observe(signal);
     document.addEventListener("visibilitychange", sync);
     return () => {
@@ -23,14 +23,17 @@ export function Signal() {
     };
   }, []);
   return (
-    <svg ref={ref} className="adv-signal" viewBox="0 0 520 258" aria-hidden="true" focusable="false">
-      <path className="adv-signal-blueprint" d="M44 196h431M70 196v-97l108-63 95 64v96M85 184v-75l94-53 81 53v75m-174-46h174m-82-81v126m96-84h172v97m-156-65h140m-140 31h140m-78-62v95" />
-      <path className="adv-signal-zone" d="M306 103h111v78H306z" />
-      <path className="adv-signal-wire" d="M107 112h90v42h98v-46h98" />
-      <path className="adv-signal-run" pathLength="100" d="M107 112h90v42h98v-46h98" />
-      <circle className="adv-signal-first" cx="107" cy="112" r="5" />
-      <circle className="adv-signal-mid" cx="295" cy="154" r="5" />
-      <circle className="adv-signal-last" cx="393" cy="108" r="5" />
+    <svg ref={ref} className="adv-signal" viewBox="0 0 660 610" aria-hidden="true" focusable="false">
+      <path className="adv-signal-blueprint" d="M65 451h42V217h62m381 58h56v151h-52M71 451h524M165 131h330m-330 0v265m330-265v265" />
+      <path className="adv-signal-blueprint" d="M41 186v-24h24m24 24v-24H65m-24 48v24h24m24-24v24H65m500 183h56v44h-56z" />
+      <path className="adv-signal-zone" d="M565 417h56v44h-56z" />
+      <path className="adv-signal-wire" d="M64 198h46v71h92v228h347v-58h44" />
+      <path className="adv-signal-run" pathLength="100" d="M64 198h46v71h92v228h347v-58h44" />
+      <circle className="adv-signal-first" cx="64" cy="198" r="5" />
+      <circle className="adv-signal-mid" cx="330" cy="497" r="4" />
+      <circle className="adv-signal-last" cx="593" cy="439" r="5" />
+      <circle className="adv-signal-blueprint" cx="64" cy="198" r="14" />
+      <path className="adv-signal-blueprint" d="M58 196h12m-11 4h10" />
     </svg>
   );
 }

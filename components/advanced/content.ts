@@ -3,8 +3,7 @@ import { advancedCataloguePath, advancedPath, axisEN, manufacturer } from "@/lib
 import { fireLinks } from "@/data/fire-safety";
 import { pageMetadata } from "@/lib/seo";
 
-export const advancedHero = "/images/advanced/atrium-1440.webp";
-export const advancedSocial = "/images/advanced/atrium-social.jpg";
+export const advancedSocial = "/images/advanced/exhibit-social.jpg";
 const texts = {
   en: {
     landing: ["Advanced Fire Alarm Systems Tanzania | Axis EN & AxisGo", "Plan Advanced addressable fire alarms with BM Contractors. Axis EN, AxisGo and MxPro 5 supply, installation and maintenance in Tanzania."],
@@ -93,10 +92,4 @@ export const technologies = [
   { title: "TouchControl", body: l("Present graphical zone plans at suitable staffed locations on a compatible system.", "Onyesha ramani za kanda kwenye mfumo unaooana katika maeneo yanayofaa yenye wahudumu.") },
   { title: "ServiceTool & ConfigTool", body: l("Review device history and service records with ServiceTool. Engineers use the version of ConfigTool that matches the panel and firmware for configuration.", "Pitia historia ya vifaa na kumbukumbu za matengenezo kwa ServiceTool. Wahandisi hutumia toleo la ConfigTool linalooana na paneli na firmware kufanya usanidi.") },
   { title: l("Building interfaces & expansion", "Viunganishi vya jengo na upanuzi"), body: l("Assess suitable BMS, network, I/O, power and expansion options against the panel generation and approved cause-and-effect plan. Discuss suppression or battery-room hazards separately.", "Tathmini vifaa vinavyofaa kwa BMS, mtandao, ingizo na tokeo, umeme na upanuzi kulingana na toleo la paneli na mpango wa mwitikio ulioidhinishwa. Jadili tofauti mifumo ya kuzima moto au hatari za vyumba vya betri.") },
-];
-
-export const flow = [
-  l("Detect or raise the alarm", "Tambua au anzisha tahadhari"),
-  l("Identify the device at the panel", "Tambua kifaa kwenye paneli"),
-  l("Notify and respond as designed", "Toa tahadhari kwa mpango"),
 ];
