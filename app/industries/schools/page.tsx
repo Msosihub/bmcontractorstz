@@ -297,7 +297,7 @@ export default async function Page({ searchParams }: Props) {
                   )}
                 </p>
               </details>
-              {related(["fire-alarm-systems", "catalogue-fire-safety"])}
+              {related(["fire-alarm-systems", "catalogue-fire-safety", "advanced-fire"])}
             </div>
           </div>
         </section>

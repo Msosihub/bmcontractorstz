@@ -239,7 +239,7 @@ export function ReferenceCatalogue({
                   {compared.map((p) => (
                     <td key={p.slug}>
                       <a
-                        href={solutionLinks(lang, p.brand + " " + p.name).quote}
+                        href={quoteLinks?.[p.slug] ?? solutionLinks(lang, p.brand + " " + p.name).quote}
                       >
                         {sw ? "Omba bei ya sasa" : "Request Current Price"} ↗
                       </a>

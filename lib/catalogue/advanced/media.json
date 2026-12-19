@@ -1,0 +1,57 @@
+{
+  "logo": "/images/advanced/advanced-logo.webp",
+  "products": {
+    "axis-en": {
+      "src": "/images/advanced/axis-en.webp",
+      "alt": "Advanced Axis EN fire control panel"
+    },
+    "axisgo": {
+      "src": "/images/advanced/axisgo.webp",
+      "alt": "Advanced AxisGo standalone fire control panel"
+    },
+    "mxpro-5": {
+      "src": "/images/advanced/mxpro-5.webp",
+      "alt": "Advanced MxPro 5 fire control panel"
+    },
+    "touchcontrol": {
+      "src": "/images/advanced/touchcontrol.webp",
+      "alt": "Advanced TouchControl remote touchscreen terminal"
+    },
+    "exgo": {
+      "src": "/images/advanced/exgo.webp",
+      "alt": "Advanced ExGo extinguishing control panel"
+    },
+    "axis-cp": {
+      "src": "/images/advanced/axis-cp.webp",
+      "alt": "Advanced AXIS-CP manual call point"
+    },
+    "axis-cwsv": {
+      "src": "/images/advanced/axis-cwsv.webp",
+      "alt": "Advanced AXIS-CWSV wall sounder and visual alarm"
+    },
+    "axis-htx": {
+      "src": "/images/advanced/axis-htx.webp",
+      "alt": "Advanced AXIS-HTX intelligent heat detector"
+    },
+    "axis-ohx": {
+      "src": "/images/advanced/axis-ohx.webp",
+      "alt": "Advanced AXIS-OHX intelligent multi-criteria detector"
+    },
+    "axis-opx": {
+      "src": "/images/advanced/axis-opx.webp",
+      "alt": "Advanced AXIS-OPX intelligent optical smoke detector"
+    },
+    "axis-s2mb": {
+      "src": "/images/advanced/axis-s2mb.webp",
+      "alt": "Advanced AXIS-S2MB intelligent sounder base"
+    },
+    "axis-top": {
+      "src": "/images/advanced/axis-top.webp",
+      "alt": "Advanced Axis-TOP wireless optical detector"
+    },
+    "axis-wireless-translator": {
+      "src": "/images/advanced/axis-wireless-translator.webp",
+      "alt": "Advanced Axis-TMT wireless translator module"
+    }
+  }
+}

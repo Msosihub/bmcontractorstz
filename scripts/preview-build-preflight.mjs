@@ -15,4 +15,5 @@ if (isPreview()) {
   if ((await readdir(".")).some((name) => name.startsWith(".env")))
     throw Error("Preview build must not contain environment files.");
 }
+assertEquipmentMediaPublication(process.env, JSON.parse(await readFile("data/advanced-equipment-images.json", "utf8")));
 await verifyDatabaseEnvironment();

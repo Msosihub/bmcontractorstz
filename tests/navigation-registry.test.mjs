@@ -36,3 +36,16 @@ test('observed pg-pool acquisition timeout preserves independent navigation and 
   assert(renderToStaticMarkup(await header.Header({lang:'sw'})).includes('href="/services/cctv?lang=sw"'));
  }finally{delete globalThis.__navFailure;}
 });
+
+test("Advanced manufacturer discovery and breadcrumb trail follow Fire Safety publication", () => {
+  const equipment = (unpublished) => resolve.resolveNavigation(unpublished)
+    .find(({ id }) => id === "equipment").sections.flatMap(({ items }) => items);
+  const published = new Set();
+  const withdrawn = new Set(["fire-alarm-systems"]);
+  assert(equipment(published).some(({ href }) => href === "/brands/advanced"));
+  assert(!equipment(withdrawn).some(({ href }) => href === "/brands/advanced"));
+  assert.deepEqual(resolve.destinationTrail("catalogue-advanced", published).map(({ href }) => href), [
+    "/", "/services", "/services/fire-alarm-systems", "/brands/advanced", "/catalogue/advanced",
+  ]);
+  assert(!resolve.destinationTrail("catalogue-advanced", withdrawn).some(({ id }) => id.includes("advanced")));
+});

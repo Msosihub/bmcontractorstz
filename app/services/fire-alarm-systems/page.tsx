@@ -214,6 +214,11 @@ export default async function Page({ searchParams }: Props) {
               )}{" "}
               ↗
             </a>
+            <p>
+              <a className="fs-link" href={`/brands/advanced?lang=${lang}`}>
+                {t("Explore Advanced addressable fire systems", "Chunguza mifumo ya moto yenye anwani ya Advanced")} ↗
+              </a>
+            </p>
           </div>
           <div className="fs-pillars">
             {[

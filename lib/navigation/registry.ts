@@ -2,6 +2,26 @@ import relations from "@/data/service-relations.json";
 import type { Destination, NavGroup } from "./types";
 /** Navigation relationships only. Database publication remains authoritative. */
 const routeDestinations: Omit<Destination,"relatedServices">[] = [
+  {
+    id: "advanced-fire",
+    title: { en: "Advanced fire systems", sw: "Mifumo ya moto ya Advanced" },
+    href: "/brands/advanced",
+    parentId: "fire-alarm-systems",
+    status: "published",
+    serviceSlugs: ["fire-alarm-systems"],
+    equipmentCategories: ["fire-safety"],
+    visibility: "public",
+  },
+  {
+    id: "catalogue-advanced",
+    title: { en: "Advanced fire equipment", sw: "Vifaa vya tahadhari vya Advanced" },
+    href: "/catalogue/advanced",
+    parentId: "advanced-fire",
+    status: "published",
+    serviceSlugs: ["fire-alarm-systems"],
+    equipmentCategories: ["fire-safety"],
+    visibility: "public",
+  },
   {id:"ladders",title:{en:"Ladders & access equipment",sw:"Ngazi na vifaa vya kufikia juu"},href:"/equipment/ladders",parentId:"equipment",status:"published",serviceSlugs:[],equipmentCategories:["ladders"],visibility:"public"},
   {id:"catalogue-ladders",title:{en:"Complete ladder catalogue",sw:"Katalogi kamili ya ngazi"},href:"/catalogue/ladders",parentId:"ladders",status:"published",serviceSlugs:[],equipmentCategories:["ladders"],visibility:"public"},
  {id:"trade",title:{en:"Trade supply & professional buyers",sw:"Ugavi kwa mafundi na wauzaji"},href:"/trade",parentId:"equipment",status:"published",serviceSlugs:[],equipmentCategories:[],visibility:"public"},
@@ -1129,7 +1149,8 @@ export const navigationGroups: NavGroup[] = [
           },
           {
             "destination": "catalogue-centurion"
-          }
+          },
+          { "destination": "advanced-fire" }
         ]
       },
       {

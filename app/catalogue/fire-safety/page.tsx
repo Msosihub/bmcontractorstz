@@ -95,6 +95,11 @@ export default async function Page({ searchParams }: Props) {
             )}{" "}
             ↗
           </a>
+          <p>
+            <a className="fs-link" href={`/catalogue/advanced?lang=${lang}`}>
+              {t("Explore the Advanced equipment catalogue", "Chunguza katalogi ya vifaa vya Advanced")} ↗
+            </a>
+          </p>
         </header>
         <section
           className="fs-wrap"

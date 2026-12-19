@@ -5,7 +5,7 @@ export type CatalogueProduct = {
   brand: string;
   category: string;
   generation: string;
-  images: { src: string; alt: string }[];
+  images: { src: string; alt: string; altSw?: string }[];
   summary: Localized;
   specs: { label: Localized; value: Localized }[];
   variants: string[];

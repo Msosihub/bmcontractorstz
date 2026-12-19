@@ -594,7 +594,7 @@ export default async function Page({ searchParams }: Props) {
                     )}
                   </p>
                 </details>
-                {related(["fire-alarm-systems", "catalogue-fire-safety"])}
+                {related(["fire-alarm-systems", "catalogue-fire-safety", "advanced-fire"])}
               </article>
             </div>
             <div className="ht-dark-action">

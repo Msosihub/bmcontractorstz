@@ -103,6 +103,10 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const fireService = services.find(service => service.slug === "fire-alarm-systems");
   if (!fireService || fireService.isPublished) {
     const { fireProducts } = await import("@/lib/catalogue/fire-safety");
+    const { advancedPath, advancedCataloguePath, advancedProducts } = await import("@/lib/catalogue/advanced");
+    add(advancedPath, true);
+    add(advancedCataloguePath, true);
+    for (const product of advancedProducts) add(advancedCataloguePath + "/" + product.slug, true);
     add("/catalogue/fire-safety", true);
     for (const product of fireProducts) add("/catalogue/fire-safety/" + product.slug, true);
   }
