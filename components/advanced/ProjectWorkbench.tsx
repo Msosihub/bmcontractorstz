@@ -28,7 +28,7 @@ const tracks = [
       diagram: ["Local Axis EN panels", "Shared event information", "Staffed monitoring"],
     },
     sw: {
-      title: "Majengo yaliyounganishwa", description: "Anza na Axis EN",
+      title: "Mtandao wa majengo", description: "Anza na Axis EN",
       summary: "Kwa kampasi au jengo lenye mifumo mingi, tathmini maeneo ya paneli, sehemu zenye wahudumu na viunganishi vya jengo vilivyoidhinishwa.",
       inputs: ["Ramani ya eneo na orodha ya majengo", "Sehemu zenye wahudumu wa ufuatiliaji", "Mpango wa tahadhari na mahitaji ya viunganishi"],
       diagram: ["Paneli za Axis EN", "Taarifa za pamoja", "Ufuatiliaji wa wahudumu"],
