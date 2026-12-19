@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { ContextualNavigation } from "@/components/navigation/Breadcrumbs";
 import { notFound } from "next/navigation";
 import { Header } from "@/components/site/Header";
 import { Footer } from "@/components/site/Footer";
@@ -605,6 +606,7 @@ export default async function Page({ searchParams }: Props) {
             ))}
           </div>
         </section>
+        <div className="ee-wrap"><ContextualNavigation ids={["advanced-fire"]} lang={lang} /></div>
         <nav
           className="ee-related ee-wrap"
           aria-label={

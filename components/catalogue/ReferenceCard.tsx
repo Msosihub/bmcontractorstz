@@ -25,7 +25,7 @@ export function ReferenceCard({
             width={640}
             height={640}
             sizes="(max-width:650px) 85vw, (max-width:1000px) 42vw, 28vw"
-            alt={photo.alt}
+            alt={sw ? photo.altSw ?? photo.alt : photo.alt}
           />
           <span aria-hidden="true">↗</span>
         </a>

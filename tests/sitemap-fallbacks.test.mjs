@@ -6,3 +6,22 @@ test('all 17 fallback specialists have EN/SW sitemap entries without CMS rows',a
 test('explicit withdrawals override static service and guide fallbacks; partial translation stays EN only',async()=>{rows=[{type:'service',slug:'cctv',isPublished:false},{type:'support',slug:'ip-vs-analog-cctv',isPublished:false},{type:'support',slug:'how-to-request-site-survey',isPublished:true,titleSw:null,summarySw:null,contentSw:null},{type:'service',slug:'telephone-systems',isPublished:true,contentEn:'Fixture',contentSw:null}];const map=await sitemap();assert(!map.some(x=>x.url.includes('/services/cctv')));assert(!map.some(x=>x.url.includes('/support/ip-vs-analog-cctv')));assert(map.some(x=>x.url.endsWith('/support/how-to-request-site-survey')));assert(!map.some(x=>x.url.endsWith('/support/how-to-request-site-survey?lang=sw')));assert(!map.some(x=>x.url.endsWith('/services/telephone-systems?lang=sw')))});
 
 test('approved catalogue namespace gets reciprocal EN/SW sitemap entries',async()=>{rows=[];const map=await sitemap();assert(map.some(x=>x.url.endsWith('/catalogue/centurion/d6-smart-plus?lang=sw')));assert(map.some(x=>x.url.endsWith('/catalogue/centurion')))});
+
+test("Advanced hub, catalogue and model alternates follow Fire Safety publication", async () => {
+  const root = "https://www.bmcontractorstz.com";
+  const paths = ["/brands/advanced", "/catalogue/advanced", "/catalogue/advanced/axis-en"];
+  rows = [];
+  const current = await sitemap();
+  for (const path of paths) {
+    const en = root + path;
+    const sw = en + "?lang=sw";
+    for (const url of [en, sw]) {
+      const entry = current.find((candidate) => candidate.url === url);
+      assert.deepEqual(entry?.alternates?.languages, { en, sw, "x-default": en });
+    }
+  }
+  rows = [{ type: "service", slug: "fire-alarm-systems", isPublished: false }];
+  const withdrawn = await sitemap();
+  assert(!withdrawn.some(({ url }) => paths.some((path) => url.startsWith(root + path))));
+  rows = [];
+});

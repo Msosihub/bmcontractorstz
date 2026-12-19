@@ -1,0 +1,152 @@
+{
+  "assets": [
+    {
+      "path": "/images/advanced/axis-cp.webp",
+      "model": "AXIS-CP manual call point",
+      "source": "https://datasheets.advancedco.com/advancedco/english/rest-of-world/axis-en/axis-en-intelligent-devices-wired/intelligent-call-points/axis-en-manual-call-point/",
+      "originalSha256": "20d859d178028204fe2492e1744e46994d12c3295fc291fb2c58b804d2590040",
+      "localSha256": "8e41b6266ef536a154814b10cffecc7f08d037ac24e1536264537998c067409d",
+      "dimensions": "560 × 560",
+      "imageTreatment": "Cropped the original product photograph from page 1 of the official PDF. Added neutral margins.",
+      "productionApproved": true,
+      "permissionEvidence": "BM owner confirmed permission for Advanced official product photos and logo for website marketing."
+    },
+    {
+      "path": "/images/advanced/axis-cwsv.webp",
+      "model": "AXIS-CWSV wall sounder and visual alarm",
+      "source": "https://datasheets.advancedco.com/advancedco/english/rest-of-world/axis-en/axis-en-conventional-devices/conventional-sounders-beacons-axis-en/conventional-wall-sounder-visual-alarm-device/",
+      "originalSha256": "42c2a6c0d5be2e7f435b863810dffbcccdff1b976b84ae59cdd76bfd32a33e20",
+      "localSha256": "99b5942a7200e2e7277f6d75051cd29f2e0e6f3ea3e025954f6e82d54bc6e332",
+      "dimensions": "560 × 560",
+      "imageTreatment": "Cropped the original product photograph from page 1 of the official PDF. Added neutral margins.",
+      "productionApproved": true,
+      "permissionEvidence": "BM owner confirmed permission for Advanced official product photos and logo for website marketing."
+    },
+    {
+      "path": "/images/advanced/axis-htx.webp",
+      "model": "AXIS-HTX intelligent heat detector",
+      "source": "https://datasheets.advancedco.com/advancedco/english/rest-of-world/axis-en/axis-en-intelligent-devices-wired/intelligent-detectors/axis-en-intelligent-heat-detector/",
+      "originalSha256": "648834c023edac3fb0d4e88c25d09c2060ba5e828ee9e0c9466cf6f0a2c3a6b5",
+      "localSha256": "87cf117a9a1b1b412af556f130bfb6ca5498681f7e82f364cd71d234e8afa753",
+      "dimensions": "560 × 560",
+      "imageTreatment": "Cropped the original product photograph from page 1 of the official PDF. Added neutral margins.",
+      "productionApproved": true,
+      "permissionEvidence": "BM owner confirmed permission for Advanced official product photos and logo for website marketing."
+    },
+    {
+      "path": "/images/advanced/axis-ohx.webp",
+      "model": "AXIS-OHX intelligent multi-criteria detector",
+      "source": "https://datasheets.advancedco.com/advancedco/english/rest-of-world/axis-en/axis-en-intelligent-devices-wired/intelligent-detectors/axis-en-intelligent-multicriteria-detector/",
+      "originalSha256": "4a64b76d3074fac15d44cc4b305668dff3173733bd793f9dff53f2efc22553b4",
+      "localSha256": "c48d76709f970acb1b2d2100e7bd3d6830e42b9fb5b7c0478959f13bbc499699",
+      "dimensions": "560 × 560",
+      "imageTreatment": "Cropped the original product photograph from page 1 of the official PDF. Added neutral margins.",
+      "productionApproved": true,
+      "permissionEvidence": "BM owner confirmed permission for Advanced official product photos and logo for website marketing."
+    },
+    {
+      "path": "/images/advanced/axis-opx.webp",
+      "model": "AXIS-OPX intelligent optical smoke detector",
+      "source": "https://datasheets.advancedco.com/advancedco/english/rest-of-world/axis-en/axis-en-intelligent-devices-wired/intelligent-detectors/axis-en-intelligent-optical-smoke-detector/",
+      "originalSha256": "89637a4af521feadb05abe1a02a574d0d70bfd65adeb6a9a1c1890b14db393f8",
+      "localSha256": "635f9f00ac9359b5b7b3a55907cce94abeca2c793303da97919a8d6e906cbed2",
+      "dimensions": "560 × 560",
+      "imageTreatment": "Cropped the original product photograph from page 1 of the official PDF. Added neutral margins.",
+      "productionApproved": true,
+      "permissionEvidence": "BM owner confirmed permission for Advanced official product photos and logo for website marketing."
+    },
+    {
+      "path": "/images/advanced/axis-s2mb.webp",
+      "model": "AXIS-S2MB intelligent sounder base",
+      "source": "https://datasheets.advancedco.com/advancedco/english/rest-of-world/axis-en/axis-en-intelligent-devices-wired/intelligent-sounder-sbeacon-bases/axis-en-intelligent-sounder-base/",
+      "originalSha256": "80bfaffb936c7dfa56b864773a33ca76d9eb46403cbf701dfded7779db1dca9e",
+      "localSha256": "04548d283c7634a1fbbba9c156ad8528cf9630ddd2581fb1cbcd05c4c2780cab",
+      "dimensions": "560 × 560",
+      "imageTreatment": "Cropped the original product photograph from page 1 of the official PDF. Added neutral margins.",
+      "productionApproved": true,
+      "permissionEvidence": "BM owner confirmed permission for Advanced official product photos and logo for website marketing."
+    },
+    {
+      "path": "/images/advanced/axis-top.webp",
+      "model": "Axis-TOP wireless optical detector",
+      "source": "https://datasheets.advancedco.com/advancedco/english/rest-of-world/axis-en/axis-en-intelligent-devices-wireless/wireless-detectors-call-points/axis-en-wireless-optical-detector/",
+      "originalSha256": "95646365255859ab0547a631938e6a0236ab290daf125a044d788d746b0f6916",
+      "localSha256": "cdee190e77f171b5248dab37f27ff59df091666c6b26cb2451e459fba2c3b1c3",
+      "dimensions": "560 × 560",
+      "imageTreatment": "Cropped the original product photograph from page 1 of the official PDF. Added neutral margins.",
+      "productionApproved": true,
+      "permissionEvidence": "BM owner confirmed permission for Advanced official product photos and logo for website marketing."
+    },
+    {
+      "path": "/images/advanced/axis-wireless-translator.webp",
+      "model": "Axis-TMT wireless translator module",
+      "source": "https://datasheets.advancedco.com/advancedco/english/rest-of-world/axis-en/axis-en-intelligent-devices-wireless/wireless-modules-accessories/axis-en-wireless-translator-module/",
+      "originalSha256": "380dd72a1be5479d00a99212feaa98ed44bd7eb3d93903a0deebadc560ab2fc1",
+      "localSha256": "46f827e8fb7a8734427bd6dd2af7575a625a7e952b801fe09b058f4c70ac05b3",
+      "dimensions": "560 × 560",
+      "imageTreatment": "Cropped the original product photograph from page 1 of the official PDF. Added neutral margins.",
+      "productionApproved": true,
+      "permissionEvidence": "BM owner confirmed permission for Advanced official product photos and logo for website marketing."
+    },
+    {
+      "path": "/images/advanced/axis-en.webp",
+      "model": "Axis EN",
+      "source": "https://www.advancedco.com/wp-content/uploads/SSD5514.3-Axis-EN-Hero-Web-Images-1080x1080px-v1_01.jpg",
+      "originalSha256": "c84b4ee4915402c1bf7454268d9037c26a0bd4d93e3c8ea9221226e0a44c7efa",
+      "localSha256": "48a043118329a7000a4ab10ef7e613d72b44289df077a9b963873e716ee58ddc",
+      "dimensions": "680 × 680",
+      "productionApproved": true,
+      "permissionEvidence": "BM owner confirmed permission for Advanced official product photos and logo for website marketing."
+    },
+    {
+      "path": "/images/advanced/axisgo.webp",
+      "model": "AxisGo",
+      "source": "https://www.advancedco.com/wp-content/uploads/SSD5514.1-AxisGo-Web-Images-800x800px-v1_01.jpg",
+      "originalSha256": "9d2aff41f9909aae11f7cbc8b38afcad3c165811c667ef7a5a258a3986bc6683",
+      "localSha256": "62e7c71bbeb0cbd3c317eec0b29b8cef7d0c8950551f9dbbbbdd8a678ce33b0f",
+      "dimensions": "680 × 680",
+      "productionApproved": true,
+      "permissionEvidence": "BM owner confirmed permission for Advanced official product photos and logo for website marketing."
+    },
+    {
+      "path": "/images/advanced/mxpro-5.webp",
+      "model": "MxPro 5",
+      "source": "https://www.advancedco.com/wp-content/uploads/SSD5596.12-MxPro-Web-Images-v1_06_1080-x-1080.jpg",
+      "originalSha256": "49f61e74e77ff23b268e52068b939dd70c762cfc2167972c9b183c21b48eecc0",
+      "localSha256": "9418eb36e53cd75180f918ac6f23310a6a8a88c1a5aff0ccc8b913b5cf8a2265",
+      "dimensions": "680 × 680",
+      "productionApproved": true,
+      "permissionEvidence": "BM owner confirmed permission for Advanced official product photos and logo for website marketing."
+    },
+    {
+      "path": "/images/advanced/touchcontrol.webp",
+      "model": "TouchControl",
+      "source": "https://www.advancedco.com/wp-content/uploads/Touch-10-touch-screen-terminal-without-bezel-dark-logo-face-800-x-800.jpg",
+      "originalSha256": "93327242d006f4741453aea29556f0e101699095afd4d3d443287f2d532ed695",
+      "localSha256": "d378c8c83ac6abe53f231148e4a7e386b54eca8d96626712d5adc45ed4ced617",
+      "dimensions": "680 × 680",
+      "productionApproved": true,
+      "permissionEvidence": "BM owner confirmed permission for Advanced official product photos and logo for website marketing."
+    },
+    {
+      "path": "/images/advanced/exgo.webp",
+      "model": "ExGo",
+      "source": "https://www.advancedco.com/wp-content/uploads/ExGo-Face-Mar-26.jpg",
+      "originalSha256": "e432254061af374e08e3b17da809076c4a94e8f4e2fedb8a831c8651e5926576",
+      "localSha256": "b84b742802bce572a640c090ee147541b403ddcdd863f4761b9d14dfce619865",
+      "dimensions": "680 × 680",
+      "productionApproved": true,
+      "permissionEvidence": "BM owner confirmed permission for Advanced official product photos and logo for website marketing."
+    },
+    {
+      "path": "/images/advanced/advanced-logo.webp",
+      "model": "Advanced official wordmark",
+      "source": "https://www.advancedco.com/wp-content/uploads/Theme/logo-gray_3d42a3d2.svg",
+      "originalSha256": "ab176a183cc3966eb8130cbc47d5892fbdb635aa7b84f9b0415a4f4d65e547ab",
+      "localSha256": "b8a41cbf9fee95c8225613b440a1e413611ec78e81f63b986cfaed78d75382de",
+      "dimensions": "320 × 66",
+      "productionApproved": true,
+      "permissionEvidence": "BM owner confirmed permission for Advanced official product photos and logo for website marketing."
+    }
+  ]
+}
