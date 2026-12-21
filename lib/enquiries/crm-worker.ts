@@ -64,15 +64,25 @@ export async function processNextWebsiteEnquiry() {
   const location = salesRouting(candidate.location).region;
   const text = `${candidate.reference} | ${category}${location ? " | " + location : ""}\n${crmLeadLink(outcome.leadId)}`;
   let smsState = "UNCERTAIN";
+  let failureCode: string | null = "SMS_PROVIDER_UNCERTAIN";
   try {
     const response = await sendSms(recipient, text);
-    const messages = (response.data as { SMSMessageData?: { Recipients?: { statusCode?: number }[] } })?.SMSMessageData?.Recipients;
-    if (messages?.length === 1) smsState = messages[0].statusCode === 101 ? "ACCEPTED" : "FAILED";
+    const messages = (response.data as { SMSMessageData?: { Recipients?: { statusCode?: unknown }[] } })?.SMSMessageData?.Recipients;
+    const status = Array.isArray(messages) && messages.length === 1 ? messages[0]?.statusCode : undefined;
+    const code = typeof status === "number" || typeof status === "string" ? String(status) : "";
+    // Africa's Talking accepts 100 (processed), 101 (sent) and 102 (queued). Handset delivery is separate.
+    if (["100", "101", "102"].includes(code)) {
+      smsState = "ACCEPTED";
+      failureCode = null;
+    } else if (/^[45]\d{2}$/.test(code)) {
+      smsState = "FAILED";
+      failureCode = `SMS_PROVIDER_${code}`;
+    }
   } catch {
     // The provider request may have reached the gateway. Keep the uncertainty visible.
   }
   await prisma.websiteEnquirySync.updateMany({
-    where: { recordId: candidate.recordId, smsState: "SENDING" }, data: { smsState },
+    where: { recordId: candidate.recordId, smsState: "SENDING" }, data: { smsState, failureCode },
   });
   return "synced";
 }
