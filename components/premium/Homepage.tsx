@@ -771,7 +771,7 @@ export default function Homepage({ lang }: { lang: Language }) {
             {sw ? "Huduma zote" : "All services"} ↗
           </a>
         </section>
-        {contentSource()==="payload" ? <CompanyCredentials lang={lang} /> : <section
+        {contentSource()==="payload" ? <CompanyCredentials lang={lang} stream /> : <section
           className="bm-credentials bm-wrap"
           aria-labelledby="bm-credentials-title"
         >
