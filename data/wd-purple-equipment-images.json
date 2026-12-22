@@ -7,9 +7,9 @@
       "originalSha256": "75f236bb9b27553482c15fd2165750cbc028f1f731669a42b21a58c66b53d700",
       "localSha256": "75f236bb9b27553482c15fd2165750cbc028f1f731669a42b21a58c66b53d700",
       "dimensions": "960 × 960",
-      "imageTreatment": "Unmodified WebP supplied for local review, no seller or regional SKU assumed.",
-      "productionApproved": false,
-      "permissionEvidence": ""
+      "imageTreatment": "Original owner-supplied WebP, unchanged. Shown only in the 2 TB sample views.",
+      "productionApproved": true,
+      "permissionEvidence": "BM owner confirmed use of the three supplied images and additional WD imagery for sales and marketing on 22 December 2026."
     },
     {
       "path": "/images/wd-purple/label.webp",
@@ -18,9 +18,9 @@
       "originalSha256": "b27709cbecb7f9dbb8ae749fdf608159d9e6d73e1e9df621a206260f9e3cca5c",
       "localSha256": "b27709cbecb7f9dbb8ae749fdf608159d9e6d73e1e9df621a206260f9e3cca5c",
       "dimensions": "960 × 960",
-      "imageTreatment": "Unmodified WebP supplied for local review, no seller or regional SKU assumed.",
-      "productionApproved": false,
-      "permissionEvidence": ""
+      "imageTreatment": "Original owner-supplied WebP, unchanged. Shown only in the 2 TB sample views.",
+      "productionApproved": true,
+      "permissionEvidence": "BM owner confirmed use of the three supplied images and additional WD imagery for sales and marketing on 22 December 2026."
     },
     {
       "path": "/images/wd-purple/sata.webp",
@@ -29,9 +29,119 @@
       "originalSha256": "e1f988946668f9aab3d810ab7b088af16125f69dc67b28e2deb244092f64131b",
       "localSha256": "e1f988946668f9aab3d810ab7b088af16125f69dc67b28e2deb244092f64131b",
       "dimensions": "960 × 960",
-      "imageTreatment": "Unmodified WebP supplied for local review, no seller or regional SKU assumed.",
-      "productionApproved": false,
-      "permissionEvidence": ""
+      "imageTreatment": "Original owner-supplied WebP, unchanged. Shown only in the 2 TB sample views.",
+      "productionApproved": true,
+      "permissionEvidence": "BM owner confirmed use of the three supplied images and additional WD imagery for sales and marketing on 22 December 2026."
+    },
+    {
+      "path": "/images/wd-purple/500.webp",
+      "model": "WD Purple WD05PURX 500 GB",
+      "source": "https://m.media-amazon.com/images/I/91oNl63oXbL._UF894%2C1000_QL80_.jpg",
+      "originalSha256": "25fc043a8b5df4453d250a3ccbce93b30b674168d9bb98ce07a07880cb41fa92",
+      "localSha256": "d2ced335e379e6fb2d25fe473733cee8304671d1404c965c447ef459cfd7b3a4",
+      "dimensions": "960 × 960",
+      "imageTreatment": "Proportional WebP conversion. No label alterations.",
+      "productionApproved": true,
+      "permissionEvidence": "BM owner confirmed use of the three supplied images and additional WD imagery for sales and marketing on 22 December 2026."
+    },
+    {
+      "path": "/images/wd-purple/1000.webp",
+      "model": "WD Purple 1 TB",
+      "source": "https://www.westerndigital.com/content/dam/store/en-us/assets/products/internal-storage/wd-purple-sata-hdd/gallery/wd-purple-surveillance-hard-drive-1tb.png",
+      "originalSha256": "4700382b30d7ccc95ee3763a5c6fd3a052a0dc62ff2eb04d8f41ac45e3cebf35",
+      "localSha256": "3b593339cc84bce92ebff8bd08f1398a8c60fead98ce5399fcc93d9e76e2d5c1",
+      "dimensions": "960 × 960",
+      "imageTreatment": "Proportional WebP conversion. No label alterations.",
+      "productionApproved": true,
+      "permissionEvidence": "BM owner confirmed use of the three supplied images and additional WD imagery for sales and marketing on 22 December 2026."
+    },
+    {
+      "path": "/images/wd-purple/2000.webp",
+      "model": "WD Purple 2 TB",
+      "source": "https://www.westerndigital.com/content/dam/store/en-us/assets/products/internal-storage/wd-purple-sata-hdd/gallery/wd-purple-surveillance-hard-drive-2tb.png",
+      "originalSha256": "77b31f954c97a9cd62c0d9d44a6e107ea24cd68238bb5b1e0981d150b090e678",
+      "localSha256": "23dde18f9f5574f1e7d82a09d04b3be8eb96fdb0ccd0d237bca279ad7b5f87c9",
+      "dimensions": "960 × 960",
+      "imageTreatment": "Proportional WebP conversion. No label alterations.",
+      "productionApproved": true,
+      "permissionEvidence": "BM owner confirmed use of the three supplied images and additional WD imagery for sales and marketing on 22 December 2026."
+    },
+    {
+      "path": "/images/wd-purple/4000.webp",
+      "model": "WD Purple 4 TB",
+      "source": "https://www.westerndigital.com/content/dam/store/en-us/assets/products/internal-storage/wd-purple-sata-hdd/gallery/wd-purple-surveillance-hard-drive-4tb.png",
+      "originalSha256": "816af892e6a33260b185ee3cee1e5bb135e603becd7d05b09f26e53c0c92f097",
+      "localSha256": "53bb7c30b7c926fb9110997cdafa82bc592649d486a83d949b161ac888d1a16d",
+      "dimensions": "960 × 960",
+      "imageTreatment": "Proportional WebP conversion. No label alterations.",
+      "productionApproved": true,
+      "permissionEvidence": "BM owner confirmed use of the three supplied images and additional WD imagery for sales and marketing on 22 December 2026."
+    },
+    {
+      "path": "/images/wd-purple/6000.webp",
+      "model": "WD Purple 6 TB",
+      "source": "https://www.westerndigital.com/content/dam/store/en-us/assets/products/internal-storage/wd-purple-sata-hdd/gallery/wd-purple-surveillance-hard-drive-6tb.png",
+      "originalSha256": "8648a00856f1e5716a0da350ebf37e22965677795fd509bc5c8c683d8633ff73",
+      "localSha256": "5a4eaebd11370ba32331425a270425c39731ae156c676ca2ff070c8e7309d9a3",
+      "dimensions": "960 × 960",
+      "imageTreatment": "Proportional WebP conversion. No label alterations.",
+      "productionApproved": true,
+      "permissionEvidence": "BM owner confirmed use of the three supplied images and additional WD imagery for sales and marketing on 22 December 2026."
+    },
+    {
+      "path": "/images/wd-purple/8000.webp",
+      "model": "WD Purple 8 TB",
+      "source": "https://www.westerndigital.com/content/dam/store/en-us/assets/products/internal-storage/wd-purple-sata-hdd/gallery/wd-purple-surveillance-hard-drive-8tb.png",
+      "originalSha256": "e87e755749a5f71ffbc8ffd22b1193a9133c52994f522fc24da4124a9c7d4942",
+      "localSha256": "5c843fae546f271aaf227283bc6b89715d55d174f1fdf6ca4ab24be6c45e2f12",
+      "dimensions": "960 × 960",
+      "imageTreatment": "Proportional WebP conversion. No label alterations.",
+      "productionApproved": true,
+      "permissionEvidence": "BM owner confirmed use of the three supplied images and additional WD imagery for sales and marketing on 22 December 2026."
+    },
+    {
+      "path": "/images/wd-purple/10000.webp",
+      "model": "WD Purple Pro 10 TB",
+      "source": "https://www.westerndigital.com/content/dam/store/en-us/assets/products/internal-storage/wd-purple-pro-sata-hdd/gallery/wd-purple-pro-sata-hdd-10tb-angle.png",
+      "originalSha256": "b01b82744f978669af4af98f84e7f60d4fb47d39366503461737e7958773db9f",
+      "localSha256": "f59ce44ed9390e306b4910b708807fcec8bea2a05214512edfdff0174ddb7bb0",
+      "dimensions": "960 × 960",
+      "imageTreatment": "Proportional WebP conversion. No label alterations.",
+      "productionApproved": true,
+      "permissionEvidence": "BM owner confirmed use of the three supplied images and additional WD imagery for sales and marketing on 22 December 2026."
+    },
+    {
+      "path": "/images/wd-purple/12000.webp",
+      "model": "WD Purple Pro 12 TB",
+      "source": "https://www.westerndigital.com/content/dam/store/en-us/assets/products/internal-storage/wd-purple-pro-sata-hdd/gallery/wd-purple-pro-sata-hdd-12tb-angle.png",
+      "originalSha256": "52ed52595c0e5f2dc477a28afd8f110ff2ec9a2880c7e0ac1f5934c14498d523",
+      "localSha256": "63165939acd1694c4012b1c6f2bb216f955cf4a69e29e224b4b251867da3d6c9",
+      "dimensions": "960 × 960",
+      "imageTreatment": "Proportional WebP conversion. No label alterations.",
+      "productionApproved": true,
+      "permissionEvidence": "BM owner confirmed use of the three supplied images and additional WD imagery for sales and marketing on 22 December 2026."
+    },
+    {
+      "path": "/images/wd-purple/20000.webp",
+      "model": "WD Purple Pro PR20 20 TB, technical illustration",
+      "source": "https://documents.westerndigital.com/content/dam/doc-library/en_us/assets/public/western-digital/product/internal-drives/wd-purple-pro-hdd/technical-ref-manual-wd-purple-pro-hdd-20tb.pdf#page=3",
+      "originalSha256": "063967cc2d58bb55762729d6130ab7daa52c3a7549f53d17ad2f044b011fb216",
+      "localSha256": "67b726bab9f3f69f2fda20a791140a0e6496ed35415109eb51ef8496b2127f2c",
+      "dimensions": "960 × 960",
+      "imageTreatment": "Manufacturer illustration extracted from page 3, PR20 technical reference manual. Proportional WebP conversion. No label alterations.",
+      "productionApproved": true,
+      "permissionEvidence": "BM owner confirmed use of the three supplied images and additional WD imagery for sales and marketing on 22 December 2026."
+    },
+    {
+      "path": "/images/wd-purple/22000.webp",
+      "model": "WD Purple Pro 22 TB",
+      "source": "https://www.westerndigital.com/content/dam/store/en-us/assets/products/internal-storage/wd-purple-pro-sata-hdd/gallery/wd-purple-pro-sata-hdd-22tb-angle.png",
+      "originalSha256": "0665df8f59679417325cc3592f06a338da6be353a26873e7427f68a8d03ce533",
+      "localSha256": "f23a65590c58b7104207c60658b92c140bffb05187b06e1520b5fafdf8e6c57b",
+      "dimensions": "960 × 960",
+      "imageTreatment": "Proportional WebP conversion. No label alterations.",
+      "productionApproved": true,
+      "permissionEvidence": "BM owner confirmed use of the three supplied images and additional WD imagery for sales and marketing on 22 December 2026."
     }
   ]
 }

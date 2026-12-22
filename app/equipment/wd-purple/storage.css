@@ -54,14 +54,16 @@
   position: absolute; inset: 5% 5% auto; width: 90%; height: auto;
   mix-blend-mode: multiply; visibility: hidden; opacity: 0; transition: opacity .28s;
 }
-.wd-page .wd-views input:checked ~ img { visibility: visible; opacity: 1; }
+.wd-page .wd-views.wd-single img, .wd-page .wd-views input:checked ~ img { visibility: visible; opacity: 1; }
 .wd-page :is(.wd-views,.wd-sizes) label { margin: 0; font: bold .88rem/1.2 Arial,sans-serif; cursor: pointer; display: block; }
 .wd-page :is(.wd-views,.wd-sizes) label span {
   display: flex; align-items: center; justify-content: center; color: var(--wd-ink);
   min-height: 46px; border: 1px solid #afb8ae; background: #fffdf6;
   transition: background-color .18s, color .18s;
 }
-.wd-page .wd-views label span { padding: 0 16px; }
+.wd-page .wd-views label span { padding: 0 clamp(6px, .93vw, 14px); }
+.wd-single > span { display: flex; gap: 12px; align-items: center; min-height: 46px; font: bold .92rem/1.25 Arial,sans-serif; }
+.wd-single strong { color: #61427d; font: 400 1.6rem/1 Georgia,serif; }
 .wd-page label:hover input + span { background: #e0e7df; }
 .wd-page label input:checked + span { background: var(--wd-ink); color: white; border-color: var(--wd-ink); }
 .wd-page label input:focus-visible + span { outline: 3px solid #147b8d; outline-offset: 2px; }
@@ -105,7 +107,7 @@
   .wd-page .wd-choose { column-gap: 4%; grid-template-columns: minmax(0,.82fr) minmax(0,1.18fr); }
   .wd-page .wd-hero p:not(.wd-kicker) { max-width: 49%; }
   .wd-hero picture::after { background: linear-gradient(90deg,#102622,#102622df 29%,transparent 60%); }
-  .wd-page .wd-views label span { padding: 0 9px; }
+  .wd-page .wd-views label span { padding: 0 5px; }
   .wd-page .wd-views { gap: 6px; }
   .wd-page .wd-views label { font-size: .76rem; }
   .wd-page .wd-actions { gap: 8px 15px; }
@@ -125,8 +127,10 @@
   .wd-page .wd-choose,.wd-page :is(.wd-service,.wd-end) .wd-wrap { display: flex; flex-direction: column; gap: 28px; align-items: stretch; padding: 44px 0; }
   .wd-page .wd-intro p:not(.wd-kicker) { margin: 12px 0 0; }
   .wd-page .wd-gallery { display: flex; flex-direction: column; align-self: stretch; }
-  .wd-page .wd-views { padding: 14px; align-items: flex-end; justify-content: flex-start; gap: 6px; flex-direction: column; min-height: clamp(186px,55vw,275px); }
+  .wd-page .wd-views { padding: 14px; align-items: flex-end; justify-content: flex-start; gap: 6px; flex-direction: column; min-height: clamp(230px,55vw,275px); }
   .wd-page .wd-views label { width: 37%; }
+  .wd-page .wd-single { justify-content: center; }
+  .wd-single > span { flex-direction: column; align-items: flex-start; width: 37%; }
   .wd-page .wd-views img { height: 88%; width: 54%; object-fit: contain; inset: 6% auto auto 2%; }
   .wd-page .wd-sizes { gap: 6px; }
   .wd-page .wd-sizes label { font-size: clamp(.71rem,3.2vw,.9rem); }
@@ -140,6 +144,7 @@
 }
 /* In a script-free browser the GET form is the source of the quotation links. */
 @media (scripting: none) {
+  .wd-choose:has(.wd-planner input[checked]:not(:checked)) .wd-gallery > :is(.wd-views,fieldset,figcaption) { visibility: hidden; }
   .wd-planner:has(input[checked]:not(:checked)) :is(.wd-match,.wd-reading,.wd-actions),
   .wd-planner:has(option[selected]:not(:checked)) .wd-reading { display: none; }
 }

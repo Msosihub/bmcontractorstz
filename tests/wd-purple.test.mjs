@@ -85,16 +85,31 @@ test("an explicitly withdrawn CCTV record hides both the storage page and journa
   assert.equal(nav.isVisible(destination, new Set(["cctv"])), false);
 });
 
-test("all three photographs remain identical to the supplied files", async () => {
+test("each capacity has a distinct approved image and the three supplied images are intact", async () => {
   const { assets } = JSON.parse(
     await readFile("data/wd-purple-equipment-images.json", "utf8"),
   );
-  assert.equal(new Set(assets.map((a) => a.path)).size, 3);
+  assert.equal(new Set(assets.map((a) => a.path)).size, drives.length + 3);
+  assert.equal(
+    new Set(assets.map((a) => a.localSha256)).size,
+    drives.length + 3,
+  );
+  for (const d of drives) {
+    const photo = assets.find(
+      (a) => a.path === "/images/wd-purple/" + d.gb + ".webp",
+    );
+    assert.ok(photo?.model.includes(sizeLabel(d.gb)));
+    assert.ok(photo.model.startsWith(d.family));
+    if (d.gb === 20000) assert.match(photo.model, /PR20.*illustration/);
+  }
   for (const asset of assets) {
     const hash = createHash("sha256")
       .update(await readFile("public" + asset.path))
       .digest("hex");
-    assert.equal(hash, asset.originalSha256);
+    if (asset.source.startsWith("Owner attachment"))
+      assert.equal(hash, asset.originalSha256);
+    assert.equal(asset.productionApproved, true);
+    assert.ok(asset.permissionEvidence);
     assert.equal(hash, asset.localSha256);
   }
 });

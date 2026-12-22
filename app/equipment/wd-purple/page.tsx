@@ -44,89 +44,6 @@ export async function generateMetadata({ searchParams }: Props) {
   };
 }
 
-function Gallery({ sw }: { sw: boolean }) {
-  const photos = [
-    [
-      "side",
-      sw ? "Pembeni" : "Angle",
-      sw
-        ? "Diski ya WD Purple ya TB 2 ikionekana kwa pembeni"
-        : "Angled view of the 2 TB WD Purple sample",
-    ],
-    [
-      "label",
-      sw ? "Lebo" : "Label",
-      sw
-        ? "Lebo ya diski ya TB 2 yenye masharti ya soko la China"
-        : "2 TB sample label with China-only sale and warranty terms",
-    ],
-    [
-      "sata",
-      sw ? "Viunganishi" : "Connectors",
-      sw
-        ? "Sehemu ya chini ya diski ikionyesha viunganishi vya SATA"
-        : "Underside showing the SATA power and data connectors",
-    ],
-  ];
-  return (
-    <figure className="wd-gallery">
-      <fieldset>
-        <legend className="wd-sr">
-          {sw ? "Chagua picha ya diski" : "Choose a drive view"}
-        </legend>
-        <div className="wd-views">
-          {photos.map(([key, title, alt], i) => (
-            <label key={key}>
-              <input
-                type="radio"
-                name="view"
-                defaultChecked={i === 0}
-                aria-label={title}
-              />
-              <span>{title}</span>
-              <Image
-                src={"/images/wd-purple/" + key + ".webp"}
-                alt={alt}
-                width={960}
-                height={960}
-                unoptimized
-                loading="lazy"
-              />
-            </label>
-          ))}
-        </div>
-      </fieldset>
-      <figcaption>
-        {sw
-          ? "Picha ya mfano wa TB 2 kwa soko la China pekee. Modeli na dhamana kwenye lebo hii hazihusu diski zote tunazouza Tanzania."
-          : "2 TB sample for the Chinese market. Its label and China-only warranty do not describe the drive quoted for Tanzania."}
-      </figcaption>
-      <details>
-        <summary>
-          {sw ? "WD Purple au WD Purple Pro?" : "WD Purple or WD Purple Pro?"}
-        </summary>
-        <p>
-          {sw
-            ? "WD Purple inafaa kwa DVR na NVR za kawaida. Kwa mifumo yenye kamera nyingi au uchambuzi wa video, tunakagua kama WD Purple Pro inafaa. Usichague kwa ukubwa wa diski pekee."
-            : "WD Purple is designed for everyday DVR and NVR recording. For heavier workloads or video analytics, we check whether your recorder supports WD Purple Pro. Capacity alone cannot establish compatibility."}
-        </p>
-      </details>
-      <details>
-        <summary>
-          {sw
-            ? "Umeona diski Amazon au eBay?"
-            : "Comparing a drive on Amazon or eBay?"}
-        </summary>
-        <p>
-          {sw
-            ? "Angalia namba ya modeli, nchi ambako dhamana inatumika na kama diski ni mpya, imetumika au imekarabatiwa. Tuma namba ya modeli tukusaidie kuilinganisha na kinasa video chako."
-            : "Check the model number, warranty region and whether the disk is new, used or refurbished. Send us the model number to compare it with your recorder before ordering."}
-        </p>
-      </details>
-    </figure>
-  );
-}
-
 export default async function StoragePage({ searchParams }: Props) {
   if (!(await getPublicService("cctv"))) notFound();
   const params = await searchParams;
@@ -245,14 +162,38 @@ export default async function StoragePage({ searchParams }: Props) {
                 : "Choose a drive size, camera count and average bitrate to estimate how many days of continuous video one disk could hold."}
             </p>
           </div>
-          <Gallery sw={sw} />
           <DrivePlanner
             key={[lang, initial.drive.gb, initial.cameras, initial.mbps].join(
               "-",
             )}
             lang={lang}
             initial={initial}
-          />
+          >
+            <details>
+              <summary>
+                {sw
+                  ? "WD Purple au WD Purple Pro?"
+                  : "WD Purple or WD Purple Pro?"}
+              </summary>
+              <p>
+                {sw
+                  ? "WD Purple inafaa kwa DVR na NVR za kawaida. Kwa mifumo yenye kamera nyingi au uchambuzi wa video, tunakagua kama WD Purple Pro inafaa. Usichague kwa ukubwa wa diski pekee."
+                  : "WD Purple is designed for everyday DVR and NVR recording. For heavier workloads or video analytics, we check whether your recorder supports WD Purple Pro. Capacity alone cannot establish compatibility."}
+              </p>
+            </details>
+            <details>
+              <summary>
+                {sw
+                  ? "Umeona diski Amazon au eBay?"
+                  : "Comparing a drive on Amazon or eBay?"}
+              </summary>
+              <p>
+                {sw
+                  ? "Angalia namba ya modeli, nchi ambako dhamana inatumika na kama diski ni mpya, imetumika au imekarabatiwa. Tuma namba ya modeli tukusaidie kuilinganisha na kinasa video chako."
+                  : "Check the model number, warranty region and whether the disk is new, used or refurbished. Send us the model number to compare it with your recorder before ordering."}
+              </p>
+            </details>
+          </DrivePlanner>
         </section>
         <section className="wd-service">
           <div className="wd-wrap">
