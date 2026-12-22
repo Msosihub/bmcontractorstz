@@ -1,4 +1,5 @@
 import { navigationHref } from "@/lib/navigation/href";
+import { storagePath } from "@/lib/wd-purple";
 import { MaintenanceReference } from "@/components/premium/MaintenanceReference";
 import { SchoolSolutionsLink } from "@/components/premium/SchoolSolutionsLink";
 import Image from "next/image";
@@ -202,6 +203,9 @@ export function CctvCommercialPage({
           </div>
         </section>
         <section className="cctv-section cctv-equipment-compact" id="equipment">
+          <a className="cctv-text-action" href={navigationHref(storagePath, lang)}>
+            {sw ? "Diski za WD Purple na muda wa kuhifadhi video za CCTV" : "WD Purple hard drives & CCTV recording time"} ↗
+          </a>
           <details className="cctv-brand-details">
             <summary>
               {sw

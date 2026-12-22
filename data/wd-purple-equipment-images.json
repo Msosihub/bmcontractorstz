@@ -1,0 +1,150 @@
+{
+  "assets": [
+    {
+      "path": "/images/wd-purple/label.webp",
+      "model": "WD Purple 2 TB · WD20EJRX, front, China-only warranty label",
+      "source": "Owner attachment s-l960.webp",
+      "originalSha256": "b27709cbecb7f9dbb8ae749fdf608159d9e6d73e1e9df621a206260f9e3cca5c",
+      "localSha256": "b27709cbecb7f9dbb8ae749fdf608159d9e6d73e1e9df621a206260f9e3cca5c",
+      "dimensions": "960 × 960",
+      "imageTreatment": "Original owner-supplied WebP, unchanged. Shown only in the 2 TB sample views.",
+      "productionApproved": true,
+      "permissionEvidence": "BM owner confirmed use of the three supplied images and additional WD imagery for sales and marketing on 22 December 2026."
+    },
+    {
+      "path": "/images/wd-purple/sata.webp",
+      "model": "Underside of a SATA hard disk, model and capacity not visible",
+      "source": "Owner attachment s-l960 (5).webp",
+      "originalSha256": "e1f988946668f9aab3d810ab7b088af16125f69dc67b28e2deb244092f64131b",
+      "localSha256": "e1f988946668f9aab3d810ab7b088af16125f69dc67b28e2deb244092f64131b",
+      "dimensions": "960 × 960",
+      "imageTreatment": "Original owner-supplied WebP, unchanged. Shown only in the 2 TB sample views.",
+      "productionApproved": true,
+      "permissionEvidence": "BM owner confirmed use of the three supplied images and additional WD imagery for sales and marketing on 22 December 2026."
+    },
+    {
+      "path": "/images/wd-purple/500.webp",
+      "model": "WD Purple WD05PURX 500 GB",
+      "source": "https://m.media-amazon.com/images/I/91oNl63oXbL._UF894%2C1000_QL80_.jpg",
+      "originalSha256": "25fc043a8b5df4453d250a3ccbce93b30b674168d9bb98ce07a07880cb41fa92",
+      "localSha256": "d2ced335e379e6fb2d25fe473733cee8304671d1404c965c447ef459cfd7b3a4",
+      "dimensions": "960 × 960",
+      "imageTreatment": "Proportional WebP conversion. No label alterations.",
+      "productionApproved": true,
+      "permissionEvidence": "BM owner confirmed use of the three supplied images and additional WD imagery for sales and marketing on 22 December 2026."
+    },
+    {
+      "path": "/images/wd-purple/1000.webp",
+      "model": "WD Purple 1 TB · WD11PURZ",
+      "source": "https://c1.neweggimages.com/productimage/nb640/BRESD2312240P52DC5F.jpg",
+      "originalSha256": "551e0101edd28d74b6af5e85fafb742aa4fab5ece257c6e0047fc53b2eede3d8",
+      "localSha256": "2c750074bc7b2b1d344def9ac3f3a3b9fa88cc471ec0a4d73ae5e26566856ac0",
+      "dimensions": "960 × 960",
+      "imageTreatment": "Proportional WebP on white. Printed capacity and model checked. No label alterations.",
+      "productionApproved": true,
+      "permissionEvidence": "BM owner confirmed use of the three supplied images and additional WD imagery for sales and marketing on 22 December 2026.",
+      "sourcePage": "https://www.newegg.com/p/3C6-00B2-00196",
+      "reviewedAt": "2026-12-22"
+    },
+    {
+      "path": "/images/wd-purple/2000.webp",
+      "model": "WD Purple 2 TB · WD20EJRX, angled, China-market example",
+      "source": "Owner attachment s-l960 (4).webp",
+      "originalSha256": "75f236bb9b27553482c15fd2165750cbc028f1f731669a42b21a58c66b53d700",
+      "localSha256": "75f236bb9b27553482c15fd2165750cbc028f1f731669a42b21a58c66b53d700",
+      "dimensions": "960 × 960",
+      "imageTreatment": "Original owner-supplied WebP, unchanged. Shown only in the 2 TB sample views.",
+      "productionApproved": true,
+      "permissionEvidence": "BM owner confirmed use of the three supplied images and additional WD imagery for sales and marketing on 22 December 2026."
+    },
+    {
+      "path": "/images/wd-purple/4000.webp",
+      "model": "WD Purple 4 TB · WD43PURZ",
+      "source": "https://cdn.idealo.com/folder/Product/202262/2/202262259/s2_produktbild_max/western-digital-purple-4tb-wd43purz.jpg",
+      "originalSha256": "44a17e99bb571e6fd42b8606f44e749a818520c7c786dd84d0a2704a1ccbbdbd",
+      "localSha256": "1511d9628a11364593817ea02a2eb986466a600e0cbc57a5e611a50d283c45a8",
+      "dimensions": "960 × 960",
+      "imageTreatment": "Proportional WebP on white. Printed capacity and model checked. No label alterations.",
+      "productionApproved": true,
+      "permissionEvidence": "BM owner confirmed use of the three supplied images and additional WD imagery for sales and marketing on 22 December 2026.",
+      "sourcePage": "https://www.idealo.at/preisvergleich/OffersOfProduct/202262259_-purple-4tb-wd43purz-western-digital.html",
+      "reviewedAt": "2026-12-22"
+    },
+    {
+      "path": "/images/wd-purple/6000.webp",
+      "model": "WD Purple 6 TB · WD64PURZ",
+      "source": "https://m.media-amazon.com/images/I/713UTtd%2BYcL._AC_SL1500_.jpg",
+      "originalSha256": "fb764a3a4dec472c476c6bacf452802e067b0ab264cc321d3fa436f8f01d4162",
+      "localSha256": "8d041985dac7064db2104fc7d8842a5ab453616c19fb9801881cbf2bcb1c13b2",
+      "dimensions": "960 × 960",
+      "imageTreatment": "Proportional WebP on white. Printed capacity and model checked. No label alterations.",
+      "productionApproved": true,
+      "permissionEvidence": "BM owner confirmed use of the three supplied images and additional WD imagery for sales and marketing on 22 December 2026.",
+      "sourcePage": "https://manuals.plus/asin/B0C4WTF5N2",
+      "reviewedAt": "2026-12-22"
+    },
+    {
+      "path": "/images/wd-purple/8000.webp",
+      "model": "WD Purple 8 TB · WD85PURZ",
+      "source": "https://www.abshop.in.th/web/image/product.image/17600/image_1024/WD85PURZ.webp?unique=8f86d6f",
+      "originalSha256": "d43fb64969eb689a2b1c2fad1bca010d682ec769854cde96f977e417f924636a",
+      "localSha256": "05f90589f297e6aba3b4d863cc5b1b91f844991411c3c6eb6ec3ac7aaf5fd7ef",
+      "dimensions": "960 × 960",
+      "imageTreatment": "Proportional WebP on white. Printed capacity and model checked. No label alterations.",
+      "productionApproved": true,
+      "permissionEvidence": "BM owner confirmed use of the three supplied images and additional WD imagery for sales and marketing on 22 December 2026.",
+      "sourcePage": "https://www.abshop.in.th/shop/wd-purple-8tb-wd85purz-cctv-15989",
+      "reviewedAt": "2026-12-22"
+    },
+    {
+      "path": "/images/wd-purple/10000.webp",
+      "model": "WD Purple Pro 10 TB · WD102PURP",
+      "source": "https://c1.neweggimages.com/productimage/nb1280/BXG6D24123003YFX9FA.jpg",
+      "originalSha256": "1f9941a7e08367b9018b14493c32af3a9efb4db9717830d7a692adeb9e58cb0d",
+      "localSha256": "5c15eb180554ee2de457392496fe640976c0c4faf1f9c7eb5a99c80e565f359c",
+      "dimensions": "960 × 960",
+      "imageTreatment": "Proportional WebP on white. Printed capacity and model checked. No label alterations.",
+      "productionApproved": true,
+      "permissionEvidence": "BM owner confirmed use of the three supplied images and additional WD imagery for sales and marketing on 22 December 2026.",
+      "sourcePage": "https://www.newegg.com/p/3C6-00B2-003H6",
+      "reviewedAt": "2026-12-22"
+    },
+    {
+      "path": "/images/wd-purple/12000.webp",
+      "model": "WD Purple Pro 12 TB · WD122PURP",
+      "source": "https://cdn.panacompu.com/cdn-img/pv/wd-purple-pro-internal-hard-drive-wd122purp-back-view.jpg",
+      "originalSha256": "47476056f517ea354f1f0de27a053c5831f377faed5291a67f716b7681253d54",
+      "localSha256": "6bba1253e97bd5bb2fa7228199ad2488f1d26f8780c27005765719a95a72fe02",
+      "dimensions": "960 × 960",
+      "imageTreatment": "Proportional WebP on white. Printed capacity and model checked. No label alterations.",
+      "productionApproved": true,
+      "permissionEvidence": "BM owner confirmed use of the three supplied images and additional WD imagery for sales and marketing on 22 December 2026.",
+      "sourcePage": "https://www.panacompu.com/peru/es/informacion-producto/western-digital-purple-pro-smart-video-hard-drive-disco-duro-interno-12tb-7200-rpm-35-sata",
+      "reviewedAt": "2026-12-22"
+    },
+    {
+      "path": "/images/wd-purple/20000.webp",
+      "model": "WD Purple Pro PR20 20 TB, technical illustration",
+      "source": "https://documents.westerndigital.com/content/dam/doc-library/en_us/assets/public/western-digital/product/internal-drives/wd-purple-pro-hdd/technical-ref-manual-wd-purple-pro-hdd-20tb.pdf#page=3",
+      "originalSha256": "063967cc2d58bb55762729d6130ab7daa52c3a7549f53d17ad2f044b011fb216",
+      "localSha256": "67b726bab9f3f69f2fda20a791140a0e6496ed35415109eb51ef8496b2127f2c",
+      "dimensions": "960 × 960",
+      "imageTreatment": "Manufacturer illustration extracted from page 3, PR20 technical reference manual. Proportional WebP conversion. No label alterations.",
+      "productionApproved": true,
+      "permissionEvidence": "BM owner confirmed use of the three supplied images and additional WD imagery for sales and marketing on 22 December 2026."
+    },
+    {
+      "path": "/images/wd-purple/22000.webp",
+      "model": "WD Purple Pro 22 TB · WD221PURP",
+      "source": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/d27788b3-22e9-43c6-985b-ef2629abc90d.jpg%3BmaxHeight%3D1920%3BmaxWidth%3D900?format=webp",
+      "originalSha256": "01681838106e2df7a1e767211cdcc209cee0947d77ec95ea37ba1d54669dfdbe",
+      "localSha256": "b657321c6537779837ae3f029d2dc2913740e73800e6ce858c0102504e8c92c3",
+      "dimensions": "960 × 960",
+      "imageTreatment": "Proportional WebP on white. Printed capacity and model checked. No label alterations.",
+      "productionApproved": true,
+      "permissionEvidence": "BM owner confirmed use of the three supplied images and additional WD imagery for sales and marketing on 22 December 2026.",
+      "sourcePage": "https://www.bestbuy.com/product/western-digital-wd-purple-pro-wd221purp-22-tb-hard-drive-3-5-internal-sata-sata-600-conventional-magnetic-recording-cmr/JXTHCC7XHG",
+      "reviewedAt": "2026-12-22"
+    }
+  ]
+}

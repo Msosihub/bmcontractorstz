@@ -3,6 +3,16 @@ import type { Destination, NavGroup } from "./types";
 /** Navigation relationships only. Database publication remains authoritative. */
 const routeDestinations: Omit<Destination,"relatedServices">[] = [
   {
+    id: "wd-purple",
+    title: { en: "WD Purple CCTV hard drives", sw: "Diski za CCTV za WD Purple" },
+    href: "/equipment/wd-purple",
+    parentId: "equipment",
+    status: "published",
+    serviceSlugs: ["cctv"],
+    equipmentCategories: ["cctv"],
+    visibility: "public",
+  },
+  {
     id: "advanced-fire",
     title: { en: "Advanced fire systems", sw: "Mifumo ya moto ya Advanced" },
     href: "/brands/advanced",

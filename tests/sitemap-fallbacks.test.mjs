@@ -25,3 +25,22 @@ test("Advanced hub, catalogue and model alternates follow Fire Safety publicatio
   assert(!withdrawn.some(({ url }) => paths.some((path) => url.startsWith(root + path))));
   rows = [];
 });
+
+test("CCTV storage and its buying guide share the CCTV publication gate", async () => {
+  const root = "https://www.bmcontractorstz.com";
+  const paths = ["/equipment/wd-purple", "/blog/how-many-days-of-cctv-recording"];
+  rows = [];
+  const current = await sitemap();
+  for (const path of paths) {
+    const en = root + path, sw = en + "?lang=sw";
+    for (const url of [en, sw]) {
+      const entries = current.filter(x => x.url === url);
+      assert.equal(entries.length, 1);
+      assert.deepEqual(entries[0].alternates.languages, { en, sw, "x-default": en });
+    }
+  }
+  rows = [{type:"service",slug:"cctv",isPublished:false}];
+  const hidden = await sitemap();
+  assert(!hidden.some(({url}) => paths.some(path => url.startsWith(root+path))));
+  rows = [];
+});

@@ -47,7 +47,7 @@ export default async function Page({ searchParams }: Props) {
           className="bm-blog-list"
           aria-label={sw ? "Makala" : "Articles"}
         >
-          <GuideCards lang={lang} hiddenServices={unpublished.has("maintenance-support") ? ["maintenance-support"] : []} />
+          <GuideCards lang={lang} hiddenServices={["maintenance-support", "cctv"].filter((slug) => unpublished.has(slug))} />
         </section>
       </main>
       <Footer lang={lang} imageNotice={false} />

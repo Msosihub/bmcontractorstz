@@ -9,6 +9,7 @@ import premiumServices from "@/data/premium-services.json";
 import secondaryServices from "@/data/secondary-services.json";
 import { supportArticles } from "@/data/support";
 import { SITE_URL, publicPages, languageUrl } from "@/lib/seo";
+import { storagePath } from "@/lib/wd-purple";
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   if (isPreview()) return [];
   const [products, packages, articles, services] = await Promise.all([
@@ -81,6 +82,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   add("/catalogue/zkteco", true);
   for (const product of zktecoProducts)
     add("/catalogue/zkteco/" + product.slug, true);
+  const cctv = services.find((service) => service.slug === "cctv");
+  if (!cctv || cctv.isPublished) add(storagePath, true);
   const telephonyService = services.find((service) => service.slug === "telephone-systems");
   if (!telephonyService || telephonyService.isPublished) {
     const { telephonyProducts } = await import("@/lib/catalogue/telephony");
@@ -126,7 +129,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   add("/blog", true);
   for (const article of blogArticles) {
     const linkedService = services.find(service => service.slug === article.service);
-    if (["fire-alarm-systems", "air-conditioners", "maintenance-support"].includes(article.service) && linkedService && !linkedService.isPublished) continue;
+    if (["cctv", "fire-alarm-systems", "air-conditioners", "maintenance-support"].includes(article.service) && linkedService && !linkedService.isPublished) continue;
     add("/blog/" + article.slug, true);
   }
   const articleSlugs = new Set(articles.map((a) => a.slug));
