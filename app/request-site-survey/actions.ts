@@ -2,6 +2,7 @@
 import { reportPreviewDatabaseFailure } from "@/lib/database-diagnostics.mjs";
 import { setEnquiryReceipt } from "@/lib/enquiries/receipt";
 import { redirect } from "next/navigation";
+import { scheduleEnquiryDelivery } from "@/lib/enquiries/dispatch";
 import { notifyWebsiteEnquiry } from "@/lib/enquiries/office-alert";
 import {
   parseEnquiry,
@@ -18,6 +19,7 @@ export async function createSiteSurveyRequest(
   try {
     const input = parseEnquiry(form, "survey");
     const result = await persistEnquiry("survey", input);
+    if (result.isNew) scheduleEnquiryDelivery(result.id);
     await setEnquiryReceipt("survey", result.id);
     if (result.isNew)
       await notifyWebsiteEnquiry("survey", result.reference, input).catch(

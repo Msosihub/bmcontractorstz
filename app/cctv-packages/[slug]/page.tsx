@@ -1,3 +1,4 @@
+import { cache } from "react";
 import { navigationHref } from "@/lib/navigation/href";
 import { pageMetadata } from "@/lib/seo";
 import { PremiumArticle } from "@/components/premium/Article";
@@ -9,15 +10,19 @@ type PageProps = {
   params: Promise<{ slug: string }>;
   searchParams: Promise<{ lang?: string }>;
 };
+const publishedPackage = cache(async (slug: string) =>
+  prisma.cctvPackage.findFirst({
+    where: { slug, isPublished: true },
+  }),
+);
+
 export async function generateMetadata({
   params,
   searchParams,
 }: PageProps): Promise<Metadata> {
   const { slug } = await params;
   const lang = (await searchParams).lang === "sw" ? "sw" : "en";
-  const pkg = await prisma.cctvPackage.findFirst({
-    where: { slug, isPublished: true },
-  });
+  const pkg = await publishedPackage(slug);
   const title =
     (lang === "sw" ? pkg?.titleSw : pkg?.titleEn) ||
     pkg?.titleEn ||
@@ -40,9 +45,7 @@ export async function generateMetadata({
 export default async function Page({ params, searchParams }: PageProps) {
   const lang = (await searchParams).lang === "sw" ? "sw" : "en";
   const sw = lang === "sw";
-  const pkg = await prisma.cctvPackage.findFirst({
-    where: { slug: (await params).slug, isPublished: true },
-  });
+  const pkg = await publishedPackage((await params).slug);
   if (!pkg) notFound();
   const title = sw ? pkg.titleSw || pkg.titleEn : pkg.titleEn;
   const items = Array.isArray(pkg.includedItems)

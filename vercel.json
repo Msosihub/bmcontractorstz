@@ -10,6 +10,6 @@
     }
   ],
   "crons": [
-    { "path": "/api/internal/website-enquiries", "schedule": "* * * * *" }
+    { "path": "/api/internal/website-enquiries", "schedule": "0 5 * * *" }
   ]
 }

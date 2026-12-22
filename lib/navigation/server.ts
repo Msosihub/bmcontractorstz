@@ -1,13 +1,12 @@
 import { cache } from "react";
-import { prisma } from "@/lib/prisma";
+import { readWithdrawnSlugs } from "./publication";
 import { destinations } from "./registry";
 import { resolveNavigation } from "./resolve";
 import { isPublicationTransportFailure } from "./publication-failure";
 /** Publication errors never resurrect service links. Identity guards remain outside this boundary. */
 export const navigationSnapshot = cache(async () => {
   try {
-    const rows=await prisma.service.findMany({where:{isPublished:false},select:{slug:true}});
-    const unpublished=new Set(rows.map(r=>r.slug));
+    const unpublished = new Set(await readWithdrawnSlugs());
     return {unpublished,groups:resolveNavigation(unpublished),degraded:false};
   } catch(error) {
     if(!isPublicationTransportFailure(error))throw error;

@@ -31,7 +31,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
         contentSw: true,
       },
     }),
-    prisma.service.findMany(),
+    prisma.service.findMany({
+      select: {
+        slug: true, isPublished: true, updatedAt: true,
+        titleSw: true, descriptionSw: true, contentEn: true, contentSw: true,
+      },
+    }),
   ]);
   const entries: MetadataRoute.Sitemap = [];
   const add = (path: string, translated: boolean, updatedAt?: Date) => {
