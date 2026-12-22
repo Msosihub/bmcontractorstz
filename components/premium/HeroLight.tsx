@@ -9,48 +9,62 @@ export function HeroLight({ lang, variant = "default" }: { lang: "en" | "sw"; va
   const helpId = variant === "hospitality" ? "ht-hero-motion-help" : "bm-hero-motion-help";
   const ref = useRef<HTMLCanvasElement>(null);
   useEffect(() => {
-    if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    const canvas = ref.current;
+    if (!canvas) return;
+    const motion = matchMedia("(prefers-reduced-motion: reduce)");
+    const hero = canvas.closest(heroSelector);
     let cancelled = false,
       paused = false,
+      pending = false,
       dispose: (() => void) | undefined,
-      idle: number | undefined;
-    const start = () => {
-      if (ref.current) ref.current.dataset.motionState = "scheduled";
-      idle = window.requestIdleCallback(
-        async () => {
-          try {
-            const { mountHeroLight } = await import("./hero-light");
-            if (cancelled || !ref.current) return;
-            ref.current.dataset.motionState = "initializing";
-            dispose = mountHeroLight(ref.current, variant === "hospitality" ? {
-              hero: ref.current.closest(heroSelector),
-              protectedSelector: ".ht-hero-copy h1,.ht-hero-copy > p,.ht-actions a",
-            } : undefined);
-            if (paused)
-              ref.current.dispatchEvent(
-                new CustomEvent("bm:hero-pause", { detail: true }),
-              );
-          } catch {
-            if (!cancelled && ref.current)
-              ref.current.dataset.motionState = "static";
-          }
-        },
-        { timeout: 1800 },
-      );
+      cancelStart: (() => void) | undefined;
+
+    const start = async () => {
+      cancelStart = undefined;
+      try {
+        if (cancelled || motion.matches) return;
+        const { mountHeroLight } = await import("./hero-light");
+        if (cancelled || motion.matches) return;
+        canvas.dataset.motionState = "initializing";
+        dispose = mountHeroLight(
+          canvas,
+          variant === "hospitality"
+            ? { hero, protectedSelector: ".ht-hero-copy h1,.ht-hero-copy > p,.ht-actions a" }
+            : undefined,
+        );
+        if (paused)
+          canvas.dispatchEvent(new CustomEvent("bm:hero-pause", { detail: true }));
+      } catch {
+        if (!cancelled) canvas.dataset.motionState = "static";
+      } finally {
+        pending = false;
+      }
     };
-    const image = ref.current
-      ?.closest(heroSelector)
-      ?.querySelector("picture img") as HTMLImageElement | undefined;
-    if ("requestIdleCallback" in window) {
-      if (image)
-        image
-          .decode()
-          .catch(() => {})
-          .then(() => {
-            if (!cancelled) start();
-          });
-      else start();
-    }
+
+    const schedule = () => {
+      // Once mounted, the renderer handles changes to motion preferences itself.
+      if (cancelled || dispose || pending || motion.matches) return;
+      pending = true;
+      canvas.dataset.motionState = "scheduled";
+      if (typeof window.requestIdleCallback === "function") {
+        const id = window.requestIdleCallback(start, { timeout: 1800 });
+        cancelStart = () => window.cancelIdleCallback(id);
+      } else {
+        const id = window.setTimeout(start, 0);
+        cancelStart = () => window.clearTimeout(id);
+      }
+    };
+    const restore = () => {
+      // A restored WebGL context needs fresh shaders, buffers and observers.
+      dispose?.();
+      dispose = undefined;
+      schedule();
+    };
+    const image = hero?.querySelector<HTMLImageElement>("picture img");
+    if (image?.decode) image.decode().then(schedule, schedule);
+    else schedule();
+    motion.addEventListener("change", schedule);
+    canvas.addEventListener("webglcontextrestored", restore);
     const pauseShortcut = (event: KeyboardEvent) => {
       if (
         !event.altKey ||
@@ -69,14 +83,16 @@ export function HeroLight({ lang, variant = "default" }: { lang: "en" | "sw"; va
       event.preventDefault();
       if (event.repeat) return;
       paused = !paused;
-      ref.current?.dispatchEvent(
+      canvas.dispatchEvent(
         new CustomEvent("bm:hero-pause", { detail: paused }),
       );
     };
     window.addEventListener("keydown", pauseShortcut);
     return () => {
       cancelled = true;
-      if (idle !== undefined) cancelIdleCallback(idle);
+      cancelStart?.();
+      motion.removeEventListener("change", schedule);
+      canvas.removeEventListener("webglcontextrestored", restore);
       dispose?.();
       window.removeEventListener("keydown", pauseShortcut);
     };

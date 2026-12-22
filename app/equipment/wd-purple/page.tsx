@@ -176,32 +176,7 @@ export default async function StoragePage({ searchParams }: Props) {
             )}
             lang={lang}
             initial={initial}
-          >
-            <details>
-              <summary>
-                {sw
-                  ? "WD Purple au WD Purple Pro?"
-                  : "WD Purple or WD Purple Pro?"}
-              </summary>
-              <p>
-                {sw
-                  ? "WD Purple inafaa kwa DVR na NVR za kawaida. Kwa mifumo yenye kamera nyingi au uchambuzi wa video, tunakagua kama WD Purple Pro inafaa. Usichague kwa ukubwa wa diski pekee."
-                  : "WD Purple is designed for everyday DVR and NVR recording. For heavier workloads or video analytics, we check whether your recorder supports WD Purple Pro. Capacity alone cannot establish compatibility."}
-              </p>
-            </details>
-            <details>
-              <summary>
-                {sw
-                  ? "Umeona diski Amazon au eBay?"
-                  : "Comparing a drive on Amazon or eBay?"}
-              </summary>
-              <p>
-                {sw
-                  ? "Angalia namba ya modeli, nchi ambako dhamana inatumika na kama diski ni mpya, imetumika au imekarabatiwa. Tuma namba ya modeli tukusaidie kuilinganisha na kinasa video chako."
-                  : "Check the model number, warranty region and whether the disk is new, used or refurbished. Send us the model number to compare it with your recorder before ordering."}
-              </p>
-            </details>
-          </DrivePlanner>
+          />
         </section>
         <section className="wd-service">
           <div className="wd-wrap">
