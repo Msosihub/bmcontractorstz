@@ -89,10 +89,19 @@ test("each capacity has a distinct approved image and the three supplied images 
   const { assets } = JSON.parse(
     await readFile("data/wd-purple-equipment-images.json", "utf8"),
   );
-  assert.equal(new Set(assets.map((a) => a.path)).size, drives.length + 3);
+  // The supplied angled view is the primary 2 TB image. Label and SATA are extra views.
+  assert.equal(assets.length, drives.length + 2);
+  assert.equal(new Set(assets.map((a) => a.path)).size, assets.length);
   assert.equal(
     new Set(assets.map((a) => a.localSha256)).size,
-    drives.length + 3,
+    assets.length,
+  );
+  assert.deepEqual(
+    assets
+      .filter((a) => a.source.startsWith("Owner attachment"))
+      .map((a) => a.path.split("/").at(-1))
+      .sort(),
+    ["2000.webp", "label.webp", "sata.webp"],
   );
   for (const d of drives) {
     const photo = assets.find(
@@ -100,6 +109,7 @@ test("each capacity has a distinct approved image and the three supplied images 
     );
     assert.ok(photo?.model.includes(sizeLabel(d.gb)));
     assert.ok(photo.model.startsWith(d.family));
+    assert.ok(photo.model.includes(d.model));
     if (d.gb === 20000) assert.match(photo.model, /PR20.*illustration/);
   }
   for (const asset of assets) {

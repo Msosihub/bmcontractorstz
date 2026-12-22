@@ -35,7 +35,7 @@ function Gallery({ sw, drive }: { sw: boolean; drive: Choice["drive"] }) {
     drive.gb === 2000
       ? [
           [
-            "side",
+            main[0],
             sw ? "Diski" : "Drive",
             sw
               ? "Diski ya WD Purple ya TB 2 ikionekana kwa pembeni"
@@ -55,7 +55,6 @@ function Gallery({ sw, drive }: { sw: boolean; drive: Choice["drive"] }) {
               ? "Sehemu ya chini ya diski ikionyesha viunganishi vya SATA"
               : "Underside showing the SATA power and data connectors",
           ],
-          [main[0], sw ? "Picha ya WD" : "WD image", main[2]],
         ]
       : [main];
   return (
