@@ -34,10 +34,9 @@ function Gallery({ sw, drive }: { sw: boolean; drive: Choice["drive"] }) {
   const photos =
     drive.gb === 2000
       ? [
-          main,
           [
             "side",
-            sw ? "Pembeni" : "Angle",
+            sw ? "Diski" : "Drive",
             sw
               ? "Diski ya WD Purple ya TB 2 ikionekana kwa pembeni"
               : "Angled view of the 2 TB WD Purple sample",
@@ -56,6 +55,7 @@ function Gallery({ sw, drive }: { sw: boolean; drive: Choice["drive"] }) {
               ? "Sehemu ya chini ya diski ikionyesha viunganishi vya SATA"
               : "Underside showing the SATA power and data connectors",
           ],
+          [main[0], sw ? "Picha ya WD" : "WD image", main[2]],
         ]
       : [main];
   return (
@@ -107,8 +107,8 @@ function Gallery({ sw, drive }: { sw: boolean; drive: Choice["drive"] }) {
       <figcaption>
         {drive.gb === 2000
           ? sw
-            ? "Picha za pembeni na lebo ni za mfano wa soko la China. Tutathibitisha dhamana ya Tanzania kwenye bei tunayokutumia."
-            : "Angle and label views show a China-market sample. We confirm warranty terms for Tanzania in your quote."
+            ? "Lebo ya diski hii ya TB 2 inaonyesha kuwa mauzo na dhamana ni kwa China pekee. Tutathibitisha modeli na masharti ya dhamana kwa Tanzania tunapokupa bei."
+            : "This 2 TB sample is labelled for sale and warranty in China only. We’ll confirm the exact model and warranty terms for Tanzania in your quote."
           : drawing
             ? sw
               ? "Mchoro wa kiufundi wa WD Purple Pro PR20 kutoka Western Digital. Tutathibitisha modeli ya TB 20 kabla ya kuagiza."
@@ -116,9 +116,9 @@ function Gallery({ sw, drive }: { sw: boolean; drive: Choice["drive"] }) {
             : sw
               ? "Mfano wa " +
                 item +
-                ". Hakikisha kinasa video chako kinakubali uwezo huu kwa kila diski."
+                ". Lebo inaweza kutofautiana kulingana na modeli. Tutathibitisha modeli tunapokupa bei."
               : item +
-                " example. Check the capacity supported by each drive bay in your recorder."}
+                " capacity reference. Labels vary by model. We’ll confirm the exact drive in your quote."}
       </figcaption>
     </>
   );
@@ -182,7 +182,7 @@ export default function DrivePlanner({
               {drive.family} · {size}
             </strong>
             <span>
-              {sw ? "Mfano" : "Reference"} · {drive.model}
+              {sw ? "Mfano" : "Example"} · {drive.model}
             </span>
             <p>{hint}</p>
           </div>

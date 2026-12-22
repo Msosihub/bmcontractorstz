@@ -7,7 +7,7 @@ export const storageGuide = "how-many-days-of-cctv-recording";
 export const drives = [
   { gb: 500, family: "WD Purple", model: "WD05PURX" },
   { gb: 1000, family: "WD Purple", model: "WD11PURZ" },
-  { gb: 2000, family: "WD Purple", model: "WD23PURZ" },
+  { gb: 2000, family: "WD Purple", model: "WD20EJRX" },
   { gb: 4000, family: "WD Purple", model: "WD43PURZ" },
   { gb: 6000, family: "WD Purple", model: "WD64PURZ" },
   { gb: 8000, family: "WD Purple", model: "WD85PURZ" },
