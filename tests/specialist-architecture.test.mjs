@@ -33,8 +33,14 @@ const nav = await bundle("components/site/SecurityNavigation.tsx");
 test("security navigation exposes the established URLs in both languages", () => {
   for (const lang of ["en", "sw"]) {
     const html = renderToStaticMarkup(nav.SecurityNavigation({ lang }));
-    for (const slug of ["cctv", "electric-fence", "gate-motors"])
-      assert.match(html, new RegExp("/services/" + slug + "\\?lang=" + lang));
+    const hrefs = [...html.matchAll(/href="([^"]+)"/g)].map((match) => match[1]);
+    const suffix = lang === "en" ? "" : "?lang=sw";
+    assert.deepEqual(hrefs, [
+      `/services/cctv${suffix}`,
+      `/services/electric-fence${suffix}`,
+      `/services/gate-motors?lang=${lang}`,
+      `/services?lang=${lang}#security`,
+    ]);
     assert.match(html, /<summary>/);
   }
 });
