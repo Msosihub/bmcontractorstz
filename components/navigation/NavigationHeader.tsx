@@ -12,7 +12,7 @@ export function NavigationHeader({lang,groups,quotation,degraded=false}:{lang:La
   const root=useRef<HTMLElement>(null),path=usePathname(),search=useSearchParams(),sw=lang==="sw";
   const activeGroup=path.startsWith('/catalogue')||path.startsWith('/brands/')||path.startsWith('/products')||path==='/trade'?'equipment':path.startsWith('/services')?'services':path.startsWith('/industries')?'industries':path==='/'?null:'company';
   const href=(d:ResolvedItem)=>navigationHref(d.href!,lang);
-  const language=(value:Language)=>{const q=new URLSearchParams(search.toString());q.set('lang',value);return path+'?'+q.toString();};
+  const language=(value:Language)=>navigationHref(path+'?'+search.toString(),value);
   useEffect(()=>{
     const header=root.current;if(!header)return;
     header.dataset.enhanced="true";

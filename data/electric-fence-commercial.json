@@ -1,12 +1,12 @@
 {
   "en": {
-    "metaTitle": "Electric Fence Installation, Repairs & Farm Fencing in Tanzania",
-    "metaDescription": "Electric fence installation and repairs for homes and businesses in Moshi, Arusha and Tanzania. Discuss Nemtek equipment, farm fencing and specialist perimeter assessments.",
+    "metaTitle": "Electric Fence Installation & Repairs",
+    "metaDescription": "Need an electric fence for a home, business or farm? Share your location and approximate perimeter for an itemised quote in Moshi, Arusha or across Tanzania.",
     "service": "Electric fence installation in Tanzania",
     "title": "A better boundary.",
     "emphasis": "A considered solution.",
-    "intro": "For homes, businesses and farms. We assess your boundary, select suitable equipment and plan a neat installation.",
-    "heroAction": "Find your fencing solution",
+    "intro": "We install and repair electric fences for homes, businesses and farms. Start with your wall length or request a site survey.",
+    "heroAction": "Plan my fence quote",
     "whatsapp": "Discuss my fence",
     "territory": "Moshi · Arusha · Nationwide enquiries",
     "jump": [
@@ -173,7 +173,7 @@
       ],
       [
         "Can you quote from the length of my wall?",
-        "Length is a useful start. We also need wall condition, wire lines, brackets, gates, zones, vegetation, power and earthing requirements. A site survey confirms the specification; we do not invent a universal price per metre."
+        "Length is a useful start. Two walls of the same length can need different brackets, wire runs and gate crossings. Share the approximate length, number of gates and location. A survey confirms the wall condition, power supply and earthing before we quote the full installation."
       ],
       [
         "Will it work during a power cut?",
@@ -202,7 +202,7 @@
     ],
     "finalLabel": "LET’S PLAN YOUR PERIMETER",
     "finalTitle": "Show us the boundary. We’ll help with the next step.",
-    "finalBody": "Send your location and tell us whether you need a new installation, repairs or an application-specific assessment.",
+    "finalBody": "Tell us your location, approximate fence length and number of gates. For repairs, describe the fault and include the energizer model if known.",
     "finalAction": "Request an electric-fence quotation",
     "callLabel": "Call national sales",
     "relatedTitle": "Build a coordinated security system",
@@ -214,13 +214,13 @@
     ]
   },
   "sw": {
-    "metaTitle": "Ufungaji na Matengenezo ya Uzio wa Umeme Tanzania",
-    "metaDescription": "Ufungaji na matengenezo ya uzio wa umeme kwa makazi na biashara Moshi, Arusha na Tanzania. Jadili vifaa vya Nemtek na tathmini ya uzio wa mashamba na maeneo makubwa.",
+    "metaTitle": "Ufungaji na Matengenezo ya Uzio wa Umeme",
+    "metaDescription": "Ulizia gharama za kufunga au kutengeneza uzio wa umeme nyumbani, kazini au shambani. Taja eneo na urefu wa uzio. Tunahudumia Moshi, Arusha na kote Tanzania.",
     "service": "Ufungaji wa uzio wa umeme Tanzania",
     "title": "Linda mpaka wako.",
     "emphasis": "Kwa mfumo unaofaa.",
-    "intro": "Kwa nyumba, biashara au shamba lako, anza na uzio uliopangwa kulingana na eneo na matumizi yako.",
-    "heroAction": "Chagua uzio unaohitaji",
+    "intro": "Tunafunga na kutengeneza uzio wa umeme kwa nyumba, biashara na mashamba. Taja urefu wa ukuta au omba ukaguzi wa eneo.",
+    "heroAction": "Ulizia gharama za uzio",
     "whatsapp": "Jadili uzio wako",
     "territory": "Moshi · Arusha · Maombi kutoka Tanzania nzima",
     "jump": [
@@ -387,7 +387,7 @@
       ],
       [
         "Mnaweza kukadiria bei kwa urefu wa ukuta?",
-        "Urefu ni mwanzo mzuri. Pia tunahitaji hali ya ukuta, mistari ya waya, brackets, mageti, kanda, mimea, umeme na earthing. Ukaguzi unathibitisha mfumo; hatubuni bei moja ya kila mita kwa maeneo yote."
+        "Urefu unasaidia kupata makadirio ya awali. Hata kuta zenye urefu sawa zinaweza kuhitaji idadi tofauti ya nyaya na viunzi. Taja eneo, urefu wa ukuta na idadi ya mageti. Tunakagua hali ya ukuta, umeme na mfumo wa kutuliza umeme ardhini kabla ya kuthibitisha gharama."
       ],
       [
         "Je, uzio utafanya kazi umeme ukikatika?",
@@ -416,7 +416,7 @@
     ],
     "finalLabel": "TUPANGE ULINZI WA MPAKA WAKO",
     "finalTitle": "Tuonyeshe eneo. Tushauriane hatua inayofuata.",
-    "finalBody": "Tuma eneo lako na utuambie kama unahitaji ufungaji mpya, matengenezo au tathmini ya matumizi maalumu.",
+    "finalBody": "Taja eneo lako, makadirio ya urefu wa uzio na idadi ya mageti. Kwa matengenezo, eleza tatizo na taja modeli ya mashine ya uzio kama unaijua.",
     "finalAction": "Omba makadirio ya uzio wa umeme",
     "callLabel": "Piga simu mauzo",
     "relatedTitle": "Unganisha mifumo ya ulinzi kwa mpango",

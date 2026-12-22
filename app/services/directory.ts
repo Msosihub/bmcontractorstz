@@ -23,8 +23,8 @@ export const directoryGroups = [
     short: { en: "Security", sw: "Ulinzi" },
     summary: { en: "Protect the perimeter, monitor the property and control who comes in.", sw: "Linda mipaka, fuatilia eneo na dhibiti wanaoingia." },
     entries: [
-      entry("cctv", Camera, "CCTV & Surveillance", "CCTV na Ufuatiliaji", "Camera placement, recording and viewing for homes, shops and larger sites.", "Mpangilio wa kamera, uhifadhi wa video na ufuatiliaji kwa nyumba, maduka na maeneo makubwa."),
-      entry("electric-fence", Fence, "Electric Fencing", "Uzio wa Umeme", "Perimeter protection for compounds, farms and commercial sites.", "Ulinzi wa mipaka ya makazi, mashamba na maeneo ya biashara."),
+      entry("cctv", Camera, "CCTV Installation", "Ufungaji wa CCTV", "Compare 4, 8 and 16-camera packages for homes, shops and larger sites.", "Linganisha vifurushi vya kamera 4, 8 na 16 kwa nyumba, maduka na maeneo makubwa."),
+      entry("electric-fence", Fence, "Electric Fencing", "Uzio wa Umeme", "Get a quote for a new fence or repairs to an existing perimeter.", "Omba makadirio ya kufunga uzio mpya au kukarabati uliopo."),
       entry("gate-motors", DoorOpen, "Gate Automation", "Mageti ya Kiotomatiki", "Sliding and swing gate motors, access controls and servicing.", "Motors za mageti ya kuteleza au kufunguka kwa bawaba, vifaa vya udhibiti na matengenezo."),
       entry("access-control", KeyRound, "Access Control & Attendance", "Udhibiti wa Kuingia na Mahudhurio", "Manage doors, staff attendance and smart locks.", "Dhibiti milango, rekodi mahudhurio ya wafanyakazi na tumia kufuli janja."),
       entry("video-intercom", Radio, "Video Intercom", "Intercom ya Video", "See and speak to visitors at gates, doors and reception points.", "Waone na uzungumze na wageni kwenye mageti, milango na mapokezi."),
@@ -78,7 +78,7 @@ export const directoryGroups = [
     short: { en: "Air conditioning", sw: "Viyoyozi" },
     summary: { en: "Size and install cooling around the way people use the space.", sw: "Chagua na funga mfumo unaolingana na matumizi ya jengo." },
     entries: [
-      entry("air-conditioners", AirVent, "Cooling & Climate Control", "Viyoyozi na Udhibiti wa Joto", "Supply, installation and service, from room units to multi-room systems.", "Ugavi, ufungaji na matengenezo, kuanzia chumba kimoja hadi vyumba vingi."),
+      entry("air-conditioners", AirVent, "AC Sales & Installation", "Mauzo na Ufungaji wa Viyoyozi", "Choose an air conditioner for your office or home, with optional installation.", "Chagua kiyoyozi cha ofisini au nyumbani. Ulizia bei ya kifaa pekee au pamoja na ufungaji."),
     ],
   },
   {

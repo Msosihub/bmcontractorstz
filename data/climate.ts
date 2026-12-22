@@ -276,12 +276,12 @@ export const climateFAQs = [
   },
   {
     en: [
-      "What should an installation quotation include?",
-      "The selected indoor/outdoor equipment, capacity and power requirements; pipework and insulation; drainage; supports; electrical protection; commissioning and handover. Scaffolding, building work, extended pipe runs, controllers and specialist approvals should be explicitly included or excluded.",
+      "Can I buy the AC unit alone or get a price with installation?",
+      "You can ask for either. For an office, send the room dimensions, number of people and hours of use. Ask for the unit price and a breakdown of pipework, drainage, supports, electrical protection, installation and testing. Confirm any extra work for access or longer pipe runs.",
     ],
     sw: [
-      "Makadirio ya ufungaji yajumuishe nini?",
-      "Vifaa vya ndani/nje, uwezo na umeme; mabomba na insulation; njia ya maji; viunzi; ulinzi wa umeme; majaribio na makabidhiano. Scaffolding, kazi za jengo, mabomba marefu, vidhibiti na vibali maalumu vielezwe wazi.",
+      "Naweza kununua kiyoyozi pekee au kupata bei pamoja na ufungaji?",
+      "Unaweza kuchagua mojawapo. Kwa ofisi, tuma vipimo vya chumba, idadi ya watu na saa za matumizi. Omba bei ya kiyoyozi na makadirio ya gharama za mabomba, njia ya kutolea maji, viunzi, kinga ya umeme, ufungaji na majaribio.",
     ],
   },
   {

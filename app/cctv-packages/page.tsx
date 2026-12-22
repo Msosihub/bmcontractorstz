@@ -1,3 +1,4 @@
+import { navigationHref } from "@/lib/navigation/href";
 import { PremiumArticle } from "@/components/premium/Article";
 import { prisma } from "@/lib/prisma";
 export default async function Page({
@@ -64,7 +65,7 @@ export default async function Page({
         </p>
       </section>
       <nav className="article-links">
-        <a href={"/services/cctv?lang=" + lang}>
+        <a href={navigationHref("/services/cctv", lang)}>
           {sw ? "Huduma za ufungaji CCTV" : "CCTV installation service"} ↗
         </a>
         <a href={"/products?lang=" + lang}>

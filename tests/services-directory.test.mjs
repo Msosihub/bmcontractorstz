@@ -27,7 +27,10 @@ test("all published canonical service routes appear once, with the flagship thre
     assert.deepEqual(ids.slice(0, 3), ["cctv", "electric-fence", "gate-motors"]);
     assert.equal(new Set(ids).size, ids.length);
     assert.deepEqual(new Set(ids), new Set([...unique.map(d => d.id), "ladders", "equipment", "trade"]));
-    canonical.forEach(d => assert(html.includes(d.href + "?lang=" + lang), d.id));
+    for (const d of canonical) {
+      const clean = lang === "en" && ["/services/cctv", "/services/electric-fence", "/services/air-conditioners"].includes(d.href);
+      assert(html.includes(`href="${d.href}${clean ? "" : "?lang=" + lang}"`), d.id);
+    }
     assert(!html.includes("/services/ladders"));
     assert.equal((html.match(/class="sdir-chapter"/g) ?? []).length, 8);
     const rows = [...html.matchAll(/data-service-destination="([^"]+)">([\s\S]*?)<\/a>/g)];

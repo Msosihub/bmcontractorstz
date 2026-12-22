@@ -56,13 +56,14 @@ test("footer exposes core specialties first, catalogue filters and confirmed off
     assert.match(html, /55 Market Road, Vijana Street, Moshi/);
     assert.match(html, /Mianzini, Arusha/);
     assert.match(html, /sales@bmcontractorstz.com/);
-    assert.ok(
-      html.indexOf("/services/cctv?") < html.indexOf("/services/generators?"),
-    );
+    const suffix = lang === "en" ? "" : "?lang=sw";
+    const cctv = html.indexOf(`href="/services/cctv${suffix}"`);
+    assert.ok(cctv >= 0 && cctv < html.indexOf("/services/generators?"));
+    assert.ok(html.includes(`href="/services/electric-fence${suffix}"`));
+    assert.ok(html.includes(`href="/services/air-conditioners${suffix}"`));
     assert.ok(html.includes("/products?lang=" + lang + "&amp;q=CCTV"));
     for (const slug of [
       "telephone-systems",
-      "air-conditioners",
       "maintenance-support",
       "institutional-procurement",
     ])

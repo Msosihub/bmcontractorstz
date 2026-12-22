@@ -12,6 +12,7 @@ import {
   Phone,
 } from "lucide-react";
 import { Header } from "@/components/site/Header";
+import { navigationHref } from "@/lib/navigation/href";
 import { Footer } from "@/components/site/Footer";
 import { siteConfig } from "@/data/site";
 import { companyCredentials } from "@/data/company-credentials";
@@ -104,15 +105,15 @@ function Signal({ kind }: { kind: "fence" | "gate" | "network" }) {
 export default function Homepage({ lang }: { lang: Language }) {
   const sw = lang === "sw",
     l = sw ? 1 : 0;
-  const local = (path: string) => `${path}?lang=${lang}`;
+  const local = (path: string) => navigationHref(path, lang);
   const survey = (service: string) =>
     `${local("/request-site-survey")}&service=${encodeURIComponent(service)}`;
   const quote = (service: string) =>
     `${local("/contact")}&subject=${encodeURIComponent(service)}`;
-  const actions = (slug: string, service: string) => (
+  const actions = (slug: string, service: string, label = sw ? "Fahamu huduma" : "Explore the solution") => (
     <div className="bm-chapter-actions">
       <a className="bm-arrow-link" href={local(`/services/${slug}`)}>
-        {sw ? "Fahamu huduma" : "Explore the solution"}
+        {label}
         <span aria-hidden="true">↗</span>
       </a>
       <a className="bm-quiet-link" href={survey(service)}>
@@ -326,7 +327,8 @@ export default function Homepage({ lang }: { lang: Language }) {
               <span>IP / PoE</span>
               <span>{sw ? "Ufuatiliaji wa mbali" : "Remote viewing"}</span>
             </div>
-            {actions("cctv", "CCTV installation")}
+            {actions("cctv", sw ? "Ufungaji wa CCTV" : "CCTV installation",
+              sw ? "Vifurushi vya CCTV" : "CCTV installation packages")}
             <a className="bm-small-link" href={local("/catalogue/hikvision")}>
               {sw
                 ? "Angalia vifaa vya Hikvision"
@@ -363,7 +365,8 @@ export default function Homepage({ lang }: { lang: Language }) {
                     : "Energizer · Fence line · Alert"}
                 </span>
               </div>
-              {actions("electric-fence", "Electric fence assessment")}
+              {actions("electric-fence", sw ? "Tathmini ya uzio wa umeme" : "Electric fence assessment",
+                sw ? "Gharama za uzio wa umeme" : "Electric fence costs")}
             </div>
             <div className="bm-scene bm-fence-scene">
               <Image
@@ -733,10 +736,10 @@ export default function Homepage({ lang }: { lang: Language }) {
               },
               {
                 slug: "air-conditioners",
-                en: "Air conditioning",
-                sw: "Viyoyozi",
-                detailEn: "Comfort for the rooms you use every day.",
-                detailSw: "Mazingira mazuri katika vyumba unavyotumia.",
+                en: "AC sales & installation",
+                sw: "Mauzo na ufungaji wa AC",
+                detailEn: "Choose a unit for your home or office.",
+                detailSw: "Chagua kiyoyozi cha nyumbani au ofisini.",
                 image: "/assets/hvac-640.webp",
               },
               {

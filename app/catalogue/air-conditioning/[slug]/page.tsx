@@ -1,3 +1,4 @@
+import { navigationHref } from "@/lib/navigation/href";
 import { notFound } from "next/navigation";
 import Image from "@/components/media/ReliableLocalImage";
 import { Header } from "@/components/site/Header";
@@ -168,7 +169,7 @@ export default async function Page({ params, searchParams }: Props) {
             <a href={`${climateCataloguePath}?lang=${lang}`}>
               {t("All AC references", "Rejea zote za AC")} ↗
             </a>
-            <a href={`/services/air-conditioners?lang=${lang}`}>
+            <a href={navigationHref("/services/air-conditioners", lang)}>
               {t("Complete AC service", "Huduma kamili ya AC")} ↗
             </a>
           </nav>

@@ -27,12 +27,12 @@ type Props = { searchParams: Promise<{ lang?: string }> };
 const path = "/services/air-conditioners";
 const meta = {
   en: [
-    "Air Conditioning Installation & HVAC Tanzania | BM Contractors",
-    "AC supply, installation, repair and maintenance in Moshi, Arusha and Tanzania. Gree, Hisense and LG references, multi-split and commercial HVAC assessment.",
+    "Air Conditioner Sales & Installation",
+    "Buy an AC for your office, home or hotel in Tanzania. Compare models and request the unit price or a complete installation quote in Moshi, Arusha and beyond.",
   ],
   sw: [
-    "Ufungaji na Matengenezo ya Viyoyozi Tanzania | BM Contractors",
-    "Ufungaji, usambazaji na matengenezo ya AC Moshi, Arusha na Tanzania. Rejea za Gree, Hisense na LG, multi-split na tathmini ya HVAC za majengo.",
+    "Mauzo na Ufungaji wa Viyoyozi",
+    "Unatafuta kiyoyozi cha ofisini, nyumbani au hotelini? Linganisha modeli za AC na ulizie bei ya kifaa pekee au pamoja na ufungaji Moshi, Arusha na kote Tanzania.",
   ],
 } satisfies Record<string, [string, string]>;
 export async function generateMetadata({ searchParams }: Props) {
@@ -115,14 +115,14 @@ export default async function Page({ searchParams }: Props) {
             </h1>
             <p className="hv-hero-title">
               {t(
-                "Professional Air Conditioning & Climate Control Solutions",
-                "Suluhisho za Kitaalamu za Viyoyozi na Hali ya Ndani",
+                "Air conditioner sales, installation & servicing",
+                "Mauzo, ufungaji na matengenezo ya viyoyozi",
               )}
             </p>
             <p className="hv-hero-lead">
               {t(
-                "From one room to a whole building. Supply, installation and maintenance shaped around your space—and the people in it.",
-                "Kutoka chumba kimoja hadi jengo zima. Usambazaji, ufungaji na matengenezo kulingana na eneo lako—na watu wanaolitumia.",
+                "Choosing AC for an office, home or hotel? Send your room dimensions for a unit price or a quote including installation.",
+                "Unahitaji AC ofisini, nyumbani au hotelini? Tuma vipimo vya chumba na ulizie bei ya kifaa pekee au pamoja na ufungaji.",
               )}
             </p>
             <div className="hv-actions">

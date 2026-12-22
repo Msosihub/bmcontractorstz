@@ -1,3 +1,4 @@
+import { navigationHref } from "@/lib/navigation/href";
 import { MaintenanceReference } from "@/components/premium/MaintenanceReference";
 import { SchoolSolutionsLink } from "@/components/premium/SchoolSolutionsLink";
 import Image from "next/image";
@@ -55,7 +56,7 @@ export function CctvCommercialPage({
             <p className="lead">{t.intro}</p>
             <div className="cctv-hero-actions">
               <a className="button dark" href="#plan">
-                {sw ? "Angalia vifurushi" : "Explore installation packages"}
+                {sw ? "Linganisha vifurushi" : "Compare CCTV packages"}
                 <span aria-hidden="true">↗</span>
               </a>
               <a className="cctv-text-action" href={links.whatsapp}>
@@ -306,7 +307,7 @@ export function CctvCommercialPage({
           <h2>{t.related}</h2>
           <div>
             {t.relatedLinks.map((x, i) => (
-              <a key={x} href={"/services/" + related[i] + "?lang=" + lang}>
+              <a key={x} href={navigationHref("/services/" + related[i], lang)}>
                 {x} ↗
               </a>
             ))}

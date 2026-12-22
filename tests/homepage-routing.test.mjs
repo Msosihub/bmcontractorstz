@@ -8,7 +8,34 @@ globalThis.AsyncLocalStorage ??= AsyncLocalStorage;
 const require = createRequire(import.meta.url);
 const { unstable_doesMiddlewareMatch: matches } = require("next/experimental/testing/server");
 const { config, proxy } = await bundle("proxy.ts", {
-  "next/server": "export const NextResponse = { next: ({request}) => request };",
+  "next/server": "export const NextResponse = { next: ({request}) => request, redirect: (url, status) => Response.redirect(url, status) };",
+});
+const { navigationHref } = await bundle("lib/navigation/href.ts");
+
+test("English service links match the sitemap and old URLs redirect once without losing campaign data", () => {
+  const origin = "https://www.bmcontractorstz.com";
+  const visit = (url, method = "GET") => {
+    const nextUrl = new URL(url, origin);
+    nextUrl.clone = () => new URL(nextUrl.href);
+    return proxy({ method, nextUrl, headers: {} });
+  };
+  for (const path of ["/services/cctv", "/services/electric-fence", "/services/air-conditioners"]) {
+    assert.equal(navigationHref(path, "en"), path);
+    assert.equal(navigationHref(path + "?lang=en#plan", "sw"), path + "?lang=sw#plan");
+    assert.equal(navigationHref(path + "?lang=sw&ref=1#plan", "en"), path + "?ref=1#plan");
+    for (const method of ["GET", "HEAD"]) {
+      const result = visit(path + "?utm_source=google&lang=en&ref=1&ref=2", method);
+      assert.equal(result.status, 308);
+      assert.equal(result.headers.get("location"), origin + path + "?utm_source=google&ref=1&ref=2");
+      assert.equal(visit(result.headers.get("location")).headers.get("x-bm-language"), "en");
+    }
+    assert.equal(visit(path + "?lang=sw").headers.get("x-bm-language"), "sw");
+    assert.equal(visit(path + "?lang=en", "POST").headers.get("location"), null);
+    assert.equal(visit(path + "?lang=en&lang=sw").headers.get("location"), null);
+  }
+  for (const path of ["/services", "/services/cctv-other", "/services/gate-motors", "/contact", "/request-site-survey", "/admin"]) {
+    assert.equal(visit(path + "?lang=en").headers.get("location"), null);
+  }
 });
 const { routes } = require("../vercel.json");
 

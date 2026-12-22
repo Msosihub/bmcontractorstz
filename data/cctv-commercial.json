@@ -3,9 +3,9 @@
     "service": "CCTV installation in Tanzania",
     "title": "Your space.",
     "emphasis": "Your CCTV solution.",
-    "intro": "4, 8, 16 cameras or more. We plan the equipment, install it neatly and show you how to use your system.",
-    "metaTitle": "CCTV Installation, 4MP IP & Camera Systems in Tanzania",
-    "metaDescription": "Compare CCTV camera types and request equipment prices or an installation quote. BM serves Moshi, Kilimanjaro, Arusha and projects across Tanzania.",
+    "intro": "Compare 4, 8 or 16 cameras for your home or business. Get a quote for equipment only or a complete installation.",
+    "metaTitle": "CCTV Camera Installation & Packages",
+    "metaDescription": "Compare 4, 8 and 16-camera CCTV packages. Get a quote for cameras, recording, cabling and installation in Moshi, Arusha or elsewhere in Tanzania.",
     "quote": "Request a CCTV quotation",
     "survey": "Request a site survey",
     "whatsapp": "WhatsApp about CCTV",
@@ -19,7 +19,7 @@
     ],
     "plannerLabel": "CCTV + INSTALLATION",
     "plannerTitle": "Choose a starting point. We’ll take it from there.",
-    "plannerIntro": "One quotation, from equipment to installation and handover. Choose your property below; we’ll confirm the layout and price for your site.",
+    "plannerIntro": "Choose your property and camera count. Tell us which entrances or rooms to cover and how many days of video you need to keep.",
     "caseLabel": "Your premises",
     "countLabel": "A starting point for coverage",
     "caseHeading": "What we would assess",
@@ -248,8 +248,8 @@
         "a": "Share recorder and camera model numbers, a few photos and the problem you want solved. BM can assess compatibility, camera positions, cabling, HDD health, app access and backup power before recommending what to retain or replace. Do not send account passwords over WhatsApp."
       },
       {
-        "q": "How do I get an accurate installation price?",
-        "a": "Tell us your location, premises type, important views, approximate camera count, existing equipment and desired recording period. Photos or a simple plan help. A site survey can resolve distances and cable routes before an itemised equipment-and-installation quotation is agreed."
+        "q": "How much does CCTV installation cost?",
+        "a": "Two homes with four cameras can cost different amounts to cover. Longer cable runs add installation work, and keeping more days of video may need a larger drive. Send your location, the areas to cover and any equipment you already have. We can quote the equipment and installation separately."
       }
     ],
     "deliveryLabel": "FROM FIRST LOOK TO EVERYDAY USE",
@@ -346,9 +346,9 @@
     "service": "Ufungaji wa CCTV Tanzania",
     "title": "CCTV iliyofungwa",
     "emphasis": "kwa mahitaji yako.",
-    "intro": "Chagua mfumo wa kamera 4, 8, 16 au zaidi. Tunapanga vifaa, tunafunga kwa unadhifu na kukuelekeza kutumia mfumo wako.",
-    "metaTitle": "Ufungaji wa CCTV, Kamera za 4MP IP na Mifumo Tanzania",
-    "metaDescription": "Linganisha aina za kamera za CCTV na omba bei za vifaa au ufungaji. Tunahudumia Moshi, Kilimanjaro, Arusha na maeneo mengine Tanzania.",
+    "intro": "Linganisha kamera 4, 8 au 16 kwa nyumba au biashara yako. Ulizia bei ya vifaa pekee au gharama pamoja na ufungaji.",
+    "metaTitle": "Bei za Kamera za CCTV na Ufungaji",
+    "metaDescription": "Linganisha vifurushi vya kamera 4, 8 na 16. Omba bei za vifaa au ufungaji wa CCTV nyumbani au kazini, Moshi, Arusha na kote Tanzania.",
     "quote": "Omba makadirio ya CCTV",
     "survey": "Omba ukaguzi wa eneo",
     "whatsapp": "Ulizia CCTV WhatsApp",
@@ -362,7 +362,7 @@
     ],
     "plannerLabel": "CCTV PAMOJA NA UFUNGAJI",
     "plannerTitle": "Chagua pa kuanzia. Tumalizie pamoja.",
-    "plannerIntro": "Vifaa, ufungaji na maelekezo ya matumizi kwenye makadirio moja. Chagua aina ya eneo lako; tutathibitisha mpangilio na bei kulingana na mahitaji yako.",
+    "plannerIntro": "Chagua aina ya eneo na idadi ya kamera. Tuambie sehemu unazotaka kufuatilia na ungependa kuhifadhi video kwa siku ngapi.",
     "caseLabel": "Eneo lako",
     "countLabel": "Chagua idadi ya kamera ya kuanzia",
     "caseHeading": "Tutakachoangalia",
@@ -591,8 +591,8 @@
         "a": "Tuma modeli za rekoda na kamera, picha chache na tatizo unalotaka kutatua. BM inaweza kutathmini uoanifu, nafasi za kamera, nyaya, hali ya HDD, programu ya simu na backup kabla ya kupendekeza cha kubaki au kubadilishwa. Usitume nywila za akaunti kupitia WhatsApp."
       },
       {
-        "q": "Nitapataje makadirio sahihi ya ufungaji?",
-        "a": "Taja eneo, aina ya jengo, sehemu unazotaka kuona, idadi ya kuanzia ya kamera, vifaa vilivyopo na muda wa kuhifadhi video. Picha au ramani rahisi husaidia. Ukaguzi wa eneo unaweza kufafanua umbali na njia za nyaya kabla ya kukubaliana makadirio ya vifaa na kazi."
+        "q": "Kufunga kamera za CCTV kunagharimu kiasi gani?",
+        "a": "Hata nyumba mbili zenye kamera nne zinaweza kuwa na gharama tofauti. Urefu wa nyaya na muda wa kuhifadhi video huathiri bei. Taja eneo lako, sehemu unazotaka kuona na vifaa ulivyonavyo. Tunaweza kutenganisha bei ya vifaa na gharama ya ufungaji."
       }
     ],
     "deliveryLabel": "KUANZIA TATHMINI HADI MATUMIZI",
