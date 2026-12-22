@@ -81,8 +81,6 @@
 .wd-reading output { font: 400 clamp(1.8rem,2.7vw,2.7rem)/1.14 Georgia,serif; letter-spacing: -.035em; white-space: nowrap; }
 .wd-page summary { cursor: pointer; font: bold .84rem/1.55 Arial,sans-serif; border-top: 1px solid #bcccbf; padding-top: 12px; }
 .wd-page details p { margin-top: 10px; font-size: .92rem; }
-.wd-page .wd-gallery details { margin-top: 12px; }
-.wd-page .wd-gallery summary { min-height: 41px; }
 .wd-page .wd-planner .wd-actions { margin-top: 20px; }
 .wd-page .wd-meter button { margin-top: 12px; }
 .wd-service { background: #ebe9df; }

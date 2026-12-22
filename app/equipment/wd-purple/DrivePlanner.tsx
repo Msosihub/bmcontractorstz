@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { useState, type ReactNode } from "react";
+import { useState } from "react";
 import type { Language } from "@/lib/i18n/config";
 import {
   bitrates,
@@ -103,22 +103,20 @@ function Gallery({ sw, drive }: { sw: boolean; drive: Choice["drive"] }) {
           </div>
         </fieldset>
       )}
-      <figcaption>
-        {drive.gb === 2000
-          ? sw
+      {drive.gb === 2000 && (
+        <figcaption>
+          {sw
             ? "Lebo ya diski hii ya TB 2 inaonyesha kuwa mauzo na dhamana ni kwa China pekee. Tutathibitisha modeli na masharti ya dhamana kwa Tanzania tunapokupa bei."
-            : "This 2 TB sample is labelled for sale and warranty in China only. We’ll confirm the exact model and warranty terms for Tanzania in your quote."
-          : drawing
-            ? sw
-              ? "Mchoro wa kiufundi wa WD Purple Pro PR20 kutoka Western Digital. Tutathibitisha modeli ya TB 20 kabla ya kuagiza."
-              : "Western Digital’s technical drawing of the PR20. We’ll confirm the 20 TB model before ordering."
-            : sw
-              ? "Mfano wa " +
-                item +
-                ". Lebo inaweza kutofautiana kulingana na modeli. Tutathibitisha modeli tunapokupa bei."
-              : item +
-                " capacity reference. Labels vary by model. We’ll confirm the exact drive in your quote."}
-      </figcaption>
+            : "This 2 TB sample is labelled for sale and warranty in China only. We’ll confirm the exact model and warranty terms for Tanzania in your quote."}
+        </figcaption>
+      )}
+      {drawing && (
+        <figcaption>
+          {sw
+            ? "Mchoro wa kiufundi wa WD Purple Pro PR20 kutoka Western Digital. Tutathibitisha modeli ya TB 20 kabla ya kuagiza."
+            : "Western Digital’s technical drawing of the PR20. We’ll confirm the 20 TB model before ordering."}
+        </figcaption>
+      )}
     </>
   );
 }
@@ -126,11 +124,9 @@ function Gallery({ sw, drive }: { sw: boolean; drive: Choice["drive"] }) {
 export default function DrivePlanner({
   lang,
   initial,
-  children,
 }: {
   lang: Language;
   initial: Choice;
-  children: ReactNode;
 }) {
   const [choice, setChoice] = useState(initial);
   const { drive, cameras, mbps } = choice;
@@ -154,7 +150,6 @@ export default function DrivePlanner({
     <>
       <figure className="wd-gallery">
         <Gallery key={drive.gb} sw={sw} drive={drive} />
-        {children}
       </figure>
       <div className="wd-planner">
         <form action={storagePath + "#choose"} method="get">
