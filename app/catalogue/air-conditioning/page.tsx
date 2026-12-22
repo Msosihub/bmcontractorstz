@@ -1,3 +1,4 @@
+import { navigationHref } from "@/lib/navigation/href";
 import { notFound } from "next/navigation";
 import { Header } from "@/components/site/Header";
 import { Footer } from "@/components/site/Footer";
@@ -78,7 +79,7 @@ export default async function Page({ searchParams }: Props) {
             <div className="hv-actions">
               <a
                 className="hv-link"
-                href={`/services/air-conditioners?lang=${lang}`}
+                href={navigationHref("/services/air-conditioners", lang)}
               >
                 {t(
                   "Plan the complete AC solution",

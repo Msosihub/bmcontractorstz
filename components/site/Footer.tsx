@@ -1,4 +1,5 @@
 import { FooterContacts } from "@/components/premium/OfficeContacts";
+import { navigationHref } from "@/lib/navigation/href";
 import { siteConfig } from "@/data/site";
 import navigation from "@/data/footer-navigation.json";
 import Image from "next/image";
@@ -60,7 +61,7 @@ export function Footer({
               "query" in link
                 ? "/products?" +
                   new URLSearchParams({ lang, q: link.query }).toString()
-                : link.href + "?lang=" + lang;
+                : navigationHref(link.href, lang);
             return (
               <li key={href}>
                 <a href={href}>{link[lang]}</a>

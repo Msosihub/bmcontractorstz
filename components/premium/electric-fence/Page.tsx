@@ -1,3 +1,4 @@
+import { navigationHref } from "@/lib/navigation/href";
 import { EngineeringMotion } from "../EngineeringMotion";
 import Image from "next/image";
 import {
@@ -271,7 +272,7 @@ export function ElectricFenceCommercialPage({
           <h2>{t.relatedTitle}</h2>
           <div>
             {related.map((slug, i) => (
-              <a key={slug} href={`/services/${slug}?lang=${lang}`}>
+              <a key={slug} href={navigationHref("/services/" + slug, lang)}>
                 {t.related[i]}
                 <ArrowUpRight size={16} aria-hidden="true" />
               </a>

@@ -1,3 +1,4 @@
+import { navigationHref } from "@/lib/navigation/href";
 import { pageMetadata } from "@/lib/seo";
 import { PremiumArticle } from "@/components/premium/Article";
 import { EnquiryLink } from "@/components/premium/Frame";
@@ -100,7 +101,7 @@ export default async function Page({ params, searchParams }: PageProps) {
         <a href={"/cctv-packages?lang=" + lang}>
           {sw ? "Vifurushi vyote" : "All packages"} ↗
         </a>
-        <a href={"/services/cctv?lang=" + lang}>
+        <a href={navigationHref("/services/cctv", lang)}>
           {sw ? "Ufungaji wa CCTV" : "CCTV installation"} ↗
         </a>
       </nav>

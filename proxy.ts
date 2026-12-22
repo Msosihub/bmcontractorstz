@@ -1,7 +1,21 @@
 import { NextRequest, NextResponse } from "next/server";
+import { hasCleanEnglishPath } from "./lib/navigation/href";
 
 /** Server-derived request context only; never trusts caller-supplied locale/path headers. */
 export function proxy(request: NextRequest) {
+  // Consolidate old English links, including indexed bookmarks. Never redirect form posts.
+  const { pathname, searchParams } = request.nextUrl;
+  if (
+    (request.method === "GET" || request.method === "HEAD") &&
+    hasCleanEnglishPath(pathname) &&
+    searchParams.get("lang") === "en" &&
+    searchParams.getAll("lang").length === 1
+  ) {
+    const canonical = request.nextUrl.clone();
+    canonical.searchParams.delete("lang");
+    return NextResponse.redirect(canonical, 308);
+  }
+
   const headers = new Headers(request.headers);
   headers.set("x-bm-path", request.nextUrl.pathname);
   headers.set("x-bm-language", request.nextUrl.searchParams.get("lang") === "sw" ? "sw" : "en");

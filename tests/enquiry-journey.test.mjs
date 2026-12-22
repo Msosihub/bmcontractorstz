@@ -166,9 +166,9 @@ test("directory filters withdrawn specialties including dependent Hikvision and 
   );
   assert.doesNotMatch(
     html,
-    /href="\/services\/(cctv|hikvision|institutional-procurement)\?/,
+    /href="\/services\/(cctv|hikvision|institutional-procurement)(?:["?#\/])/,
   );
-  assert.match(html, /href="\/services\/electric-fence\?/);
+  assert(html.includes('href="/services/electric-fence"'));
   globalThis.__directoryError = { code: "42501" };
   await assert.rejects(
     directory.default({ searchParams: Promise.resolve({}) }),
