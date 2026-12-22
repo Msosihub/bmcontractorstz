@@ -18,7 +18,8 @@
 
 "use server";
 
-import { revalidatePath } from "next/cache";
+import { revalidatePath, updateTag } from "next/cache";
+import { servicePublicationTag } from "@/lib/navigation/publication";
 import { prisma } from "@/lib/prisma";
 import { requireAdmin } from "@/lib/auth/admin-auth";
 import { validateAdminForm } from "@/lib/admin-validation";
@@ -110,6 +111,7 @@ export async function createService(formData: FormData) {
     },
   });
 
+  updateTag(servicePublicationTag);
   revalidatePath("/admin/services");
   revalidatePath("/services");
   revalidatePath(`/services/${slug}`);
@@ -137,6 +139,7 @@ export async function toggleServicePublished(formData: FormData) {
     },
   });
 
+  updateTag(servicePublicationTag);
   revalidatePath("/admin/services");
   revalidatePath("/services");
 }
@@ -200,6 +203,7 @@ export async function updateService(formData: FormData) {
     },
   });
 
+  updateTag(servicePublicationTag);
   revalidatePath("/admin/services");
   revalidatePath("/services");
   revalidatePath(`/services/${service.slug}`);

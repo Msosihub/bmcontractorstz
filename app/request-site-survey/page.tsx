@@ -1,5 +1,7 @@
 import { PremiumEnquiry } from "@/components/premium/Enquiry";
 import { createSiteSurveyRequest } from "./actions";
+export const maxDuration = 60;
+
 export default async function Page({
   searchParams,
 }: {

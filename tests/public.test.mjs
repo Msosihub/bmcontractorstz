@@ -124,7 +124,7 @@ const mocks = {
     "export class EnquiryRateError extends Error{}; export const persistEnquiry=(...args)=>globalThis.__bmTest.persist(...args);",
   "@/lib/enquiries/receipt": "export async function setEnquiryReceipt(){}",
   "@/lib/africasTalking":
-    "export const notifyBmOffice=(...args)=>globalThis.__bmTest.notify(...args);",
+    "export const notifyBmOffice=(...args)=>globalThis.__bmTest.notify(...args); export function sendSms(){throw Error('Unexpected CRM SMS')}",
 };
 for (const [path, name, kind] of [
   ["app/contact/actions.ts", "createContactMessage", "contact"],

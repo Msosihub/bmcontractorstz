@@ -1,3 +1,4 @@
+import { cache } from "react";
 import { Breadcrumbs } from "@/components/navigation/Breadcrumbs";
 import { RecordImage } from "@/components/premium/RecordImage";
 import { EnquiryLink } from "@/components/premium/Frame";
@@ -21,15 +22,20 @@ type PageProps = {
   }>;
 };
 
+const publishedProduct = cache(async (slug: string) =>
+  prisma.product.findFirst({
+    where: { slug, isPublished: true },
+    include: { category: true },
+  }),
+);
+
 export async function generateMetadata({
   params,
   searchParams,
 }: PageProps): Promise<Metadata> {
   const { slug } = await params;
   const lang = (await searchParams).lang === "sw" ? "sw" : "en";
-  const product = await prisma.product.findFirst({
-    where: { slug, isPublished: true },
-  });
+  const product = await publishedProduct(slug);
   const title = product?.name || (lang === "sw" ? "Bidhaa" : "Product");
   const description =
     lang === "sw"
@@ -54,15 +60,7 @@ export default async function ProductDetailPage({
     ? resolvedSearchParams.lang
     : "en";
 
-  const product = await prisma.product.findFirst({
-    where: {
-      slug: resolvedParams.slug,
-      isPublished: true,
-    },
-    include: {
-      category: true,
-    },
-  });
+  const product = await publishedProduct(resolvedParams.slug);
 
   if (!product) {
     notFound();

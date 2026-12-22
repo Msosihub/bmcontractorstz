@@ -1,4 +1,5 @@
 import "server-only";
+import { cache } from "react";
 import { cmsRequestHeaders } from "./bridge.mjs";
 import { readPublicContent } from "./transport.mjs";
 import { contentSource } from "./source.mjs";
@@ -52,7 +53,9 @@ export type CredentialContent = {
   publicNotes: string;
   isDemo: boolean;
 };
-export async function contentRead(
+// Metadata and page rendering share one signed result for this request only.
+// Never persist CMS responses across requests or across publication changes.
+export const contentRead = cache(async function contentRead(
   kind: "projects" | "credentials",
   lang: "en" | "sw",
 ) {
@@ -64,7 +67,7 @@ export async function contentRead(
     fetch,
     cmsRequestHeaders("/api/public/" + kind + "?locale=" + lang),
   );
-}
+});
 export async function projects(lang: "en" | "sw") {
   const r = await contentRead("projects", lang);
   return { ...r, records: r.records as ProjectContent[] };

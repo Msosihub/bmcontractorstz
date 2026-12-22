@@ -2,6 +2,7 @@
 import { reportPreviewDatabaseFailure } from "@/lib/database-diagnostics.mjs";
 import { setEnquiryReceipt } from "@/lib/enquiries/receipt";
 import { redirect } from "next/navigation";
+import { scheduleEnquiryDelivery } from "@/lib/enquiries/dispatch";
 import { notifyWebsiteEnquiry } from "@/lib/enquiries/office-alert";
 import {
   parseEnquiry,
@@ -18,6 +19,7 @@ export async function createContactMessage(
   try {
     const input = parseEnquiry(form, "contact");
     const result = await persistEnquiry("contact", input);
+    if (result.isNew) scheduleEnquiryDelivery(result.id);
     await setEnquiryReceipt("contact", result.id);
     if (result.isNew) {
       // At most one attempt per accepted submission. Failure does not undo a saved enquiry.

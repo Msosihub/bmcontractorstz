@@ -9,12 +9,18 @@ const maxAttempts = 8;
 const leaseMs = 2 * 60_000;
 const utcLater = (ms: number) => new Date(Date.now() + ms);
 
-export async function processNextWebsiteEnquiry() {
+export async function processNextWebsiteEnquiry(recordId?: string) {
   if (!crmLiveConfigured()) return "disabled";
 
   const now = new Date();
-  const due = { state: { in: ["PENDING", "PROCESSING"] }, availableAt: { lte: now }, attempts: { lt: maxAttempts } };
-  const candidate = await prisma.websiteEnquirySync.findFirst({ where: due, orderBy: { availableAt: "asc" } });
+  const due = {
+    ...(recordId === undefined ? {} : { recordId }),
+    state: { in: ["PENDING", "PROCESSING"] },
+    smsState: { in: ["PENDING", "SKIPPED"] },
+    availableAt: { lte: now },
+    attempts: { lt: maxAttempts },
+  };
+  const candidate = await prisma.websiteEnquirySync.findFirst({ where: due, orderBy: [{ availableAt: "asc" }, { recordId: "asc" }] });
   if (!candidate) return "empty";
   const lease = randomUUID();
   const claimed = await prisma.websiteEnquirySync.updateMany({
@@ -85,4 +91,18 @@ export async function processNextWebsiteEnquiry() {
     where: { recordId: candidate.recordId, smsState: "SENDING" }, data: { smsState, failureCode },
   });
   return "synced";
+}
+
+// One 08:00 EAT recovery invocation. Leave 45s of the 120s function budget
+// for an in-flight item (up to three 6.5s CRM calls, 10s SMS and DB work).
+// Backoff starts at two minutes, so a retry cannot loop within this window.
+export async function recoverWebsiteEnquiries() {
+  const deadline = Date.now() + 75_000;
+  const totals = { synced: 0, failed: 0, "retry-pending": 0, busy: 0 };
+  for (let i = 0; i < 25 && Date.now() < deadline; i++) {
+    const status = await processNextWebsiteEnquiry();
+    if (status === "empty" || status === "disabled") return { status, totals };
+    totals[status]++;
+  }
+  return { status: "bounded", totals };
 }
