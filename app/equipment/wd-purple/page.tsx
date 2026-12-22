@@ -51,33 +51,41 @@ export default async function StoragePage({ searchParams }: Props) {
   const lang = sw ? "sw" : "en";
   const links = storageLinks(lang);
   const initial = selection(params);
-  const steps = sw
+  const scenarios = sw
     ? [
         [
-          "Nunua diski pekee",
-          "Tuma modeli ya DVR au NVR na idadi ya diski. Tutaangalia nafasi zilizopo na ukubwa wa diski unaokubalika kwa kila nafasi.",
+          "Unaona picha za moja kwa moja tu?",
+          "Tunakagua ratiba ya kurekodi na hali ya diski, kisha tunajaribu kutazama video zilizorekodiwa na kila kamera.",
         ],
         [
-          "Ongeza muda wa kuhifadhi video",
-          "Taja idadi ya kamera na siku unazohitaji. Tutalinganisha uwezo wa diski na mipangilio ya kurekodi kabla ya kupendekeza diski mpya.",
+          "Kinasa video kinalia au kinaonyesha “HDD Error”?",
+          "Tunakagua diski na nyaya zake kabla ya kupendekeza diski mpya. Kama unahitaji video za zamani, usifomati diski.",
         ],
         [
-          "Badili diski yenye hitilafu",
-          "Kama video za zamani ni muhimu, usifomati diski. Tujulishe kabla ya kuibadili. Baada ya ufungaji tunajaribu kurekodi na kutazama video.",
+          "Hupati video ya tukio la wiki iliyopita?",
+          "Tunaangalia video zinakaa kwa muda gani kabla ya kufutwa. Tunakushauri kama kubadili mipangilio kunatosha au unahitaji diski kubwa zaidi.",
+        ],
+        [
+          "Unaongeza kamera au unafunga mfumo mpya?",
+          "Tunakadiria nafasi unayohitaji na kuhakiki uwezo wa DVR au NVR yako. Nunua diski pekee au tukufungie na kuhakikisha unaweza kurekodi na kutazama video.",
         ],
       ]
     : [
         [
-          "Buy just the drive",
-          "Send the DVR or NVR model and quantity. We check how many bays are available and how much storage each one supports.",
+          "Live pictures but no playback?",
+          "We check the recording schedule and drive status, then try playing back footage from each camera.",
         ],
         [
-          "Keep more days of footage",
-          "Tell us how many cameras you have and how far back you need to see. We check the recording settings before recommending an upgrade.",
+          "Recorder beeping or showing “HDD Error”?",
+          "We check the drive and its connections before recommending a replacement. If you need older footage, leave the drive unformatted.",
         ],
         [
-          "Replace a faulty disk",
-          "If you need older footage, leave the disk unformatted and tell us before replacement. After fitting the new drive we test recording and playback.",
+          "Can’t replay last week’s incident?",
+          "We check how soon new recordings overwrite older ones and whether changing the settings or adding storage would help.",
+        ],
+        [
+          "Adding cameras or fitting a new system?",
+          "We calculate the space you need and check your recorder’s limits. Buy the drive alone or have us fit it and test recording and playback.",
         ],
       ];
 
@@ -117,16 +125,16 @@ export default async function StoragePage({ searchParams }: Props) {
           </picture>
           <div className="wd-wrap">
             <p className="wd-kicker">
-              Western Digital ·{" "}
-              {sw ? "Mauzo na ufungaji" : "Supply & installation"}
+              WD Purple · {sw ? "Diski za CCTV" : "CCTV hard drives"}
             </p>
             <h1>
-              WD Purple <em>{sw ? "Diski za CCTV" : "CCTV hard drives"}</em>
+              {sw ? "Kamera zako zinafanya kazi." : "Your cameras are working."}{" "}
+              <em>{sw ? "Je, zinarekodi?" : "But are they recording?"}</em>
             </h1>
             <p>
               {sw
-                ? "Unahitaji kutazama video za wiki iliyopita au mwezi mzima? Tunakusaidia kuchagua, kufunga na kubadili diski ya DVR au NVR yako."
-                : "Need to see last week’s footage, or the whole month? We supply, fit and replace surveillance drives for your DVR or NVR."}
+                ? "Kama huwezi kutazama video za jana, tunakagua DVR au NVR yako. Pia tunauza, tunafunga na kubadili diski za WD Purple."
+                : "If you can’t play back yesterday’s footage, we’ll check your DVR or NVR. We supply, fit and replace WD Purple hard drives."}
             </p>
             <div className="wd-actions">
               <a className="wd-button" href="#choose">
@@ -158,8 +166,8 @@ export default async function StoragePage({ searchParams }: Props) {
             </h2>
             <p>
               {sw
-                ? "Chagua uwezo wa diski, idadi ya kamera na kasi ya kurekodi video. Makadirio haya ni ya kamera zinazorekodi saa 24 kwa siku."
-                : "Choose a drive size, camera count and average bitrate to estimate how many days of continuous video one disk could hold."}
+                ? "Video zinakaa siku tatu tu? Chagua idadi ya kamera na kasi ya kurekodi, kisha linganisha diski. Makadirio haya ni ya kurekodi saa 24 kwa siku."
+                : "Only getting three days of footage? Set your camera count and average bitrate, then compare drive sizes for continuous recording."}
             </p>
           </div>
           <DrivePlanner
@@ -199,9 +207,10 @@ export default async function StoragePage({ searchParams }: Props) {
           <div className="wd-wrap">
             <div className="wd-scene">
               <picture>
+                {/* The desktop image fills the height of the recorder checks, including on narrow tablets. */}
                 <source
                   type="image/webp"
-                  sizes="(max-width:760px) 100vw, 44vw"
+                  sizes="(max-width:760px) 89vw, 1440px"
                   srcSet="/assets/cctv-applications/shop-640.webp 640w, /assets/cctv-applications/shop-960.webp 960w, /assets/cctv-applications/shop-1440.webp 1440w"
                 />
                 <Image
@@ -225,20 +234,20 @@ export default async function StoragePage({ searchParams }: Props) {
             </div>
             <div>
               <p className="wd-kicker">
-                {sw ? "Huduma za CCTV" : "Recorder services"}
+                {sw ? "Ukaguzi wa DVR na NVR" : "DVR & NVR checks"}
               </p>
               <h2>
                 {sw ? (
                   <>
-                    Diski mpya au <em>matengenezo?</em>
+                    Unahitaji <em>diski mpya?</em>
                   </>
                 ) : (
                   <>
-                    New system or <em>replacement?</em>
+                    Do you need <em>a new drive?</em>
                   </>
                 )}
               </h2>
-              {steps.map(([title, body], i) => (
+              {scenarios.map(([title, body], i) => (
                 <div key={title} className="wd-step">
                   <span aria-hidden="true">0{i + 1}</span>
                   <div>
