@@ -6,6 +6,7 @@ import { readdir, readFile } from "node:fs/promises";
 import { isPreview } from "../lib/preview-safety.mjs";
 import { verifyDatabaseEnvironment } from "../lib/production-database.mjs";
 await validateRuntimeArchive(process.cwd());
+assertEquipmentMediaPublication(process.env, JSON.parse(await readFile("data/wd-purple-equipment-images.json", "utf8")));
 assertEquipmentMediaPublication(process.env, JSON.parse(await readFile("data/electric-fence-product-images.json", "utf8")));
 assertEquipmentMediaPublication(process.env, JSON.parse(await readFile("data/telephony-equipment-images.json", "utf8")));
 assertEquipmentMediaPublication(process.env, JSON.parse(await readFile("data/fire-safety-equipment-images.json", "utf8")));

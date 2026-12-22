@@ -1,0 +1,148 @@
+.premium-site .wd-page {
+  --wd-ink: #193732;
+  --wd-sub: #445e56;
+  --wd-brass: #e8c78f;
+  --wd-rule: #c6c9bf;
+  color: var(--wd-ink);
+  background: #f7f5ee;
+  font: 16px/1.58 Arial, Helvetica, sans-serif;
+}
+.wd-page .wd-wrap { width: min(89%, 1270px); margin: 0 auto; }
+.wd-page :is(h1,h2,h3,p,figure,fieldset) { padding: 0; margin: 0; }
+.wd-page fieldset { min-width: 0; border: 0; }
+.wd-page :is(h1,h2) { font: 400 clamp(2.8rem,4.4vw,4.45rem)/1.03 Georgia,serif; letter-spacing: -.049em; text-wrap: balance; color: inherit; }
+.wd-page :is(h1,h2) em { font-weight: inherit; color: #476959; }
+.wd-page p { font: inherit; color: var(--wd-sub); max-width: 54ch; }
+.wd-page .wd-kicker { font: 700 .72rem/1.45 Arial,sans-serif; color: #415e55; letter-spacing: .14em; text-transform: uppercase; margin-bottom: 18px; }
+.wd-page a { text-decoration: none; color: inherit; }
+.wd-page .wd-actions { margin-top: 28px; display: flex; flex-wrap: wrap; align-items: center; gap: 10px 24px; }
+.wd-page :is(.wd-button,.wd-link,button) {
+  display: inline-flex; align-items: center; gap: 14px; justify-content: center;
+  min-height: 46px; font: bold .9rem/1.4 Arial,sans-serif; border-bottom: 1px solid;
+  transition: transform .2s, background-color .2s; cursor: pointer;
+}
+.wd-page :is(.wd-button,button) { background: var(--wd-ink); border: 0; padding: 14px 20px; color: white; min-height: 51px; }
+.wd-page :is(.wd-button,.wd-link,button):is(:hover,:focus-visible) { transform: translateY(-3px); }
+.wd-page :focus-visible { outline: 3px solid #0a7889; outline-offset: 4px; }
+.wd-page :is(.wd-hero,.wd-end) :focus-visible { outline-color: white; }
+.wd-page :is(.wd-hero,.wd-end) { background: #102622; color: #fffdf5; }
+.wd-page :is(.wd-hero,.wd-end) .wd-button { background: #ecd2a5; color: #172f2b; }
+.wd-page :is(.wd-hero,.wd-end) :is(em,.wd-kicker) { color: var(--wd-brass); }
+.wd-page :is(.wd-hero,.wd-end) p:not(.wd-kicker) { color: #f6f5ec; margin-top: 22px; }
+.wd-page .wd-hero { isolation: isolate; overflow: hidden; position: relative; }
+.wd-page .wd-hero .wd-wrap { padding: clamp(62px,6vw,102px) 0; }
+.wd-page .wd-hero h1 { font-size: clamp(3.4rem,6.35vw,6.6rem); line-height: 1; }
+.wd-page .wd-hero em { display: block; font-size: .83em; margin-top: .04em; }
+.wd-page .wd-hero p:not(.wd-kicker) { max-width: min(40%, 45ch); font-size: clamp(1rem,1.28vw,1.18rem); }
+.wd-hero picture { position: absolute; inset: 0 0 0 32%; z-index: -1; }
+.wd-hero picture::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg,#102622 0%,#102622e8 12%,#10262294 26%,transparent 49%); }
+.wd-page picture img { width: 100%; height: 100%; object-fit: cover; object-position: 100% 55%; }
+.wd-page .wd-choose {
+  display: grid; grid-template-columns: minmax(0,.91fr) minmax(0,1.09fr);
+  column-gap: 7%; align-items: center; padding: clamp(62px,6.2vw,105px) 0;
+  scroll-margin-top: 86px;
+}
+.wd-intro { grid-column: 2; }
+.wd-page .wd-intro p:not(.wd-kicker) { margin: 15px 0 24px; }
+.wd-page .wd-gallery { grid-area: 1 / 1 / 3 / 2; align-self: center; }
+.wd-sr,.wd-page input[type=radio] { position: absolute; width: 1px; height: 1px; clip-path: inset(50%); overflow: hidden; }
+.wd-views {
+  position: relative; display: flex; justify-content: center;
+  gap: 10px; background: #eeece4; padding: 103% 12px 22px;
+}
+.wd-views img {
+  position: absolute; inset: 5% 5% auto; width: 90%; height: auto;
+  mix-blend-mode: multiply; visibility: hidden; opacity: 0; transition: opacity .28s;
+}
+.wd-page .wd-views input:checked ~ img { visibility: visible; opacity: 1; }
+.wd-page :is(.wd-views,.wd-sizes) label { margin: 0; font: bold .88rem/1.2 Arial,sans-serif; cursor: pointer; display: block; }
+.wd-page :is(.wd-views,.wd-sizes) label span {
+  display: flex; align-items: center; justify-content: center; color: var(--wd-ink);
+  min-height: 46px; border: 1px solid #afb8ae; background: #fffdf6;
+  transition: background-color .18s, color .18s;
+}
+.wd-page .wd-views label span { padding: 0 16px; }
+.wd-page label:hover input + span { background: #e0e7df; }
+.wd-page label input:checked + span { background: var(--wd-ink); color: white; border-color: var(--wd-ink); }
+.wd-page label input:focus-visible + span { outline: 3px solid #147b8d; outline-offset: 2px; }
+.wd-page :is(figcaption,.wd-fine) { font: .82rem/1.55 Arial,sans-serif; margin-top: 14px; color: var(--wd-sub); }
+.wd-page .wd-planner legend { padding: 0 0 10px; font: bold .92rem/1.5 Arial,sans-serif; }
+.wd-sizes { display: grid; grid-template-columns: repeat(5,1fr); gap: 8px; }
+.wd-page .wd-match { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 3px 12px; margin: 16px 0; }
+.wd-page .wd-match span { font-size: .84rem; color: #61427d; font-weight: bold; }
+.wd-page .wd-match p { flex-basis: 100%; max-width: none; font-size: .9rem; }
+.wd-meter { background: #e3eae2; padding: clamp(15px,2vw,26px); }
+.wd-inputs { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.wd-page .wd-inputs label { display: flex; flex-direction: column; justify-content: space-between; font: bold .86rem/1.3 Arial,sans-serif; gap: 7px; }
+.wd-page .wd-inputs select { width: 100%; font: 16px Arial,sans-serif; border: 1px solid #99aa9e; color: #1e3935; background: #fffef8; padding: 8px; min-height: 44px; border-radius: 0; }
+.wd-reading { margin: 17px 0 8px; display: flex; align-items: center; justify-content: space-between; gap: 8px; font-size: .95rem; }
+.wd-reading output { font: 400 clamp(1.8rem,2.7vw,2.7rem)/1.14 Georgia,serif; letter-spacing: -.035em; white-space: nowrap; }
+.wd-page summary { cursor: pointer; font: bold .84rem/1.55 Arial,sans-serif; border-top: 1px solid #bcccbf; padding-top: 12px; }
+.wd-page details p { margin-top: 10px; font-size: .92rem; }
+.wd-page .wd-gallery details { margin-top: 12px; }
+.wd-page .wd-gallery summary { min-height: 41px; }
+.wd-page .wd-planner .wd-actions { margin-top: 20px; }
+.wd-page .wd-meter button { margin-top: 12px; }
+.wd-service { background: #ebe9df; }
+.wd-page :is(.wd-end,.wd-service) .wd-wrap { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 7%; padding: clamp(60px,6vw,90px) 0; }
+.wd-page .wd-step { border-top: 1px solid var(--wd-rule); padding: 18px 0; display: flex; gap: 20px; }
+.wd-page .wd-step:first-of-type { margin-top: 28px; }
+.wd-page .wd-step span { font: italic 1.3rem Georgia,serif; color: #365849; }
+.wd-page .wd-step h3 { font: bold 1.08rem/1.4 Arial,sans-serif; letter-spacing: normal; }
+.wd-page .wd-step p { font-size: .97rem; margin-top: 5px; }
+.wd-page .wd-scene { position: relative; align-self: stretch; overflow: hidden; min-height: 365px; }
+.wd-scene picture { position: absolute; inset: 0; }
+.wd-page .wd-scene img { object-position: 81% center; }
+.wd-playback { position: absolute; bottom: 5%; left: 5%; right: 5%; display: flex; align-items: center; gap: 14px; padding: 18px; color: white; font: 12px monospace; background: #102622df; }
+.wd-playback i { position: relative; height: 14px; flex: 1; background: repeating-linear-gradient(90deg,#fffc 0 1px,transparent 1px 7px); }
+.wd-playback i::after { content: ""; position: absolute; inset: 0 32% 0 0; background: #ecc98b70; border-right: 3px solid #ffda93; transform-origin: left; transition: transform 1s ease; }
+@media (hover:hover) and (prefers-reduced-motion:no-preference) {
+  .wd-scene:hover i::after { transform: scaleX(1.34); }
+}
+.wd-page .wd-end .wd-wrap { grid-template-columns: 1.5fr 1fr; }
+.wd-end-links { display: flex; flex-wrap: wrap; flex-direction: column; gap: 10px; align-items: flex-start; }
+@media(max-width:1000px) {
+  .wd-page .wd-choose { column-gap: 4%; grid-template-columns: minmax(0,.82fr) minmax(0,1.18fr); }
+  .wd-page .wd-hero p:not(.wd-kicker) { max-width: 49%; }
+  .wd-hero picture::after { background: linear-gradient(90deg,#102622,#102622df 29%,transparent 60%); }
+  .wd-page .wd-views label span { padding: 0 9px; }
+  .wd-page .wd-views { gap: 6px; }
+  .wd-page .wd-views label { font-size: .76rem; }
+  .wd-page .wd-actions { gap: 8px 15px; }
+}
+@media(max-width:760px) {
+  .wd-page .wd-hero { display: flex; flex-direction: column-reverse; }
+  .wd-page .wd-hero .wd-wrap { padding: 38px 0 0; }
+  .wd-page .wd-hero h1 { font-size: clamp(2.65rem,12vw,4.75rem); }
+  .wd-page .wd-hero p:not(.wd-kicker) { max-width: 48ch; margin-top: 16px; }
+  .wd-page .wd-kicker { font-size: .66rem; margin-bottom: 12px; letter-spacing: .12em; }
+  .wd-page .wd-hero picture { position: relative; inset: auto; display: block; margin-top: 2px; aspect-ratio: 16/9; }
+  .wd-hero picture::after { background: linear-gradient(#102622,transparent 30%); }
+  .wd-page :is(.wd-button,.wd-link) { font-size: .855rem; gap: 7px; }
+  .wd-page .wd-button { padding: 12px 14px; }
+  .wd-page .wd-actions { margin-top: 20px; }
+  .wd-page h2 { font-size: clamp(2.4rem,9.5vw,3rem); }
+  .wd-page .wd-choose,.wd-page :is(.wd-service,.wd-end) .wd-wrap { display: flex; flex-direction: column; gap: 28px; align-items: stretch; padding: 44px 0; }
+  .wd-page .wd-intro p:not(.wd-kicker) { margin: 12px 0 0; }
+  .wd-page .wd-gallery { display: flex; flex-direction: column; align-self: stretch; }
+  .wd-page .wd-views { padding: 14px; align-items: flex-end; justify-content: flex-start; gap: 6px; flex-direction: column; min-height: clamp(186px,55vw,275px); }
+  .wd-page .wd-views label { width: 37%; }
+  .wd-page .wd-views img { height: 88%; width: 54%; object-fit: contain; inset: 6% auto auto 2%; }
+  .wd-page .wd-sizes { gap: 6px; }
+  .wd-page .wd-sizes label { font-size: clamp(.71rem,3.2vw,.9rem); }
+  .wd-page .wd-inputs { gap: 10px; }
+  .wd-page .wd-reading { flex-wrap: wrap; }
+  .wd-page .wd-scene { min-height: 0; aspect-ratio: 1.43; }
+  .wd-page .wd-inputs label { font-size: .8rem; }
+  .wd-playback { padding: 12px; }
+  .wd-page .wd-match p { min-height: 3.2em; }
+  .wd-page .wd-end-links { flex-direction: row; gap: 12px 20px; }
+}
+/* In a script-free browser the GET form is the source of the quotation links. */
+@media (scripting: none) {
+  .wd-planner:has(input[checked]:not(:checked)) :is(.wd-match,.wd-reading,.wd-actions),
+  .wd-planner:has(option[selected]:not(:checked)) .wd-reading { display: none; }
+}
+@media(prefers-reduced-motion:reduce) {
+  .wd-page *, .wd-page *::after { transition: none !important; transform: none !important; }
+}

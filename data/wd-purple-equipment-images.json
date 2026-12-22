@@ -1,0 +1,37 @@
+{
+  "assets": [
+    {
+      "path": "/images/wd-purple/side.webp",
+      "model": "WD Purple 2 TB, angled, China-market example",
+      "source": "Owner attachment s-l960 (4).webp",
+      "originalSha256": "75f236bb9b27553482c15fd2165750cbc028f1f731669a42b21a58c66b53d700",
+      "localSha256": "75f236bb9b27553482c15fd2165750cbc028f1f731669a42b21a58c66b53d700",
+      "dimensions": "960 × 960",
+      "imageTreatment": "Unmodified WebP supplied for local review, no seller or regional SKU assumed.",
+      "productionApproved": false,
+      "permissionEvidence": ""
+    },
+    {
+      "path": "/images/wd-purple/label.webp",
+      "model": "WD Purple 2 TB, front, China-only warranty label",
+      "source": "Owner attachment s-l960.webp",
+      "originalSha256": "b27709cbecb7f9dbb8ae749fdf608159d9e6d73e1e9df621a206260f9e3cca5c",
+      "localSha256": "b27709cbecb7f9dbb8ae749fdf608159d9e6d73e1e9df621a206260f9e3cca5c",
+      "dimensions": "960 × 960",
+      "imageTreatment": "Unmodified WebP supplied for local review, no seller or regional SKU assumed.",
+      "productionApproved": false,
+      "permissionEvidence": ""
+    },
+    {
+      "path": "/images/wd-purple/sata.webp",
+      "model": "Underside of a SATA hard disk, model and capacity not visible",
+      "source": "Owner attachment s-l960 (5).webp",
+      "originalSha256": "e1f988946668f9aab3d810ab7b088af16125f69dc67b28e2deb244092f64131b",
+      "localSha256": "e1f988946668f9aab3d810ab7b088af16125f69dc67b28e2deb244092f64131b",
+      "dimensions": "960 × 960",
+      "imageTreatment": "Unmodified WebP supplied for local review, no seller or regional SKU assumed.",
+      "productionApproved": false,
+      "permissionEvidence": ""
+    }
+  ]
+}

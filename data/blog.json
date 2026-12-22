@@ -926,5 +926,65 @@
     "source": "https://ladderassociation.org.uk/telescopic-ladders/",
     "reviewed": "2026-11-27",
     "published": true
+  },
+  {
+    "slug": "how-many-days-of-cctv-recording",
+    "service": "cctv",
+    "image": "/images/hikvision/reception.webp",
+    "alt": {
+      "en": "People at a lodge reception with a ceiling-mounted security camera",
+      "sw": "Watu mapokezi ya hoteli yenye kamera ya usalama darini"
+    },
+    "category": {
+      "en": "CCTV STORAGE",
+      "sw": "HIFADHI YA VIDEO ZA CCTV"
+    },
+    "title": {
+      "en": "How many days of CCTV footage will 2 TB keep?",
+      "sw": "Diski ya TB 2 inahifadhi video za CCTV kwa siku ngapi?"
+    },
+    "summary": {
+      "en": "A hotel may need to review last month’s check-ins. A shop may only need last week’s recordings. Start with the date you need to reach.",
+      "sw": "Hoteli inaweza kuhitaji video za wageni waliofika mwezi uliopita. Duka linaweza kuhitaji video za wiki moja tu. Anza kwa kuamua siku unazohitaji."
+    },
+    "sections": [
+      {
+        "title": {
+          "en": "Read the recording settings",
+          "sw": "Angalia mipangilio ya kurekodi"
+        },
+        "text": {
+          "en": "Find the average recording bitrate for each camera on the DVR or NVR. Use the recorded stream, which may differ from the smaller picture you watch on a phone. Add the rates for all cameras that record together.",
+          "sw": "Angalia kwenye DVR au NVR wastani wa kasi ya data ya video inayorekodiwa na kila kamera. Video unayotazama kwenye simu inaweza kutumia data kidogo zaidi. Jumlisha kasi za kamera zote zinazorekodi kwa wakati mmoja."
+        }
+      },
+      {
+        "title": {
+          "en": "Compare four cameras with eight",
+          "sw": "Linganisha kamera nne na nane"
+        },
+        "text": {
+          "en": "Four cameras recording continuously at 2 Mbps each use about 86.4 GB a day. A 2 TB drive holds about 23 days under those assumptions. Eight cameras at the same rate give about 11.6 days. Both figures exclude audio and space reserved by the recorder.",
+          "sw": "Kamera nne zinazorekodi saa 24 kwa kasi ya Mbps 2 kila moja hutumia takriban GB 86.4 kwa siku. Diski ya TB 2 inaweza kuhifadhi video za takriban siku 23. Kwa kamera nane kwa kasi hiyo hiyo, muda unapungua hadi siku 11.6. Hesabu hii haijumuishi sauti wala nafasi inayotumiwa na mfumo."
+        }
+      },
+      {
+        "title": {
+          "en": "Check the oldest playable clip",
+          "sw": "Jaribu kutazama video ya zamani zaidi"
+        },
+        "text": {
+          "en": "Look at the earliest date you can play back on each important channel. If the recorder saves motion events only, a busy entrance may use more space than a quiet corridor. Check the maximum drive size for your exact recorder before ordering.",
+          "sw": "Kwa kila kamera muhimu, angalia tarehe ya video ya zamani zaidi unayoweza kutazama. Ikiwa kamera inarekodi inapogundua mwendo tu, mlango wenye watu wengi unaweza kutumia nafasi zaidi ya korido tulivu. Hakiki ukubwa wa diski unaokubalika na kinasa video chako kabla ya kuagiza."
+        }
+      }
+    ],
+    "cta": {
+      "en": "Tell us your recorder model, camera count and how many days you need. Keep the actual recordings private.",
+      "sw": "Tueleze modeli ya kinasa video, idadi ya kamera na siku unazohitaji. Hakuna haja ya kutuma video zako."
+    },
+    "source": "https://www.westerndigital.com/tools/surveillance-capacity-calculator",
+    "reviewed": "2026-12-22",
+    "published": true
   }
 ]

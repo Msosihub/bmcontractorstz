@@ -59,6 +59,7 @@ test("journal exposes reviewed published articles only, with bilingual copy, loc
     assert(
       [
         "ladders",
+        "cctv",
         "access-control",
         "hikvision",
         "pa-sound-systems",

@@ -1,3 +1,5 @@
+import { storagePath } from "@/lib/wd-purple";
+import { navigationHref } from "@/lib/navigation/href";
 import { ladderLinks } from "@/lib/catalogue/ladders";
 import { maintenanceLinks } from "@/lib/maintenance";
 import Image from "@/components/media/ReliableLocalImage";
@@ -18,7 +20,7 @@ export async function generateMetadata({ params, searchParams }: Props) {
   const article = getBlogArticle((await params).slug),
     lang: Language = (await searchParams).lang === "sw" ? "sw" : "en";
   if (!article) return { robots: { index: false, follow: false } };
-  if (["air-conditioners", "maintenance-support"].includes(article.service)) { const {getServiceRecord} = await import("@/lib/services"); const record = await getServiceRecord(article.service); if (record && !record.isPublished) return {robots:{index:false,follow:false}}; }
+  if (["cctv", "air-conditioners", "maintenance-support"].includes(article.service)) { const {getServiceRecord} = await import("@/lib/services"); const record = await getServiceRecord(article.service); if (record && !record.isPublished) return {robots:{index:false,follow:false}}; }
   const m = pageMetadata("/blog/" + article.slug, lang, [
     article.title[lang],
     article.summary[lang],
@@ -32,7 +34,7 @@ export async function generateMetadata({ params, searchParams }: Props) {
 export default async function Page({ params, searchParams }: Props) {
   const a = getBlogArticle((await params).slug);
   if (!a) notFound();
-  if (["air-conditioners", "maintenance-support"].includes(a.service)) { const {getServiceRecord} = await import("@/lib/services"); const record = await getServiceRecord(a.service); if (record && !record.isPublished) notFound(); }
+  if (["cctv", "air-conditioners", "maintenance-support"].includes(a.service)) { const {getServiceRecord} = await import("@/lib/services"); const record = await getServiceRecord(a.service); if (record && !record.isPublished) notFound(); }
   const lang: Language = (await searchParams).lang === "sw" ? "sw" : "en",
     sw = lang === "sw",
     url = languageUrl("/blog/" + a.slug, lang),
@@ -135,14 +137,14 @@ export default async function Page({ params, searchParams }: Props) {
               </a>
             </p>
             <nav aria-label={sw ? "Endelea kusoma" : "Continue exploring"}>
-              <a href={a.service === "ladders" ? `/equipment/ladders?lang=${lang}` : `/services/${a.service}?lang=${lang}`}>
+              <a href={navigationHref(a.service === "ladders" ? "/equipment/ladders" : "/services/" + a.service, lang)}>
                 {a.service === "ladders" ? (sw ? "Ngazi na vifaa vya kufikia juu" : "Ladders & access equipment") : (sw ? "Huduma na suluhisho" : "Explore the service")} ↗
               </a>
               {" · "}
               <a
-                href={a.service === "ladders" ? `/catalogue/ladders?lang=${lang}` : a.service === "maintenance-support" ? `/services/maintenance-support?lang=${lang}#systems` : a.service === "air-conditioners" ? `/catalogue/air-conditioning?lang=${lang}` : a.service === "power-backup" ? `/services/power-backup?lang=${lang}#equipment` : a.service === "solar-panel-systems" ? `/services/solar-panel-systems?lang=${lang}#equipment` : a.service === "generators" ? `/services/generators?lang=${lang}#equipment` : `/catalogue/${a.service === "hikvision" ? "hikvision" : "zkteco"}?lang=${lang}`}
+                href={a.service === "cctv" ? navigationHref(storagePath,lang) : a.service === "ladders" ? `/catalogue/ladders?lang=${lang}` : a.service === "maintenance-support" ? `/services/maintenance-support?lang=${lang}#systems` : a.service === "air-conditioners" ? `/catalogue/air-conditioning?lang=${lang}` : a.service === "power-backup" ? `/services/power-backup?lang=${lang}#equipment` : a.service === "solar-panel-systems" ? `/services/solar-panel-systems?lang=${lang}#equipment` : a.service === "generators" ? `/services/generators?lang=${lang}#equipment` : `/catalogue/${a.service === "hikvision" ? "hikvision" : "zkteco"}?lang=${lang}`}
               >
-                {a.service === "ladders" ? (sw ? "Katalogi ya ngazi" : "Ladder catalogue") : a.service === "maintenance-support" ? sw ? "Mifumo inayohudumiwa" : "Systems we maintain" : a.service === "air-conditioners"
+                {a.service === "cctv" ? (sw ? "Diski za WD Purple" : "WD Purple hard drives") : a.service === "ladders" ? (sw ? "Katalogi ya ngazi" : "Ladder catalogue") : a.service === "maintenance-support" ? sw ? "Mifumo inayohudumiwa" : "Systems we maintain" : a.service === "air-conditioners"
                   ? sw ? "Vifaa vya viyoyozi" : "Air conditioning equipment"
                   : a.service === "power-backup"
                   ? sw ? "Vifaa vya UPS na backup" : "UPS & backup equipment"
